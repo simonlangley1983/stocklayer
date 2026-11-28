@@ -6319,35 +6319,49 @@
     },
     {
       "date": "2026-11-27",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.6,
-      "confidence": 0.0,
+      "dailyScore": 64.5,
+      "dailyLabel": "Positive",
+      "rollingScore": 53.2,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
-      "positiveStoryCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 1,
       "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "59fe352e942ec1f0",
+          "storyClusterId": "story-001",
+          "title": "Spirax Group advances Friday, outperforms market",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbGZ6WWx1RHNaVVZSRmEyeDhpUnVXdWd2WnNBNEREMk1yd2tLV2x3V3hTd1ZNSi11LUp4NV8zV3pZR2hjQkVWVEg5V3ZsdkJ5dkJ5cGJycEZmeEJtVVFQdVFPbC03eE12SjNBWTZJbU9yc09QRlRjUExKbmVfaWpIV0diNGVGTHRSMlpXNk9YQ08wR3lzY2h5d3pRUHJOajdSOGgzZVlOUFpTSDg?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-11-27T17:07:00Z",
+          "polarity": 0.8723,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "59fe352e942ec1f0"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 6.0
     }
   ]
 }
