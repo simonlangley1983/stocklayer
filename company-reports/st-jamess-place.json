@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T02:28:57.895079Z",
+  "generatedAt": "2026-11-29T03:53:26.134039Z",
   "company": {
     "companyName": "St James's Place PLC",
     "ticker": "STJ.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-10",
-    "periodEnd": "2026-11-27",
-    "observationCount": 133,
-    "scoredDayCount": 51,
-    "latestScore": 21.7,
-    "latestScoreDate": "2026-11-27",
+    "periodEnd": "2026-11-28",
+    "observationCount": 134,
+    "scoredDayCount": 52,
+    "latestScore": 34.8,
+    "latestScoreDate": "2026-11-28",
     "series": [
       {
         "date": "2026-07-10",
@@ -1222,6 +1222,15 @@
         "sourceCount": 4,
         "confidence": 71.8,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-11-28",
+        "dailyScore": 34.8,
+        "rollingScore": 44.3,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 19.5,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1244,16 +1253,6 @@
         "direction": "neutral",
         "detail": "9 stories versus trailing median 1",
         "significance": 1.526
-      },
-      {
-        "date": "2026-10-02",
-        "type": "coverage_spike",
-        "title": "UBS cuts St James’s Place price target as UK fund flows rise 7% in August",
-        "source": "uk.finance.yahoo.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6b09tNnhfaDlhcmN3S0tCdFRIUmEwamR0ZVRmTlFtcDdwSzBXNGhKemp5RzYwMFBGdUMyLVZ4cndydGt0cGIySmQ2YzMwWUlLYW1sS2JGYW4xMTMwRTN3cm8taDFjbjdxSkhIbmI1UnJEM184T3oxY2RNU0I?oc=5",
-        "direction": "neutral",
-        "detail": "5 stories versus trailing median 1",
-        "significance": 1.44
       },
       {
         "date": "2026-10-08",
@@ -1324,6 +1323,16 @@
         "direction": "negative",
         "detail": null,
         "significance": 1.537
+      },
+      {
+        "date": "2026-11-28",
+        "type": "fine_or_lawsuit",
+        "title": "PRESS: St James's Place faces lawsuit from Wellesley Investment - FT",
+        "source": "lse.co.uk",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzEyaGhFbmdGTm9jUHJsX1o3NE81czhLSXRKLUpMVk11S0dMbjNzVGF2djV6cm5jNm9EVUZ6cWk3N2o2N0YtSGpDTDlpZUx4R2IxbDNEVkJfQmY4MTh5Nzh0dVVCMVFPSXFEeExOSGp4d3UyX0NudDhLVDUwaG14NFdyb2ZWMkxIZ0Z4U1VjczBTd0JvSElaa0xSSXFLa2RTQXhVQUxLaU9sRmVKSGROWnN3?oc=5",
+        "direction": "negative",
+        "detail": null,
+        "significance": 1.563
       }
     ]
   },
@@ -1816,17 +1825,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 45.3,
+    "score": 45.1,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 47.2,
+        "score": 46.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 51 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 52 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -1923,16 +1932,6 @@
       "significance": 1.526
     },
     {
-      "date": "2026-10-02",
-      "type": "coverage_spike",
-      "title": "UBS cuts St James’s Place price target as UK fund flows rise 7% in August",
-      "source": "uk.finance.yahoo.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6b09tNnhfaDlhcmN3S0tCdFRIUmEwamR0ZVRmTlFtcDdwSzBXNGhKemp5RzYwMFBGdUMyLVZ4cndydGt0cGIySmQ2YzMwWUlLYW1sS2JGYW4xMTMwRTN3cm8taDFjbjdxSkhIbmI1UnJEM184T3oxY2RNU0I?oc=5",
-      "direction": "neutral",
-      "detail": "5 stories versus trailing median 1",
-      "significance": 1.44
-    },
-    {
       "date": "2026-10-08",
       "type": "high_disagreement",
       "title": "St. James’s Place price target lowered to 1,740 GBp from 1,820 GBp at Citi",
@@ -2001,9 +2000,39 @@
       "direction": "negative",
       "detail": null,
       "significance": 1.537
+    },
+    {
+      "date": "2026-11-28",
+      "type": "fine_or_lawsuit",
+      "title": "PRESS: St James's Place faces lawsuit from Wellesley Investment - FT",
+      "source": "lse.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzEyaGhFbmdGTm9jUHJsX1o3NE81czhLSXRKLUpMVk11S0dMbjNzVGF2djV6cm5jNm9EVUZ6cWk3N2o2N0YtSGpDTDlpZUx4R2IxbDNEVkJfQmY4MTh5Nzh0dVVCMVFPSXFEeExOSGp4d3UyX0NudDhLVDUwaG14NFdyb2ZWMkxIZ0Z4U1VjczBTd0JvSElaa0xSSXFLa2RTQXhVQUxLaU9sRmVKSGROWnN3?oc=5",
+      "direction": "negative",
+      "detail": null,
+      "significance": 1.563
     }
   ],
   "persistentEvents": [
+    {
+      "id": "5e16cb3e0254eadd4f8d",
+      "type": "regulatory_legal",
+      "title": "PRESS: St James's Place faces lawsuit from Wellesley Investment - FT",
+      "date": "2026-11-28",
+      "status": "pending_review",
+      "reviewDate": "2027-05-27",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzEyaGhFbmdGTm9jUHJsX1o3NE81czhLSXRKLUpMVk11S0dMbjNzVGF2djV6cm5jNm9EVUZ6cWk3N2o2N0YtSGpDTDlpZUx4R2IxbDNEVkJfQmY4MTh5Nzh0dVVCMVFPSXFEeExOSGp4d3UyX0NudDhLVDUwaG14NFdyb2ZWMkxIZ0Z4U1VjczBTd0JvSElaa0xSSXFLa2RTQXhVQUxLaU9sRmVKSGROWnN3?oc=5",
+          "publisher": "lse.co.uk",
+          "date": "2026-11-28"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "8e07e0a84d16fc490380",
       "type": "regulatory_legal",
