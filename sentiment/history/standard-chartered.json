@@ -11393,6 +11393,76 @@
         }
       ],
       "changeFromPreviousScoredDay": 25.1
+    },
+    {
+      "date": "2026-11-28",
+      "dailyScore": 39.6,
+      "dailyLabel": "Negative",
+      "rollingScore": 47.1,
+      "confidence": 36.8,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 19,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 1,
+      "dispersion": 0.5398,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 17
+      },
+      "topStories": [
+        {
+          "id": "bd4f0779d5c60fc2",
+          "storyClusterId": "story-002",
+          "title": "Standard Chartered’s Crypto Unit Zodia Custody Hit by Data Breach, Exposing Client and Employee Information",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXlqalFYRm15RnRzOUdXU3Zaa21PWTR1MzRod0drejB3aVh3ZmhuRk9Zb3RxbUNPM1NNVHAyNmozZVlJR1RZQkYzaEVwMGlzU1hMZmhkQUt4LTl5eEwySTNMcmgta0FQdnpUNmtnMUVuUXZoVWQyeWhDQ2JRejROLVA2cWFrMUpHd0N4VzNkeVTSAZYBQVVfeXFMTXlta0lHcUp0R1VMdEkzWUdvNURiYWVJRU4yaVduQkkyTkRFdEJJSDNsRnB5Z0dlVTYxYTVSMVBpTGVwNVQxTzU0eUFjWkJ5NEkxTjJ1Q3lweElFMDRENWctelNReklTeTRBWWtNN0hEZlZRODFiRkdBNVlvRmcxYWJGZWZuTGtHb3ZFN3Z5YVBQRjNmcEln?oc=5",
+          "source": "gbhackers.com",
+          "publishedAt": "2026-11-28T15:05:48Z",
+          "polarity": -0.9543,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "848c3093a861d9ab",
+          "storyClusterId": "story-001",
+          "title": "Standard Chartered expands quantum computing research programme",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYk1xcVp0Tm5XTWhCT3J1WUJVeURLcm1ZVEZwUUtMVVhzaWJnMS0ycmZ1eEQ1QzZfQmdpRlBGU2YwSTJWWDlFNE81Y3lQR3BmSzE0d1dMSk1neGxaaGZ6TjhDX1hmQ19RZk5iMk5HNEI0ZEtmS3AxSDZBRlRZUTFLQ2x3MFhFYWRtTDlldjFTLTh4T2U2OEtRQTRnQmo?oc=5",
+          "source": "cxodigitalpulse.com",
+          "publishedAt": "2026-11-28T10:48:49Z",
+          "polarity": 0.1253,
+          "sentiment": "Slightly positive",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "cybersecurity_incident",
+          "direction": "negative",
+          "severity": "critical",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "bd4f0779d5c60fc2"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 36.8",
+          "evidenceArticleIds": [
+            "bd4f0779d5c60fc2",
+            "848c3093a861d9ab"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -8.4
     }
   ]
 }

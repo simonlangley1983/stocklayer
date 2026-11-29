@@ -12332,37 +12332,51 @@
     },
     {
       "date": "2026-11-28",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.6,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.1,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 6,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 4,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "missing_company_alias": 6
+        "missing_company_alias": 3
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "06876ca6777b571d",
+          "storyClusterId": "story-001",
+          "title": "Diageo plc (DEO) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTdrelluMENtMWVxM0VOZFZkdk1keFRVYTdGMURtTXNDTXJFSG1MSkp1OURYRkp1RGJKWmZyTkRoVy1OR0RFeExCdGUtVVlZ?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-11-28T11:19:27Z",
+          "polarity": -0.0278,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "06876ca6777b571d"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -5.1
     }
   ]
 }
