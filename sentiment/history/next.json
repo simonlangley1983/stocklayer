@@ -5422,49 +5422,32 @@
     },
     {
       "date": "2026-11-29",
-      "dailyScore": 50.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.4,
-      "confidence": 11.4,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.5,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 68,
-      "eligibleArticleCount": 1,
-      "storyCount": 1,
-      "effectiveStoryCount": 1.0,
-      "sourceCount": 1,
+      "candidateCount": 0,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 1,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
-      "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 59,
-        "missing_company_alias": 8
-      },
-      "topStories": [
-        {
-          "id": "f1b0c1ff147cf464",
-          "storyClusterId": "story-001",
-          "title": "Fashion’s Next Business Model: Rent It Out Before You Buy It",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjhabUM5R1NoaE5fTDl6QXRpUzkyQzhOcUJaSHNZdGdGeC1zNGRiTVhyWm1HMkFfaFhCUVltQmx5LTVxTzdBa3lSWFNfckhvU0Z3V1UyNzNLREFXaDVPMV9vazQ4S1Z3MUFZUXdFTk1DOHVkQ240aGlHaFZYLVJxclR3dGhaZ1pGZ0tTZmRtNm5VeE85QmlnQ2ZyN0xCU2xOUDE5eDEycVBsWGZXNFpR?oc=5",
-          "source": "forbes.com",
-          "publishedAt": "2026-11-29T20:30:05Z",
-          "polarity": 0.0006,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ],
+      "rejectedCandidateCounts": {},
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 11.4",
-          "evidenceArticleIds": [
-            "f1b0c1ff147cf464"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -5472,12 +5455,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "f1b0c1ff147cf464"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": -1.5
+      "changeFromPreviousScoredDay": null
     }
   ]
 }
