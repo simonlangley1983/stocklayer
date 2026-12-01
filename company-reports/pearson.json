@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:27:40.226424Z",
+  "generatedAt": "2026-12-01T07:51:13.426012Z",
   "company": {
     "companyName": "Pearson PLC",
     "ticker": "PSON.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-11-29",
-    "observationCount": 138,
-    "scoredDayCount": 129,
-    "latestScore": 59.1,
-    "latestScoreDate": "2026-11-29",
+    "periodEnd": "2026-11-30",
+    "observationCount": 139,
+    "scoredDayCount": 130,
+    "latestScore": 48.5,
+    "latestScoreDate": "2026-11-30",
     "series": [
       {
         "date": "2026-06-30",
@@ -1267,6 +1267,15 @@
         "sourceCount": 7,
         "confidence": 74.6,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-11-30",
+        "dailyScore": 48.5,
+        "rollingScore": 53.3,
+        "storyCount": 8,
+        "sourceCount": 8,
+        "confidence": 80.7,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1868,10 +1877,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 50.5,
+        "score": 50.4,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 83 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 84 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2049,6 +2058,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "be15cf794f478af6340a",
+      "type": "clinical",
+      "title": "If approved, new tamper-evident seals could help solve Pearson's bag-tag switching problem",
+      "date": "2026-11-30",
+      "status": "pending_review",
+      "reviewDate": "2027-05-29",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2l3RnRORkVpUW93cFZOWHU2RkpnX0dDV3dfNWREU1VKb19SdFFGd0pGMGlKQ29DZG9uNVE2Y2l6MU5wS2VFY2h3X2VhNzQ5U0hNb3ctR2NIYklNVVFQQjAtdzNid3BrWVBXMjV2OUw5RldXYTZIME9wV1dCTVV2RGJaQ1NoclNkMmlSM0xMSklaS0NFelFaVnJwekk2UkQxSnlQY190bVBsWTRvbnhTLVNMNFVPc2tKLWc?oc=5",
+          "publisher": "torontolife.com",
+          "date": "2026-11-30"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "a9824fcfec169b3f4d8b",
       "type": "regulatory_legal",
