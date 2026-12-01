@@ -7306,37 +7306,51 @@
     },
     {
       "date": "2026-11-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.4,
-      "confidence": 0.0,
+      "dailyScore": 51.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.3,
+      "confidence": 15.5,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 2,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 10,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "missing_company_alias": 2
+        "missing_company_alias": 9
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "fea288cb1feb18ec",
+          "storyClusterId": "story-001",
+          "title": "Modern Holly Golightlys wrapped up in their Burberry trenches would surely approve of this Uptown hotel Christmas collaboration",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10NWdPSVc1UGxiTlN5dy1MRGVvd2tFY2NXeHBuNnY0cXZaM0lfeDd0YzRaN2ZnQnFpMjVlOXBZUV9SS085LV9WQmpRSm9TRHlieWFBU2VfSEVTNjZqUTZaMkE0V3JLdzFUd1pDYWZwd3g?oc=5",
+          "source": "tatler.com",
+          "publishedAt": "2026-11-30T12:33:57Z",
+          "polarity": 0.0997,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.5",
+          "evidenceArticleIds": [
+            "fea288cb1feb18ec"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -11.8
     }
   ]
 }
