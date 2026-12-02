@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:20:09.467539Z",
+  "generatedAt": "2026-12-02T09:16:27.004044Z",
   "company": {
     "companyName": "British American Tobacco",
     "ticker": "BATS.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-11-30",
-    "observationCount": 141,
-    "scoredDayCount": 115,
-    "latestScore": 42.2,
-    "latestScoreDate": "2026-11-30",
+    "periodEnd": "2026-12-01",
+    "observationCount": 142,
+    "scoredDayCount": 116,
+    "latestScore": 52.8,
+    "latestScoreDate": "2026-12-01",
     "series": [
       {
         "date": "2026-06-30",
@@ -1294,6 +1294,15 @@
         "sourceCount": 57,
         "confidence": 64.5,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-01",
+        "dailyScore": 52.8,
+        "rollingScore": 48.5,
+        "storyCount": 52,
+        "sourceCount": 57,
+        "confidence": 83.0,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1888,17 +1897,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 46.4,
+    "score": 46.5,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 47.7,
+        "score": 47.8,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 76 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 77 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2076,6 +2085,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "c2d6e2ebab80a93612ae",
+      "type": "regulatory_legal",
+      "title": "Floyd Mayweather hit with RICO lawsuit alleging threats, stalking and brutal bat attack",
+      "date": "2026-12-01",
+      "status": "pending_review",
+      "reviewDate": "2027-05-30",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTl6RS1hVF9mQk9qMmJhaFNYV1NQLW1hRzB4aU51UlVWUlY3MW1SX1dKY0F6SFdfak9qdWwwLWowZFQtS3NUbi1BM0tQTXVpVmNCWGE5OHFzZXpBajAyMEhlQjJ2TExVUE1FSmFCb0gzS3QyZDByX09XVWhCQWhXZGtVeV9hZjVMQmVYWGpyd1g3blF6YW1qcGN2WWdKbmF0bVl5MUl3V1o2OFdmRm5DRnRyeGhfd0tUZ3RrRmZYU085VkU?oc=5",
+          "publisher": "mmamania.com",
+          "date": "2026-12-01"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "e3a99c452be8073dfa9f",
       "type": "leadership_restructuring",

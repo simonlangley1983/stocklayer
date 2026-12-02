@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:20:09.467539Z",
+  "generatedAt": "2026-12-02T09:16:27.004044Z",
   "company": {
     "companyName": "Coca-Cola HBC AG",
     "ticker": "CCH.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-11-30",
-    "observationCount": 140,
-    "scoredDayCount": 88,
-    "latestScore": 57.3,
-    "latestScoreDate": "2026-11-30",
+    "periodEnd": "2026-12-01",
+    "observationCount": 141,
+    "scoredDayCount": 89,
+    "latestScore": 60.1,
+    "latestScoreDate": "2026-12-01",
     "series": [
       {
         "date": "2026-06-15",
@@ -1285,6 +1285,15 @@
         "sourceCount": 6,
         "confidence": 72.6,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-01",
+        "dailyScore": 60.1,
+        "rollingScore": 56.3,
+        "storyCount": 3,
+        "sourceCount": 3,
+        "confidence": 53.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1879,17 +1888,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 59.4,
+    "score": 59.5,
     "label": "Positive",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.7,
+        "score": 55.9,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 64 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 65 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "themes",
@@ -2059,6 +2068,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "ace7169381ad90718057",
+      "type": "acquisition",
+      "title": "Coca-Cola HBC completes Coca-Cola Beverages Africa acquisition",
+      "date": "2026-12-01",
+      "status": "pending_review",
+      "reviewDate": "2027-05-30",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2tfMjRnQmNJb29nYWF1bzYybjV6V0NrcXZfMHB1YTF4M1lUU2xCb29RQVlCTzhaaDd3Z3ZJbDZwZEdUX281UjBzaF8wT1lURWJLTXA5c3lITlFJNF9Ca0Y2bVUtS0s3SGlsZWhkQVpNTl9kR1dybGJWUUhtanQxTm5uck42a2ZjNTNyYllRTWNvdDJxUl80b3F3?oc=5",
+          "publisher": "foodbev.com",
+          "date": "2026-12-01"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "d7c3855bf8c72da5b2be",
       "type": "acquisition",
