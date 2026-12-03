@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:43:30.417304Z",
+  "generatedAt": "2026-12-03T13:41:09.732013Z",
   "company": {
     "companyName": "Weir Group PLC",
     "ticker": "WEIR.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-01",
-    "observationCount": 140,
-    "scoredDayCount": 83,
-    "latestScore": 54.3,
-    "latestScoreDate": "2026-12-01",
+    "periodEnd": "2026-12-02",
+    "observationCount": 141,
+    "scoredDayCount": 84,
+    "latestScore": 56.5,
+    "latestScoreDate": "2026-12-02",
     "series": [
       {
         "date": "2026-06-30",
@@ -1285,6 +1285,15 @@
         "sourceCount": 8,
         "confidence": 72.5,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-02",
+        "dailyScore": 56.5,
+        "rollingScore": 53.7,
+        "storyCount": 16,
+        "sourceCount": 13,
+        "confidence": 85.1,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1886,10 +1895,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 51.8,
+        "score": 51.9,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 77 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 78 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2066,5 +2075,46 @@
       "significance": 1.554
     }
   ],
-  "persistentEvents": []
+  "persistentEvents": [
+    {
+      "id": "44addf959aaca71f1b4e",
+      "type": "acquisition",
+      "title": "Weir Group shares jump 4% on takeover speculation",
+      "date": "2026-12-02",
+      "status": "pending_review",
+      "reviewDate": "2027-05-31",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3BTLWVaaE0tOTlDSWdKb2RXY0NjVDZlN1BBRVF5dWJEMVhvZXN4eDFiOHd3ZlJqZjNUYkdCWFgyYUpyUEhnS3ZuUGhnbGNBS0RHUTlDa0UzeWVLSTNtUnYySVVVVFVZQ0dPWkJGZ2Nic3B4bEtnTFhYZHRINHRCVlpYdVM5VVJUbFdnZnBJMjRlbmRaZjRHbFBWa2dRVk5aakJCR0VwYkZOVWIxOXc4?oc=5",
+          "publisher": "investing.com",
+          "date": "2026-12-02"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "0d85f373f0d25515cc77",
+      "type": "acquisition",
+      "title": "Weir Group shares jump 4% on takeover speculation By Investing.com",
+      "date": "2026-12-02",
+      "status": "pending_review",
+      "reviewDate": "2027-05-31",
+      "direction": "Positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGdQWVd1aE9rcG14V2phN1dFMWZIS3Q0ZGhIbFo4MUhVNEhEbmVtdko1cWJGUm9EQTRoMEZvTlRsWWQ3amdFQnFoLU0yR2tlcDZ0VHZub0hQbndRVXpKTEhYb3NiVlN0RTgwMF8tOHRueWVnUTVNTzhvbG81SmpxZzdsQkY0V2VIMGxJT3VZdllqeEZpWFVKOTZCQllBdkRaZVNhNnY3N2NFS1YzY2c?oc=5",
+          "publisher": "ca.investing.com",
+          "date": "2026-12-02"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    }
+  ]
 }
