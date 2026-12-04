@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:29:34.156555Z",
+  "generatedAt": "2026-12-04T09:15:53.676861Z",
   "company": {
     "companyName": "Investec PLC",
     "ticker": "INVP.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-02",
-    "observationCount": 114,
-    "scoredDayCount": 83,
-    "latestScore": 49.1,
-    "latestScoreDate": "2026-12-02",
+    "periodEnd": "2026-12-03",
+    "observationCount": 115,
+    "scoredDayCount": 84,
+    "latestScore": 51.8,
+    "latestScoreDate": "2026-12-03",
     "series": [
       {
         "date": "2026-06-15",
@@ -1051,6 +1051,15 @@
         "sourceCount": 4,
         "confidence": 70.2,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-03",
+        "dailyScore": 51.8,
+        "rollingScore": 52.3,
+        "storyCount": 4,
+        "sourceCount": 4,
+        "confidence": 56.7,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1791,17 +1800,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 60.7,
+    "score": 60.6,
     "label": "Positive",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.9,
+        "score": 52.8,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 74 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 75 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -1997,6 +2006,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "cb9235f9842bdff3c865",
+      "type": "acquisition",
+      "title": "Global Smaller Companies Trust Acquires 100,000 Shares at 192.40p via Investec Bank",
+      "date": "2026-12-03",
+      "status": "pending_review",
+      "reviewDate": "2027-06-01",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaTMyV2h0ZVJPZ3g5Mm9ZMHMzcm9PQnIyaTMtaE9ROG1HWjZYSlhud2NxX1pKV0E4NUFud0JvWjJ2TWRaVjh3RnRIRjh1TDBaWWs1c0hTQTlsMG1vY0ZGbE9SVjBid1NaNHVUTG5RMmJfa0g0WnF1dFlfQUZuVGhlWkhESHA0b1RtTS1STmR5aHNZcWVfQUFRM2Z4eHRLY3hBTWhFNHg4ZG1LLTUzMFU2ZmJ6bktzZXpmQllXcmw1dVFnZEJqc2Qw?oc=5",
+          "publisher": "kalkinemedia.com",
+          "date": "2026-12-03"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "ca101daa4778a1048344",
       "type": "acquisition",
