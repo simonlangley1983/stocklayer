@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:26:00.848068Z",
+  "generatedAt": "2026-12-05T04:37:03.758220Z",
   "company": {
     "companyName": "Alliance Witan PLC",
     "ticker": "ALW.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-03",
-    "observationCount": 147,
-    "scoredDayCount": 46,
-    "latestScore": 50.6,
-    "latestScoreDate": "2026-12-03",
+    "periodEnd": "2026-12-04",
+    "observationCount": 148,
+    "scoredDayCount": 47,
+    "latestScore": 54.1,
+    "latestScoreDate": "2026-12-04",
     "series": [
       {
         "date": "2026-06-30",
@@ -1348,6 +1348,15 @@
         "sourceCount": 2,
         "confidence": 32.0,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-04",
+        "dailyScore": 54.1,
+        "rollingScore": 51.9,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 16.2,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2022,10 +2031,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.0,
+        "score": 52.1,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 31 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 32 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "themes",
@@ -2203,5 +2212,26 @@
       "significance": 1.08
     }
   ],
-  "persistentEvents": []
+  "persistentEvents": [
+    {
+      "id": "9a5ca6d138fdffb40c69",
+      "type": "acquisition",
+      "title": "Alliance Witan Acquires 200,000 Shares at 1,361.5265p, Adjusting Voting Rights to 358.9 Million",
+      "date": "2026-12-04",
+      "status": "pending_review",
+      "reviewDate": "2027-06-02",
+      "direction": "Positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdXRucnlGYzhmb2Q1MkdsMjdFQlhnaUJyVUl5R0h6TFoyeS05X0J4bFItVjkxVlc4Y3lmWEdWbkJkUllBZXJRalgzSHZtRklBVkltLW5lendjTklkaERtbHV0Q3NQZ0E5bWR3VHpnVFc3NlJaUXR6cS1yVjBUd0JzN2NRX3lTRC1BSlZlamQ3NndabU1LNmlCLWdvUUc2bzFjSjB5dUxoMnNlbGx6dGp5TlBXTXNmUkdpeThKV1QwWFBhdTFQQU9pay1UVnNtMEVUbHRN?oc=5",
+          "publisher": "kalkinemedia.com",
+          "date": "2026-12-04"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    }
+  ]
 }
