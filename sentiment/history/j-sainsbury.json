@@ -5598,35 +5598,61 @@
     },
     {
       "date": "2026-12-04",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.0,
-      "confidence": 0.0,
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.8,
+      "confidence": 31.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 2,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.0295,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "0e67b3429651f3bc",
+          "storyClusterId": "story-001",
+          "title": "J Sainsbury plc (SBRYL.XC) Seasonal returns chart",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmVm85SlVSNGsyR3FlT3IzbF9EWXdxRjhyNlVJMVRoNmd5TWNHR29ELW5YQ1BWOWFuSHFuMHdWRzU5WnBUZVVnQVBnVU5TN1dpWUlsREtpUU96cTNnYjV4VDBSZ2g4SDA?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-04T10:47:27Z",
+          "polarity": -0.0371,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "0a8cfa85c527d060",
+          "storyClusterId": "story-002",
+          "title": "J Sainsbury plc in the Spotlight: What Is Driving Investor Attention and What Comes Next? (LSE:SBRY)",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2dTbVU1ZDNkWXphQm04UHNyQy1RdWxyZmppbXR2cWxIdFotOEJmcDRPRHZuaWdQcTRUekg5RG00dW5lQTQydWRPOG90Rlo2U2dUSTh3SUNxUGFLMGJ2RnczS1BJVE5wZmlmSUdTWHpPZzBXUDZCMXdzclU4Ykh1NE9YSHFPR1JkODY0N2hPa1UtQ3Awdy1mWW9hTjNQWlYwNUtFNVRpNmxiV3FWUVBNTVhpU1RuV1llTUkxWEJ5OVVFbVVDcnlWeg?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-04T14:48:00Z",
+          "polarity": 0.0219,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 31.8",
+          "evidenceArticleIds": [
+            "0e67b3429651f3bc",
+            "0a8cfa85c527d060"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -9.0
     }
   ]
 }

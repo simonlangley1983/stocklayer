@@ -5295,38 +5295,64 @@
     },
     {
       "date": "2026-12-04",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.4,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.9,
+      "confidence": 32.0,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 42,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 32,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 2,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.0378,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 18,
-        "missing_company_alias": 24
+        "ambiguous_company_without_alias": 21,
+        "missing_company_alias": 9
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "2a45532162989fe2",
+          "storyClusterId": "story-001",
+          "title": "Admiral Group PLC (FLN.HA) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZQ2tEbTNCUmZxal9wVnM5bERoSDhmZ1JaZF9BNm5KU19hb3JVLTNEbXI3R01HLXhjbkp5OW1BMHE2MFFFYmxWR3g1bVVGb051VXZqWFpyNjFuU25PSkF1Nmo2RWw?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-04T12:51:33Z",
+          "polarity": -0.0567,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "118ef684fae06378",
+          "storyClusterId": "story-002",
+          "title": "Admiral Group plc in the Spotlight: What Is Driving Investor Attention and What Comes Next? (LSE:ADM)",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3ZFRXZnNUVmdGhBMmtvbS1zQkw0T1pnZWZzTnpnX1VTbElCUnlkY0tpQ1hVN0tYOGFzUGJFYmhaTUR0bXhGdEFRekxUSVk3RFI2NTVmWnZNTTZGQXR6TEpnOE84SURYNlhObUhhSlQ4d1A4T3EtRjRObEY5UjlmVzdJVldydG5PdXNwRWdyV1RWeC14ek1CSmVSeF9MYkdEUzRKTERTMk5WUXBfRlEtTFpOQkpnUFV2d0RpNW9QVnJXdXBPZW9sNHZsbTA0Zw?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-04T14:48:00Z",
+          "polarity": 0.0189,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 32.0",
+          "evidenceArticleIds": [
+            "2a45532162989fe2",
+            "118ef684fae06378"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -10.4
     }
   ]
 }
