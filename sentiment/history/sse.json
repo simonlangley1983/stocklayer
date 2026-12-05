@@ -6092,6 +6092,91 @@
         }
       ],
       "changeFromPreviousScoredDay": -0.8
+    },
+    {
+      "date": "2026-12-04",
+      "dailyScore": 31.1,
+      "dailyLabel": "Negative",
+      "rollingScore": 47.7,
+      "confidence": 57.8,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 49,
+      "eligibleArticleCount": 3,
+      "storyCount": 3,
+      "effectiveStoryCount": 3.0,
+      "sourceCount": 3,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 2,
+      "dispersion": 0.4303,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 12,
+        "missing_company_alias": 34
+      },
+      "topStories": [
+        {
+          "id": "5a43bc1e4ffacac9",
+          "storyClusterId": "story-003",
+          "title": "£3bn Scottish hydro power project in doubt as SSE criticises UK regulator",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWQycGRieGoyWmc5R0hpbGRiR3U1X2NTSXFpRWctckxCdy1aaExHRzhrYWZDOGJwOG84MXhkUW5IYmhXZTVxcXVnVktka2F4c2tsTHN4VFB1QlljLVBPSmEzUWljQlVHUzg2TUpCSmNFY1otOWJkdkJKQXFIaXNINGR4RGRGQ3h6U1pKOXhLallDWFl3SUJUNTVCeEhMMXNvdkZxbUl3?oc=5",
+          "source": "thenational.scot",
+          "publishedAt": "2026-12-04T21:28:07Z",
+          "polarity": -0.9438,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "98935f5d15f84791",
+          "storyClusterId": "story-001",
+          "title": "SSE criticises Ofgem decision over £1.4 billion Loch Lochy energy project",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNclEzYWxPOVBzRDYxQmVuMUtCT3Z2X3dfZFJMN0hHV19YdGZNeTl6aVI0LUF1VFVjeHVOSVRhN2JnYklwYjRLMktuR25KN01Hcno4cW54N2NpQ0pzaWRRNFZjUF9kMi1qVWJZU3BYNEp6TmRJSUNod055alRTTFc3Tlc5dU9BMHNxZ2hiYmZLNF91QkdRSmNzQTRR?oc=5",
+          "source": "heraldscotland.com",
+          "publishedAt": "2026-12-04T16:35:57Z",
+          "polarity": -0.9215,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "b50f89e84b4f0fc3",
+          "storyClusterId": "story-002",
+          "title": "SSE PLC (XY57) Bond Price and Quote",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02MURlNHViRjBSM19aZEpSU3VsNjhSd29WYk5ZdUR0aXpGU2NTQ2w2dXlURVk3NEFhZ09US3laclg3anBVOThZRlhjSE8wMEJHNHVHajJMcUFKbXpOLURKRGY2aEIybURmYTJ4bUlfU0k?oc=5",
+          "source": "londonstockexchange.com",
+          "publishedAt": "2026-12-04T18:32:40Z",
+          "polarity": -0.02,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 17.6 points",
+          "evidenceArticleIds": [
+            "5a43bc1e4ffacac9",
+            "98935f5d15f84791",
+            "b50f89e84b4f0fc3"
+          ]
+        },
+        {
+          "type": "bad_press",
+          "direction": "negative",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Daily press score is 31.1",
+          "evidenceArticleIds": [
+            "5a43bc1e4ffacac9",
+            "98935f5d15f84791",
+            "b50f89e84b4f0fc3"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -17.6
     }
   ]
 }
