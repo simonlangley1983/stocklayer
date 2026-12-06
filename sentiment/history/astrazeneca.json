@@ -13709,6 +13709,88 @@
         }
       ],
       "changeFromPreviousScoredDay": 13.4
+    },
+    {
+      "date": "2026-12-05",
+      "dailyScore": 47.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 56.5,
+      "confidence": 52.4,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 6,
+      "eligibleArticleCount": 3,
+      "storyCount": 3,
+      "effectiveStoryCount": 3.0,
+      "sourceCount": 3,
+      "positiveStoryCount": 1,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 1,
+      "dispersion": 0.3123,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 3
+      },
+      "topStories": [
+        {
+          "id": "49025a84d9bcd94d",
+          "storyClusterId": "story-003",
+          "title": "AstraZeneca hacked? Inception claims data on 751,000 patients",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXRxOGFqZ2NXRUs2dTlSVjRyM3pRb3BXQWQta0NBdHZtMEtXYTRsdjlvOGNUZTVyVndwTU9KaVhXQUdGU2NVRmxleHVVVDdDX1lvSkFSeHVSaVhWVUs3WTJud1l5cF9hSGpSOTlYVExpaFg4RmplS0NQZERLQUdtLXZJSHRETDJ5YlFqMjFKZDAyT0R4b1VkMnhadw?oc=5",
+          "source": "pasqualepillitteri.it",
+          "publishedAt": "2026-12-05T13:31:43Z",
+          "polarity": -0.5155,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "feb497e2f9f8e13d",
+          "storyClusterId": "story-002",
+          "title": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTZUMi1iWmpoa3U0ZUc1SkwzODRoSEVXbVVVS2hMS01paVl2b01fb3Y1c3l3RFRqbGctM192ckZUU0ktSDlGNTZzWGJianpmcnVFYl85X0hOT0JLZTZBV1BmallpOXNmSlJOOWJnMmNadEt3Q3RIRk96ZFd4SGIySWhxQmk1Z1l2aGExM19uWHFsTXluVnRKZ3kxdw?oc=5",
+          "source": "finance.yahoo.com",
+          "publishedAt": "2026-12-05T12:57:28Z",
+          "polarity": 0.2244,
+          "sentiment": "Positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "630eba063d45095a",
+          "storyClusterId": "story-001",
+          "title": "AstraZeneca (AZN): Fundamental Analysis, Valuation & Technical Structure",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wX3dveVQwVkg5TTg2cV92dmdwZkNLTjlzVzdteV9NS2xsYjlPTjAxMVBXTEZPeWFfaFRRNHFFWXdIUFY2dWN1ekJ5Tkg1bDdtX1VQSlZyNThkZw?oc=5",
+          "source": "journalarta.com",
+          "publishedAt": "2026-12-05T09:31:16Z",
+          "polarity": 0.0226,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "cybersecurity_incident",
+          "direction": "negative",
+          "severity": "critical",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "49025a84d9bcd94d"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 21.2 points",
+          "evidenceArticleIds": [
+            "49025a84d9bcd94d",
+            "feb497e2f9f8e13d",
+            "630eba063d45095a"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -21.2
     }
   ]
 }

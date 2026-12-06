@@ -5688,6 +5688,65 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-05",
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.7,
+      "confidence": 11.4,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 79,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 70,
+        "missing_company_alias": 8
+      },
+      "topStories": [
+        {
+          "id": "f114dcab3f1b11ba",
+          "storyClusterId": "story-001",
+          "title": "The Met’s Next Fashion Exhibition Is All About Something Already Hanging in Your Closet",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUlwcktfSUVWdTg4Q1d5WWRmaUI5WXNKV09zNTNhOVM2OUZJU3F5M1BVVGp3UzhVMElZVkdtMUpqMkgyWFAtTEVWdGxQSDE2eE03MVZlUzhrVXNRR2NHTXd6SXVhUEFuSDQ0NndYRW5VNGRtbDNXd25vX2pmMVE5NTZqUG5JMWRmY2c5Wi1IUVFKLU94WjVlTnoyd0FoenEyb0I4RGk5eWFXNUFn?oc=5",
+          "source": "graziamagazine.com",
+          "publishedAt": "2026-12-05T14:06:43Z",
+          "polarity": -0.0115,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 11.4",
+          "evidenceArticleIds": [
+            "f114dcab3f1b11ba"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "f114dcab3f1b11ba"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -7.5
     }
   ]
 }
