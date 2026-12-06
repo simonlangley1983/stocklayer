@@ -6733,35 +6733,49 @@
     },
     {
       "date": "2026-12-05",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.6,
-      "confidence": 0.0,
+      "dailyScore": 48.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.3,
+      "confidence": 15.6,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "a7e878737e3cfa69",
+          "storyClusterId": "story-001",
+          "title": "Spirax Group plc (1LNB.F) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PTHRGdWFuMFhpaEF2V3RQM1RMZk12cTN0RUNuc1UzMy1pWGtEU3VwSDhGZlVBM2xBclJlZ3A5Z045MjdVb1VlTUNGckpGMlZZMnlHLVhBTTBRLWJlakxkU0xGNHc?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-05T10:15:30Z",
+          "polarity": -0.087,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.6",
+          "evidenceArticleIds": [
+            "a7e878737e3cfa69"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -17.1
     }
   ]
 }

@@ -5691,49 +5691,35 @@
     },
     {
       "date": "2026-12-05",
-      "dailyScore": 49.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.7,
-      "confidence": 11.4,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.8,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 79,
-      "eligibleArticleCount": 1,
-      "storyCount": 1,
-      "effectiveStoryCount": 1.0,
-      "sourceCount": 1,
+      "candidateCount": 21,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 1,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 70,
-        "missing_company_alias": 8
+        "ambiguous_company_without_alias": 19,
+        "missing_company_alias": 2
       },
-      "topStories": [
-        {
-          "id": "f114dcab3f1b11ba",
-          "storyClusterId": "story-001",
-          "title": "The Met’s Next Fashion Exhibition Is All About Something Already Hanging in Your Closet",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUlwcktfSUVWdTg4Q1d5WWRmaUI5WXNKV09zNTNhOVM2OUZJU3F5M1BVVGp3UzhVMElZVkdtMUpqMkgyWFAtTEVWdGxQSDE2eE03MVZlUzhrVXNRR2NHTXd6SXVhUEFuSDQ0NndYRW5VNGRtbDNXd25vX2pmMVE5NTZqUG5JMWRmY2c5Wi1IUVFKLU94WjVlTnoyd0FoenEyb0I4RGk5eWFXNUFn?oc=5",
-          "source": "graziamagazine.com",
-          "publishedAt": "2026-12-05T14:06:43Z",
-          "polarity": -0.0115,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ],
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 11.4",
-          "evidenceArticleIds": [
-            "f114dcab3f1b11ba"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -5741,12 +5727,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "f114dcab3f1b11ba"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": -7.5
+      "changeFromPreviousScoredDay": null
     }
   ]
 }
