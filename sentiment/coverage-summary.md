@@ -1,7 +1,7 @@
 ## Press collection coverage
 
-Period: 2026-09-07 to 2026-12-05
+Period: 2026-09-08 to 2026-12-06
 
-Completed: 8364/9000 company-days (92.93%). Pending: 636.
+Completed: 8300/9000 company-days (92.22%). Pending: 700.
 
-With eligible news: 6212. Successful checks with no eligible news: 2152. Latest day checked: 99/100 companies.
+With eligible news: 6188. Successful checks with no eligible news: 2112. Latest day checked: 1/100 companies.
