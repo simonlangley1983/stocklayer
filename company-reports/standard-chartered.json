@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:03:42.403564Z",
+  "generatedAt": "2026-12-07T04:28:11.573933Z",
   "company": {
     "companyName": "Standard Chartered PLC",
     "ticker": "STAN.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-05",
-    "periodEnd": "2026-12-05",
-    "observationCount": 142,
-    "scoredDayCount": 137,
-    "latestScore": 34.3,
-    "latestScoreDate": "2026-12-05",
+    "periodEnd": "2026-12-06",
+    "observationCount": 143,
+    "scoredDayCount": 138,
+    "latestScore": 28.3,
+    "latestScoreDate": "2026-12-06",
     "series": [
       {
         "date": "2026-07-05",
@@ -1303,6 +1303,15 @@
         "sourceCount": 10,
         "confidence": 87.4,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-06",
+        "dailyScore": 28.3,
+        "rollingScore": 41.7,
+        "storyCount": 47,
+        "sourceCount": 49,
+        "confidence": 93.9,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1377,16 +1386,6 @@
         "significance": 1.609
       },
       {
-        "date": "2026-11-26",
-        "type": "cybersecurity_incident",
-        "title": "Standard Chartered-backed Zodia Custody hit by client data breach",
-        "source": "crypto.news",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlVZcnUyY1dIUjZuMXp4T2ZNRmhRM1Rmdnp0akhCanBueS1CWVF0a2xYRDBmV2c0WVdRajM5ZmRad3doRHdzb1ZMOUpQN0otd3YxMlRCdXZTTVpmZklzcU5CQzdQOENQSmFPZkdGQklmYVNSYkh0M2NoWGQ0NzFuZHRtNUdFZDlDSWQ2OGZCMA?oc=5",
-        "direction": "negative",
-        "detail": null,
-        "significance": 1.606
-      },
-      {
         "date": "2026-12-04",
         "type": "sentiment_drop",
         "title": "Standard Chartered Slashes Bitcoin 2030 Forecast to $250K on Security Fears",
@@ -1397,14 +1396,24 @@
         "significance": 1.607
       },
       {
-        "date": "2026-12-04",
-        "type": "sentiment_drop",
-        "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-        "source": "bitcoinmagazine.com",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwUV9LYkJYVUF2d2FBUDZvMkJBZ3FPVlo3YmlwNWN2M25DMndGUDFTNkhhTHlTNmJFekRjczBWbkp5TDBnMkpMcFBaUWh3OFZpcXBteTZZVldIam53REQzRmx2VnRmc0kzVUcxa2R0SVBtOUN5aW1nbUF5Q2tKREU?oc=5",
+        "date": "2026-12-06",
+        "type": "bad_press",
+        "title": "Standard Chartered Digital Banking Goes Down Across Asia and Africa as Cyber Controls Kick In",
+        "source": "finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1udDVQVGVmcXo3TjJZbmFmc0VxWFFJbXZ6WHBsbmpXYVFza3N6SnNZWkpla3VZdTEwXzZsV1JuYzdOOGMzVDR1SzVqaldCaXU5OE1yU3lxSlgyc0E5MUdzdHFKaVFkMk9HZUFjNm9VVTE4bVRiTFE?oc=5",
         "direction": "negative",
-        "detail": "Daily score decreased by 23.2 points",
-        "significance": 1.605
+        "detail": "Daily press score is 28.3",
+        "significance": 1.611
+      },
+      {
+        "date": "2026-12-06",
+        "type": "bad_press",
+        "title": "Standard Chartered Banking Services Still Down After 48 Hours, Users Lambast Online",
+        "source": "businesstoday.com.my",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGJpaWE3VlJOWGJITVpGcHlwVXFaY2FuS0Z6Q09JMXJOM2RIYnNRemY0Z2pVQTZ6cElsSkdZS0ZhU2lXdzBvd1JUOWlyMk9DcW14T2lMUURickpubEZxQ0lVc09LUXRpb2YzZzc4cUhlZlFENEEwWkVNTl92LVhabzJ0VW9iZDF3cUhQU0otbTFQZm1zaWQtWjNpUS1hRG54MHROc3FwSUU1TXd4UHExU3dodnRtZDZUcDFkRk9TTGQxcHN4Z1E?oc=5",
+        "direction": "negative",
+        "detail": "Daily press score is 28.3",
+        "significance": 1.609
       }
     ]
   },
@@ -1897,17 +1906,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 45.9,
+    "score": 45.7,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 54.3,
+        "score": 53.6,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 81 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 82 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2054,16 +2063,6 @@
       "significance": 1.609
     },
     {
-      "date": "2026-11-26",
-      "type": "cybersecurity_incident",
-      "title": "Standard Chartered-backed Zodia Custody hit by client data breach",
-      "source": "crypto.news",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlVZcnUyY1dIUjZuMXp4T2ZNRmhRM1Rmdnp0akhCanBueS1CWVF0a2xYRDBmV2c0WVdRajM5ZmRad3doRHdzb1ZMOUpQN0otd3YxMlRCdXZTTVpmZklzcU5CQzdQOENQSmFPZkdGQklmYVNSYkh0M2NoWGQ0NzFuZHRtNUdFZDlDSWQ2OGZCMA?oc=5",
-      "direction": "negative",
-      "detail": null,
-      "significance": 1.606
-    },
-    {
       "date": "2026-12-04",
       "type": "sentiment_drop",
       "title": "Standard Chartered Slashes Bitcoin 2030 Forecast to $250K on Security Fears",
@@ -2074,14 +2073,24 @@
       "significance": 1.607
     },
     {
-      "date": "2026-12-04",
-      "type": "sentiment_drop",
-      "title": "Standard Chartered Slashes Bitcoin Forecast to $60,000 on Quantum Fears",
-      "source": "bitcoinmagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwUV9LYkJYVUF2d2FBUDZvMkJBZ3FPVlo3YmlwNWN2M25DMndGUDFTNkhhTHlTNmJFekRjczBWbkp5TDBnMkpMcFBaUWh3OFZpcXBteTZZVldIam53REQzRmx2VnRmc0kzVUcxa2R0SVBtOUN5aW1nbUF5Q2tKREU?oc=5",
+      "date": "2026-12-06",
+      "type": "bad_press",
+      "title": "Standard Chartered Digital Banking Goes Down Across Asia and Africa as Cyber Controls Kick In",
+      "source": "finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1udDVQVGVmcXo3TjJZbmFmc0VxWFFJbXZ6WHBsbmpXYVFza3N6SnNZWkpla3VZdTEwXzZsV1JuYzdOOGMzVDR1SzVqaldCaXU5OE1yU3lxSlgyc0E5MUdzdHFKaVFkMk9HZUFjNm9VVTE4bVRiTFE?oc=5",
       "direction": "negative",
-      "detail": "Daily score decreased by 23.2 points",
-      "significance": 1.605
+      "detail": "Daily press score is 28.3",
+      "significance": 1.611
+    },
+    {
+      "date": "2026-12-06",
+      "type": "bad_press",
+      "title": "Standard Chartered Banking Services Still Down After 48 Hours, Users Lambast Online",
+      "source": "businesstoday.com.my",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGJpaWE3VlJOWGJITVpGcHlwVXFaY2FuS0Z6Q09JMXJOM2RIYnNRemY0Z2pVQTZ6cElsSkdZS0ZhU2lXdzBvd1JUOWlyMk9DcW14T2lMUURickpubEZxQ0lVc09LUXRpb2YzZzc4cUhlZlFENEEwWkVNTl92LVhabzJ0VW9iZDF3cUhQU0otbTFQZm1zaWQtWjNpUS1hRG54MHROc3FwSUU1TXd4UHExU3dodnRtZDZUcDFkRk9TTGQxcHN4Z1E?oc=5",
+      "direction": "negative",
+      "detail": "Daily press score is 28.3",
+      "significance": 1.609
     }
   ],
   "persistentEvents": [

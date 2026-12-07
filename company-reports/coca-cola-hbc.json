@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T04:03:42.403564Z",
+  "generatedAt": "2026-12-07T04:28:11.573933Z",
   "company": {
     "companyName": "Coca-Cola HBC AG",
     "ticker": "CCH.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-05",
-    "observationCount": 145,
-    "scoredDayCount": 93,
-    "latestScore": 55.1,
-    "latestScoreDate": "2026-12-05",
+    "periodEnd": "2026-12-06",
+    "observationCount": 146,
+    "scoredDayCount": 94,
+    "latestScore": 65.6,
+    "latestScoreDate": "2026-12-06",
     "series": [
       {
         "date": "2026-06-15",
@@ -1330,6 +1330,15 @@
         "sourceCount": 2,
         "confidence": 33.6,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-06",
+        "dailyScore": 65.6,
+        "rollingScore": 55.3,
+        "storyCount": 2,
+        "sourceCount": 2,
+        "confidence": 37.8,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1924,17 +1933,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 59.4,
+    "score": 59.5,
     "label": "Positive",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.7,
+        "score": 56.0,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 67 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 68 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "themes",
@@ -2104,6 +2113,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "071d449cf171698dd376",
+      "type": "acquisition",
+      "title": "Coca-Cola HBC completes $2.6B acquisition of CCBA, bringing Ethiopia’s largest bottler under new ownership",
+      "date": "2026-12-06",
+      "status": "pending_review",
+      "reviewDate": "2027-06-04",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaDdIOWxRTFBBdHdPMnB0bUxXWkxneXdFYWhFakNuY1FWSnE5SGFzZzFzb2FPTTFoS2ZkWlhKZlhzaHZJT2tCaDRFcE8yY01wQTd6bkRoOEkzcUZfZEZlMUU3eDhMLUtxLV83NWhrNHlRenpJQUl4WXR0am54YU1CSWRKQjZWZV9aM0V3VDQ4bklUSzhZb01xSGZGaUFieERVTldrMm5UX3dUZmE0ckFoSktERWZoVEd6MDh5dXhwdkJZNFB3MXd5Z0hqVkU0Rzc1UnpPakpYaHVaWlE?oc=5",
+          "publisher": "capitalethiopia.com",
+          "date": "2026-12-06"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "b8aa2ae2aa91b64cf716",
       "type": "acquisition",
