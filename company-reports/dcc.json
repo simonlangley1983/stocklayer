@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:36:54.548207Z",
+  "generatedAt": "2026-12-08T05:46:32.781885Z",
   "company": {
     "companyName": "DCC PLC",
     "ticker": "DCC.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-06",
-    "observationCount": 165,
-    "scoredDayCount": 118,
-    "latestScore": 49.4,
-    "latestScoreDate": "2026-12-05",
+    "periodEnd": "2026-12-07",
+    "observationCount": 166,
+    "scoredDayCount": 119,
+    "latestScore": 48.6,
+    "latestScoreDate": "2026-12-07",
     "series": [
       {
         "date": "2026-06-15",
@@ -1510,6 +1510,15 @@
         "sourceCount": 0,
         "confidence": 0.0,
         "coverageStatus": "no_coverage"
+      },
+      {
+        "date": "2026-12-07",
+        "dailyScore": 48.6,
+        "rollingScore": 50.0,
+        "storyCount": 15,
+        "sourceCount": 5,
+        "confidence": 76.8,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2184,10 +2193,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 51.5,
+        "score": 51.4,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 68 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 69 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2374,6 +2383,86 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "cab75ab1c66910c42aee",
+      "type": "acquisition",
+      "title": "Goldman Sachs Discloses DCC Energy Plc Share and CFD Dealings Amid Consortium Takeover Bid",
+      "date": "2026-12-07",
+      "status": "pending_review",
+      "reviewDate": "2027-06-05",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlJhTWV0SnFKQ1p4SWxzRlBkRTVFUS1nc0lYWXhYQzk0V3kzNHROVXJDTVdGeXg3OUl5R2VKc3RxRHVsTDdXY3kwbEpoSkxEd1Nka2otNHpxU0t0WmVhaVVsbHFlV3pnUVVwZV9YbC1kam5iU3JzR0hzbUhfMDM2OERtcm9GbzduVEl1U253WlRhakJhU3JVVS1sSnRubngzTEQ0TnI1VVFCN0ZVU05PMHlQRHBkZjR0T3RHMjNSY1lraHYweHpRaTZaQQ?oc=5",
+          "publisher": "kalkine.co.uk",
+          "date": "2026-12-07"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "b99e849ee3d81e660a07",
+      "type": "acquisition",
+      "title": "J.P. Morgan Securities Plc Discloses Dealing in DCC Energy plc Shares Under Irish Takeover Panel Rules",
+      "date": "2026-12-07",
+      "status": "pending_review",
+      "reviewDate": "2027-06-05",
+      "direction": "Slightly negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdThQc1RFMXRpSWFMYzFpdzdNRlZFSVBQbEtmdmNMNEtSU1B2aXdSVl9DQ3NtOTUzdy1RTFhib3BfVDVXWDhzbFpSaURhSUt3Umd2VWU3T2dLTDhYbS1YRW9BYVBQM0ZERXhWQnhUM1ZTWHFmdV84UUhZQVl2UW5weVdnd2Rib0NsWXk4WDBUMW8wdm1XVC1LTHR0QWlLd2RHWnhpaWJrbXhLUGMxRDl1UU9kWm9heWNRUndhUFFUQWdhZ0M2V1hrdUlTalhyUkxFdm5wcUZPckE?oc=5",
+          "publisher": "kalkine.co.uk",
+          "date": "2026-12-07"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "61360c104c4140b35c5d",
+      "type": "acquisition",
+      "title": "Barclays Capital Securities Reports 3.22% Stake in DCC Energy PLC Amid ECP and KKR Acquisition Proposal",
+      "date": "2026-12-07",
+      "status": "pending_review",
+      "reviewDate": "2027-06-05",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVGVDZXJvN3M4Vk1hWFRZRGJwSzA3aFVjanhUeXd6MllRWU56T1JJVmhEeU40WHE3UDhoTFpFcHgxRXdHRVN2aWhEQkEwUFBNVTlmT1A4NDlDVU9wWlJsd3NhOHZjY19Qd2JNZEJ0REgzTV9HVU0xcUV2MjF4MUFZa2VZNS01RURHUWFJbnpaUXlDY1JFcjEza0dZYnFEd0FsSkRsR1psd1hqMVhiSm1aU2hMOE9XVDVmVlhpenhGODhaR3NYeUlCNUJtQlJjMTFvakwyMmFtU1UtUi15SU1WQkl3?oc=5",
+          "publisher": "kalkinemedia.com",
+          "date": "2026-12-07"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "042c021dd8e7e187575b",
+      "type": "acquisition",
+      "title": "BNP Paribas Financial Markets Reports DCC Energy Plc Share Dealings on 4 December 2026 Amid ECP and KKR Takeover",
+      "date": "2026-12-07",
+      "status": "pending_review",
+      "reviewDate": "2027-06-05",
+      "direction": "Slightly negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTVBDYTVlcFZIb1JlMlpBNm1YYXBUZmZNanVIRlRNeUNrc0lSVTROUGNTZUtvZmtmRmtaYjMyeWZkQ2NOc2pyOW5HUlFSMnFEYm9tNTJOOXF4bURtTWNkcDZuZzFYaV9mblQ3OUg3YmRzbURlMS02emd6cHU2b21CSnV1Sm1wbVpwaEw1MGZ4eW8yTFN3a1BLU2lwb0VUOFhNMmM3YmhuYnVWNUp3MFB3X2VsRno3ekJGM1RnOWJHVWpyU1ZvemdSQ3J5SGQzZmJpNVVvQnJCYk5ic1JoTWZvR1BVdFQ3TTly?oc=5",
+          "publisher": "kalkine.co.uk",
+          "date": "2026-12-07"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "e10d6aa5c89e8702ddb7",
       "type": "acquisition",
