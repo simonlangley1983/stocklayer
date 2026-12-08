@@ -8853,73 +8853,35 @@
     },
     {
       "date": "2026-12-07",
-      "dailyScore": 50.6,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.0,
-      "confidence": 25.3,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 53.4,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 96,
-      "eligibleArticleCount": 3,
-      "storyCount": 3,
-      "effectiveStoryCount": 3.0,
-      "sourceCount": 1,
+      "candidateCount": 28,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 3,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
-      "dispersion": 0.0048,
+      "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 89,
-        "missing_company_alias": 4
+        "ambiguous_company_without_alias": 27,
+        "missing_company_alias": 1
       },
-      "topStories": [
-        {
-          "id": "d2d2e51d99ff7be3",
-          "storyClusterId": "story-001",
-          "title": "REG - Barclays PLC Adv Medical Solutns. - Form 8.3 ADVANCED MEDICAL SOLUTIONS GROUP PLC",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZlR5RGxSaTZFMW10STM5MDkxYTlWRi1VZGtGTXZlMUhIOXUtb0VGeUdQLXlUelMxbmhzdmRhQmk3d3d0aFZkMDFyQjh2Qk1sYWlYR0JUb0NzYzVZaTNCOHJuNHhaM0VrOUN1aUdYNEZnOGpZQlBnQ3A2ejNtRGctemZXb0lXTlhRUGcyS18wMFluWDdJZUctNkFZWjZSVUZhT0NHM0YtSzhXaHlYazEzQ0QxV2c3VEk1WlFxN0FVTmF6SDJQMmhxdHpFVF9CVjQ0VG5LR1RMUjBsWkItNE40MHFtX3BFcFQyRTNtSHBDTQ?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-07T11:27:53Z",
-          "polarity": 0.0266,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "c2e45e4c270f5a83",
-          "storyClusterId": "story-002",
-          "title": "REG - Barclays PLC Spire Healthcare Grp - Form 8.3 SPIRE HEALTHCARE GROUP PLC",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa1plLUd5V2praWZNb3VaMGh6MGZlbFk3Qzc0OEpzSEFxNURGX19JOHNkLUg1ckRKTzI1em45YW9ZZXY3bDZqeFo1NEt0TnFLbmI5ME5ZTWZzaGZjWnJRR2NqMUJsY0Q4VjZtQXl5TW11VDVSQW5PRTh0YkxlRTdqaEdKSkc4SGdFLW9scGhIMHFiRGtsUEUtZ25DLVZFVGQxc3BsWTNZZF9oZWM0ZVBxMFlFeDZpOExRbkIzdEVZMEtoWHJSTXVTY1NJVE5SV0JwNW13bFp6b3JFdUk1UWpqdUR5TQ?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-07T11:28:01Z",
-          "polarity": 0.0196,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "b18e65f2a7a53978",
-          "storyClusterId": "story-003",
-          "title": "REG - Barclays PLC SEGRO PLC - Form 8.3 SEGRO PLC Replacement",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2tvOE00WGdnMGF5TElQOU9ZeTMtRTdCcW12QmRLZmNpRkcwRFE5RjEzdlUtSk9CVXgxRUdQbTBFVE1wRlBNYmNWNDMtY0psQTNucmpfY2YtZzNhT1JyTGQzZUVCMV9PS1BSdkNWSWdYUTVhR0tBbnhGd0tvenE3TW10TWF4WE1aX2NEZkNYWUlJYk9RNVJsOXkzSWU5MGFZdnJxR0JncjNrNmhTaHJ6aGNZS2Q5dGxKOVVuNXBnVWNNSzBaMlhnY1NOZ2RqUQ?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-07T16:28:00Z",
-          "polarity": 0.0149,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ],
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 25.3",
-          "evidenceArticleIds": [
-            "d2d2e51d99ff7be3",
-            "c2e45e4c270f5a83",
-            "b18e65f2a7a53978"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -8927,14 +8889,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "d2d2e51d99ff7be3",
-            "c2e45e4c270f5a83",
-            "b18e65f2a7a53978"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": -9.2
+      "changeFromPreviousScoredDay": null
     }
   ]
 }

@@ -3828,37 +3828,51 @@
     },
     {
       "date": "2026-12-07",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.4,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.3,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 1,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 1
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "da2ea393ab9ff9ab",
+          "storyClusterId": "story-001",
+          "title": "Tritax Big Box REIT PLC (STU:4ZQ) Stock Price, Trades & News",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6OHB4R2dyZjhYbktmc3BxeVRFLVo5b1ZnbGIwY0R5SzRSRnlNWmx3N2RQMU5yY3VPam8yQjZzeDRkQUtxRlhCMnhvcUFWaDVwajBMTm9jZnN4bXc?oc=5",
+          "source": "gurufocus.com",
+          "publishedAt": "2026-12-07T08:00:00Z",
+          "polarity": -0.0281,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "da2ea393ab9ff9ab"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -2.5
     }
   ]
 }
