@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-10T10:57:00.773778Z",
+  "generatedAt": "2026-12-10T21:08:46.533195Z",
   "asOfDate": "2026-12-09",
   "companies": {
     "airtel-africa": {
@@ -494,6 +494,14 @@
           "status": "calculated",
           "detail": "Collection succeeded but found no eligible coverage",
           "evidenceArticleIds": []
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": []
         }
       ],
       "topStories": []
@@ -820,88 +828,34 @@
       "ticker": "BARC.L",
       "slug": "barclays",
       "date": "2026-12-09",
-      "dailyScore": 50.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.4,
-      "confidence": 45.1,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": -11.2,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 54.0,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
+        {
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
+        },
         {
           "type": "collection_degraded",
           "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "0e4b8d6c07d39212",
-            "49677cc1410ede34",
-            "9e4ac47d2e70e75b",
-            "10f76956da59be31",
-            "f18443ac413f3f19"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "topStories": [
-        {
-          "id": "0e4b8d6c07d39212",
-          "storyClusterId": "story-001",
-          "title": "Barclays PLC : UBS keeps its Buy rating",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY2pLLS0zanl5cE1wRE1SRmh4Q0Q1ZlBBWGNzUS0xNUh0WUdEbXU0Y0RSSGdPc1gwM2ZQZ0ZzdVpxYjZ3RVZkS0c5RDUyUFFqSkEyWXJ1R0xvclJIcWEzYi1kVXNBLXBpLU9aX3lqTGM2THFKN2xlaTBDa2xOSzNLc3BheUhXcWh6bU1Tak9LdjA0aEkt?oc=5",
-          "source": "marketscreener.com",
-          "publishedAt": "2026-12-09T10:27:29Z",
-          "polarity": 0.0187,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "49677cc1410ede34",
-          "storyClusterId": "story-002",
-          "title": "REG - Barclays PLC Adv Medical Solutns. - Form 8.3 ADVANCED MEDICAL SOLUTIONS GROUP PLC",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMGloVUlRV1FqR3RXUGNkbXZtTEVOQXpKYzNnYVNfQjh0ZXlMVVhiYVMtUlF0QWhyUmpGUkNOVmY5LWF0ZHlBLV9TNEI0V0dEUjJyMTd1Mklsb2dmZGU2LXNaY0dDbkQzZGgyV3hEVjBua1JrQjJJWTNDQ3dCZ3pETHZqc3NvUXFuMlZIYzJnUzcza2txWHQ4UDJIYmJiOHJia3AtUVBQdVBDS1lMT2JtODh5SU5yX1ZlR01HSkNpNmYxbzlwZDk0UmYwaUdvdzVqU2NaUGIyWDZYbG5NUmJfM2VhZ3M4NDZzV01na190WQ?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-09T12:36:09Z",
-          "polarity": 0.0266,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "9e4ac47d2e70e75b",
-          "storyClusterId": "story-008",
-          "title": "Form 424B2 BARCLAYS BANK PLC",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlVsYUs3SHYxTUtZTU5sYm1aQTNueGE1WFFwSWxLNDAxemRpWHFQeWlTWXpJQnp6VXBNNEpnQ1BXOW16Zk9xSGhEMEVaSlRDaGdKVTRXcjFMdnM0Y1RrZm5PYjZJeGk1WWhUcDUwMnJ6NXlXNW16VUlldnJ2Snk0T3FVM0JPbzBFb3R6UQ?oc=5",
-          "source": "streetinsider.com",
-          "publishedAt": "2026-12-09T19:06:23Z",
-          "polarity": -0.0066,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "10f76956da59be31",
-          "storyClusterId": "story-007",
-          "title": "BARCLAYS PLC (BACSN.MX) Q4 FY2025 Fixed Income earnings call transcript",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTUR1RDFsZU9RcWczZFY3Q0tzUTBwLUltdjhEVF80OGFzWVVQWnVKRGFBdVhOUFpOTmxjQlJ0Z3hmUjJkM2phTmZPbEF1MERoNUlkZG56Tk5GZmhIdEpKSFlISGI2Qy1VZ3dPVlItV2FSWFdqS3pGYzlLc2FaRFU2YVNTVkwyWWx6RWhsczZtWGlxV2pnQUhr?oc=5",
-          "source": "finance.yahoo.com",
-          "publishedAt": "2026-12-09T15:34:30Z",
-          "polarity": 0.0055,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "f18443ac413f3f19",
-          "storyClusterId": "story-006",
-          "title": "REG - Barclays PLC Prologis, Inc. - Form 8.3 PROLOGIS, INC.",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0ZkU0FFZUc1YUJqMHI1dWFuRnRJSnFwYzM3SEVhYnctX3JRWnVWYWZMX0JiNk1IaGhZNGEyOUJOTmVHMTNEU1pLU3pNVXh2SVU4SFRZT2lLSVYzQzBTNHcwN2ZEX2duSnoxRkRiMDhWc3lmVGpQVk45bUFiVk5oXzVGSkk3VUd1VWhBY0N6QlF1Q2J1cElhVzdyRFFTb3UwRDJ6c0RYUi1vVmQzQ1VBbl9jS3hSQnZBM3JrQllMczMxZ25SU1E?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-09T12:57:59Z",
-          "polarity": 0.016,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ]
+      "topStories": []
     },
     "british-american-tobacco": {
       "companyName": "British American Tobacco",
@@ -1332,26 +1286,40 @@
       "ticker": "BT-A.L",
       "slug": "bt",
       "date": "2026-12-09",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 54.0,
-      "confidence": 0.0,
+      "dailyScore": 49.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.5,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -22.1,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "9957d486a7457f20"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "9957d486a7457f20",
+          "storyClusterId": "story-001",
+          "title": "BT Group plc (BT-A.L) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rUkx6NGY4Z0pxczBiSDZtQXVUSDQyRDgxZy04TFZId0VsdkduWHBSZDVZTTdhUjR1djktbGtuNHNfcU5HTzBpYWNxQjJFZENzM19Vdg?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-09T17:25:04Z",
+          "polarity": -0.0188,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "barratt-redrow": {
       "companyName": "Barratt Redrow PLC",
@@ -1432,26 +1400,40 @@
       "ticker": "CCC.L",
       "slug": "computacenter",
       "date": "2026-12-09",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.0,
-      "confidence": 0.0,
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.7,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -12.5,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "ec2125c9e884b310"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "ec2125c9e884b310",
+          "storyClusterId": "story-001",
+          "title": "Computacenter plc (CCC.L) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yZEUtdUZPeXFyZmVPRHdndXN6a0czQm9wQVlyQTZVMVFwcDBqUWNkWGx0MWNLakVhVXdVM21zZ2g0Q2x0dDRJMmI1UUUyT2FBaU9J?oc=5",
+          "source": "sg.finance.yahoo.com",
+          "publishedAt": "2026-12-09T21:13:37Z",
+          "polarity": -0.0248,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "coca-cola-europacific-partners": {
       "companyName": "Coca-Cola Europacific Partners PLC",
@@ -2266,26 +2248,52 @@
       "ticker": "FRES.L",
       "slug": "fresnillo",
       "date": "2026-12-09",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.4,
-      "confidence": 0.0,
+      "dailyScore": 50.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.3,
+      "confidence": 31.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -7.6,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 31.7",
+          "evidenceArticleIds": [
+            "5500f2046509508e",
+            "5e95a5bba04d06c5"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "5500f2046509508e",
+          "storyClusterId": "story-001",
+          "title": "Fresnillo plc (FRESY) Balance Sheet - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95R3B5c090YkVPZ09RUVBMbjZ1aFktcWJhTDFwOXl5RWdycmljSlM4R0dKcGFBYzhvZ2pMZ0FqcXlDaHItbDlOeXFoZHpYd21LRG02dkdiU1ZoTGhfRFI2Qkx2M2g3UQ?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-09T18:26:58Z",
+          "polarity": 0.013,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "5e95a5bba04d06c5",
+          "storyClusterId": "story-002",
+          "title": "Fresnillo plc (FRESY) H2 FY2025 earnings call transcript",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlUR3JEN3JSb3oxVGk2c2d5SXRrcjNkNnF6RXVRSTVzVlVIYlVrZVVMSzBYemo1OGc0cEZ6aDRSdWdHRUlGanZ5OVgzMU1JaWpqNzRCVTBJMjh3SFVRTWV2elR3NENqVFRhc3RQVzRpUXluS0pDVExybUdERWJLQ2JxaHFNYWpQZWhBcXotTnY?oc=5",
+          "source": "finance.yahoo.com",
+          "publishedAt": "2026-12-09T21:00:00Z",
+          "polarity": 0.0033,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "games-workshop": {
       "companyName": "Games Workshop Group PLC",
