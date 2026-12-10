@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:40:37.692433Z",
+  "generatedAt": "2026-12-10T01:39:08.284697Z",
   "company": {
     "companyName": "Balfour Beatty PLC",
     "ticker": "BBY.L",
@@ -15,11 +15,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-10-16",
-    "periodEnd": "2026-12-08",
-    "observationCount": 54,
-    "scoredDayCount": 33,
-    "latestScore": 54.6,
-    "latestScoreDate": "2026-12-08",
+    "periodEnd": "2026-12-09",
+    "observationCount": 55,
+    "scoredDayCount": 34,
+    "latestScore": 50.6,
+    "latestScoreDate": "2026-12-09",
     "series": [
       {
         "date": "2026-10-16",
@@ -505,6 +505,15 @@
         "storyCount": 3,
         "sourceCount": 2,
         "confidence": 42.9,
+        "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-09",
+        "dailyScore": 50.6,
+        "rollingScore": 51.7,
+        "storyCount": 10,
+        "sourceCount": 9,
+        "confidence": 75.4,
         "coverageStatus": "ok"
       }
     ],
@@ -1027,17 +1036,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 54.0,
+    "score": 53.9,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.6,
+        "score": 55.4,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 33 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 34 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -1206,6 +1215,66 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "5fbbdec3561b946fe80b",
+      "type": "acquisition",
+      "title": "Balfour Beatty Acquires Babcock's UK Rail Business for an Initial £27.8m",
+      "date": "2026-12-09",
+      "status": "pending_review",
+      "reviewDate": "2027-06-07",
+      "direction": "Slightly positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlhEMVVsRDhYRGhZZEtsSkJ0NHdDa1czd0RmN3otSnRmWjRua1ZqaGtnOURUenV1eTg2VG94R1pseGl0cjdEeFB1UnpvMDZULXVSZUMtRzBKZ01WQm43eWFOUVBDUDc3X09SX3ZnZjNPVm40OU5yN3l4RGljOWVVbFFZQ1BhN0lwSHZmcHJfNjNVVUZ3?oc=5",
+          "publisher": "wisevoter.com",
+          "date": "2026-12-09"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "53cd2b816652ab2a336b",
+      "type": "acquisition",
+      "title": "Balfour Beatty acquires Babcock’s rail business for £27.8M",
+      "date": "2026-12-09",
+      "status": "pending_review",
+      "reviewDate": "2027-06-07",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNnJBbjRsV1RqU21wVm1uUWRRUFQteFFtXzZabGpvYW1iM2p3T3R0bUZUbXRKbkJMZk1ldWItbnoxYVZxWXMzLUxLOXdLbmpCRlQ5MlV2bm1nN2xSd3I2SmFFNzhnYnBTazQyLUgxdHZrX1NpQ1M5cGF6QzBPdUlpanVGMVRSTDN4NV90d2Z3U1cwVTVPTXZxM085bGV2WjAzQzJObDJERjRlUVBS?oc=5",
+          "publisher": "newcivilengineer.com",
+          "date": "2026-12-09"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "102bb9cf24c744a9f469",
+      "type": "acquisition",
+      "title": "Balfour Beatty acquires Babcock UK Rail for £28m",
+      "date": "2026-12-09",
+      "status": "pending_review",
+      "reviewDate": "2027-06-07",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ1poem9RbjNTY2dWNFRDdzd0ZTFRQkRTcThiRklmRWo3RklOd0ZmcUZQVGFvMUh6TGtTMGRkUHBlNTlyb1FVVWpaZUlpcFJxZF9jN2U1OTlMQy1odEVSSjU4elVqV1NSVElLalR4Qzd4T0d4b1BPcTY0Q1lPOHZLeHlRcm1QS3hTNjFRVVc4UmcxVGVE?oc=5",
+          "publisher": "constructionwave.co.uk",
+          "date": "2026-12-09"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "14423a4d009b0009ba86",
       "type": "contract",
