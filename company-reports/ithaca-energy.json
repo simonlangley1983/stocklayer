@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T06:25:11.946981Z",
+  "generatedAt": "2026-12-11T12:13:00.481765Z",
   "company": {
     "companyName": "Ithaca Energy PLC",
     "ticker": "ITH.L",
@@ -8,18 +8,18 @@
     "sector": "Energy",
     "domain": "ithacaenergy.com",
     "ftseRank": null,
-    "marketCap": "4.07B",
+    "marketCap": "4.01B",
     "introduction": "Ithaca Energy PLC is a London-listed energy company tracked as ITH.L.",
     "introductionSources": [],
     "introductionReviewedAt": null
   },
   "pressCoverage": {
     "periodStart": "2026-10-11",
-    "periodEnd": "2026-12-09",
-    "observationCount": 60,
-    "scoredDayCount": 40,
-    "latestScore": 65.5,
-    "latestScoreDate": "2026-12-09",
+    "periodEnd": "2026-12-10",
+    "observationCount": 61,
+    "scoredDayCount": 41,
+    "latestScore": 53.1,
+    "latestScoreDate": "2026-12-10",
     "series": [
       {
         "date": "2026-10-11",
@@ -560,6 +560,15 @@
         "sourceCount": 1,
         "confidence": 19.6,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-10",
+        "dailyScore": 53.1,
+        "rollingScore": 54.6,
+        "storyCount": 2,
+        "sourceCount": 2,
+        "confidence": 33.1,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -674,17 +683,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 55.2,
+    "score": 55.1,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.2,
+        "score": 55.1,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 40 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 41 scored days in the latest 90 calendar days; 30-day half-life."
       }
     ],
     "methodology": "Overall confidence combines press sentiment (40%), annual-report tone (35%) and emerging themes (25%). Missing signals are excluded and lower-quality evidence pulls the result towards neutral rather than creating a positive score. Where lexical tone is unavailable, annual-report direction is represented once through emerging themes to prevent double counting."
