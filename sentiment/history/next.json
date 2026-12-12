@@ -5938,6 +5938,65 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-11",
+      "dailyScore": 50.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.4,
+      "confidence": 11.4,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 46,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 44,
+        "missing_company_alias": 1
+      },
+      "topStories": [
+        {
+          "id": "eb8458e1ffb89e2b",
+          "storyClusterId": "story-001",
+          "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0pvZHh2clJ4a0FqUzdfRWF4Zm5xQWtBNkNKUWtPOWlUNE9GZHZkb2ZYb19XS3U5S0kxMzhVZHJKcTl4SDBYeUhGbjZQWkhvUWFIUUhjUlNPMEhPdVlESEdqdmZpOWVQSURMbWR4OEd2SElDUDNoa3h6bkZuNEJrWDlFdzNZbkRtQy1vSVlVWTkyM3lrSFFWV1FGYUFIU2hDVlUwb2pBTHFxSU5o?oc=5",
+          "source": "investinglive.com",
+          "publishedAt": "2026-12-11T21:25:50Z",
+          "polarity": 0.0013,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 11.4",
+          "evidenceArticleIds": [
+            "eb8458e1ffb89e2b"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "eb8458e1ffb89e2b"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -7.3
     }
   ]
 }
