@@ -9230,38 +9230,63 @@
     },
     {
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.8,
-      "confidence": 0.0,
+      "dailyScore": 51.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.6,
+      "confidence": 32.1,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 41,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 18,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 2,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.0093,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 16,
-        "missing_company_alias": 25
+        "ambiguous_company_without_alias": 16
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "2af68f950054f5e8",
+          "storyClusterId": "story-002",
+          "title": "ROSEN, A LONGSTANDING LAW FIRM, Encourages Barclays PLC Investors to Inquire About Securities Class Action Investigation - BCS",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ1Z4em1YcHdzUlRGS3lkRkNHZ09WNXE0RE5ZNHByY3BsYmEyd3BXVGhtTWM2dnVCem5udFZ1cWpRU05FZzFfT0laSk5kR1l6clhhcGkzeEhUcERyWDI5UzA1b25mNzl2UEd5ZGZtWno2NGpXQ1NUMWFTUDN5ZGsyTTQ2THZCNmU5d3BrZFhEVXZtX0Nyd1lOOUZzWUFIYkpsaU8tUTNtelExRTBvd3pQQ3NJSERDcG5Ua1AzMXNQWlhKUE1UYkFRYVlRdkNMWHpzYlVZbEdwekxRMzNsUkNJZTVyeTNxb25WMlRjZ0VDRDBjcFZ6LVZrYWp3?oc=5",
+          "source": "newsfilecorp.com",
+          "publishedAt": "2026-12-12T17:31:00Z",
+          "polarity": 0.0569,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "d691c2812a76eb80",
+          "storyClusterId": "story-001",
+          "title": "Barclays Bank PLC Capped Point to Point Buffer Note ADDYYXX (ADDYYXX) holdings",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TZ1MwV0M4OGtTcDkzWDdlNGhLdkIweFBNak9VV19Ba1NaYjNBcVdjWGRKNnJGQlJRM2RzNnZrNUoycGZJTVR2U1NDM0h3MFB0c3k0RU5WN0dVNHY5M1FoTGh3?oc=5",
+          "source": "au.finance.yahoo.com",
+          "publishedAt": "2026-12-12T15:59:00Z",
+          "polarity": 0.0384,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 32.1",
+          "evidenceArticleIds": [
+            "2af68f950054f5e8",
+            "d691c2812a76eb80"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -3.3
     }
   ]
 }

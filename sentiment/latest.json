@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-13T06:58:58.417539Z",
+  "generatedAt": "2026-12-13T20:10:47.751173Z",
   "asOfDate": "2026-12-12",
   "companies": {
     "airtel-africa": {
@@ -577,26 +577,52 @@
       "ticker": "BARC.L",
       "slug": "barclays",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.8,
-      "confidence": 0.0,
+      "dailyScore": 51.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.6,
+      "confidence": 32.1,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -3.3,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 32.1",
+          "evidenceArticleIds": [
+            "2af68f950054f5e8",
+            "d691c2812a76eb80"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "2af68f950054f5e8",
+          "storyClusterId": "story-002",
+          "title": "ROSEN, A LONGSTANDING LAW FIRM, Encourages Barclays PLC Investors to Inquire About Securities Class Action Investigation - BCS",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ1Z4em1YcHdzUlRGS3lkRkNHZ09WNXE0RE5ZNHByY3BsYmEyd3BXVGhtTWM2dnVCem5udFZ1cWpRU05FZzFfT0laSk5kR1l6clhhcGkzeEhUcERyWDI5UzA1b25mNzl2UEd5ZGZtWno2NGpXQ1NUMWFTUDN5ZGsyTTQ2THZCNmU5d3BrZFhEVXZtX0Nyd1lOOUZzWUFIYkpsaU8tUTNtelExRTBvd3pQQ3NJSERDcG5Ua1AzMXNQWlhKUE1UYkFRYVlRdkNMWHpzYlVZbEdwekxRMzNsUkNJZTVyeTNxb25WMlRjZ0VDRDBjcFZ6LVZrYWp3?oc=5",
+          "source": "newsfilecorp.com",
+          "publishedAt": "2026-12-12T17:31:00Z",
+          "polarity": 0.0569,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "d691c2812a76eb80",
+          "storyClusterId": "story-001",
+          "title": "Barclays Bank PLC Capped Point to Point Buffer Note ADDYYXX (ADDYYXX) holdings",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TZ1MwV0M4OGtTcDkzWDdlNGhLdkIweFBNak9VV19Ba1NaYjNBcVdjWGRKNnJGQlJRM2RzNnZrNUoycGZJTVR2U1NDM0h3MFB0c3k0RU5WN0dVNHY5M1FoTGh3?oc=5",
+          "source": "au.finance.yahoo.com",
+          "publishedAt": "2026-12-12T15:59:00Z",
+          "polarity": 0.0384,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "british-american-tobacco": {
       "companyName": "British American Tobacco",
@@ -834,26 +860,40 @@
       "ticker": "BP.L",
       "slug": "bp",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.0,
-      "confidence": 0.0,
+      "dailyScore": 43.9,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 51.0,
+      "confidence": 16.9,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -0.8,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 16.9",
+          "evidenceArticleIds": [
+            "654d8ec8f106a658"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "654d8ec8f106a658",
+          "storyClusterId": "story-001",
+          "title": "BP Exits Bay du Nord Oil Project, Leaving Equinor as Sole Owner",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQUJZaS1yeFMteU1TTjRLQVY1QnBZV3R0bzNkVlhwd0pfcUZLQmhpdGx6WkRsaTg5UWxSTml5akhVY2lmdDBodDNZSUVJSDNqdjNUSzVlZ1lSbklCd25jd2p1ZTFNN0M5c3llZTY2ZlJsWGhLeUZnUmdvcVdac1QzVTN5em1icXRHNE5vaTFlVVFiVlVkTE1R?oc=5",
+          "source": "energynow.ca",
+          "publishedAt": "2026-12-12T19:08:07Z",
+          "polarity": -0.3651,
+          "sentiment": "Negative",
+          "publisherCount": 1
+        }
+      ]
     },
     "burberry": {
       "companyName": "Burberry Group PLC",
@@ -1004,26 +1044,52 @@
       "ticker": "CCH.L",
       "slug": "coca-cola-hbc",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 54.9,
-      "confidence": 0.0,
+      "dailyScore": 49.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 54.2,
+      "confidence": 31.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -15.6,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 31.8",
+          "evidenceArticleIds": [
+            "7c71c288a78d1fb8",
+            "47346bcb3df8f5b9"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "7c71c288a78d1fb8",
+          "storyClusterId": "story-001",
+          "title": "Coca-Cola HBC AG (CHB.JO) Recent Insider Transactions - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wZ3habmdFYmdUUWlIVkpHMmhLV0pIRDByZmt4QkpiTkpMNDZHdXhWQ0YweXZYLTB6RVdhQnUxOUtKakkwdDhIaU51NGFTMGIxU2pEX1NQNEdMNW9DOWw4YU5tWFNadjA2RWhTY2xlNUE?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-12T13:01:08Z",
+          "polarity": -0.0279,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "47346bcb3df8f5b9",
+          "storyClusterId": "story-002",
+          "title": "Coca-Cola HBC AG (CHB.JO) H1 FY2026 earnings call transcript",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmxycTktNjRQVWt2ZDhVMDZFMS1JUTlCMkt3VW1zb1MtYmVtbUE1SXdRaThQNDhQLUFsWTdZT1c0VmcxSmktNGJfY3JCSTluQktZUHQ2V2Jjdjl1RjQ0amRhY3VMWGdtQkRxYl9uLUdHdVpTdWtBc3hMNWZURFp3aHFxajQ3ZnE1MmowLUN4cDBPMUU?oc=5",
+          "source": "finance.yahoo.com",
+          "publishedAt": "2026-12-12T23:37:53Z",
+          "polarity": 0.0069,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "centrica": {
       "companyName": "Centrica PLC",
@@ -1291,26 +1357,40 @@
       "ticker": "EXPN.L",
       "slug": "experian",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.2,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.0,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 0.4,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "0ee01f8ebcd7fdcd"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "0ee01f8ebcd7fdcd",
+          "storyClusterId": "story-001",
+          "title": "Experian plc (EXPN.L) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OSXJNTG9reWExMlhSc21XMEZubXh0U3RVa19NUjdUMGdXNmRjMGpUdExZenNJN0RYdWJObnlCNmFYMl9qZkZHR25Ha3RUaTU4cEh4LQ?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-12T13:21:48Z",
+          "polarity": -0.0306,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "easyjet": {
       "companyName": "easyJet PLC",
@@ -2196,26 +2276,40 @@
       "ticker": "JD.L",
       "slug": "jd-sports-fashion",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.4,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.1,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -18.4,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "a238bf2a07333d9d"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "a238bf2a07333d9d",
+          "storyClusterId": "story-001",
+          "title": "JD Sports Fashion Plc (JD.L) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BUXFDQnJJSFZndXFHY04tZHdIX0lGeVFzc2lXd0hjV05SZ0RWZW1PWWRETHVMR0JVTDBsYU96OFVKNU1seUIyY254ZlRyWUVlZEE?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-12T14:13:44Z",
+          "polarity": -0.0287,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "kingfisher": {
       "companyName": "Kingfisher PLC",
@@ -2432,26 +2526,40 @@
       "ticker": "MKS.L",
       "slug": "marks-and-spencer",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.3,
-      "confidence": 0.0,
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.0,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -4.4,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "3fe353acb3da2c95"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "3fe353acb3da2c95",
+          "storyClusterId": "story-001",
+          "title": "Carmarthen businesses welcome Marks & Spencer news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzl1ek1MckROek5lQkFxcy1VR2F4dllMS2hMcTJLcmFpTnMyNzh0UlBMZk0xT0piUE1JRkJSUHRsYzJEdWJBZlVKaXNpbmtvTXViOE9RNFNvWGl3TlpGZ2x6X2tjdmF3ZTM5M0dlbUFFV2xDVmlEWkpaYU0zMDN2ZEZ5YWsyR1hjU29WTXlVV3dJUE9kX0dLcXRBRUFIZVdf?oc=5",
+          "source": "tenby-today.co.uk",
+          "publishedAt": "2026-12-12T08:00:00Z",
+          "polarity": -0.012,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "mandg": {
       "companyName": "M&G PLC",
@@ -2687,26 +2795,23 @@
       "ticker": "NXT.L",
       "slug": "next",
       "date": "2026-12-12",
-      "dailyScore": 52.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.6,
-      "confidence": 24.1,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.4,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": 2.0,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 24.1",
-          "evidenceArticleIds": [
-            "e63629db6a397611",
-            "240cba542cd3a410"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -2714,36 +2819,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "e63629db6a397611",
-            "240cba542cd3a410"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "topStories": [
-        {
-          "id": "e63629db6a397611",
-          "storyClusterId": "story-002",
-          "title": "At the 2026 Empowered Vision Awards, the Next Generation of Fashion Talent Takes Center Stage",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanM4QWI5TU93eGcwNHh2UzdRTWtpcmdaT0pBem9kZWZTcjlpTF9rdHhXVXJieGRYeEdiSkZTT200YTRiUjBRRzcxcXR2RENPWVhHWWY4SFU0QnMxaWhmWW1samRuRV9GOFltbTVUektHWW1taVdBb3JKZDlmbzJZNG9EbzE5bGJmQktzdkxvczY?oc=5",
-          "source": "cfda.com",
-          "publishedAt": "2026-12-12T21:48:27Z",
-          "polarity": 0.1272,
-          "sentiment": "Slightly positive",
-          "publisherCount": 1
-        },
-        {
-          "id": "240cba542cd3a410",
-          "storyClusterId": "story-001",
-          "title": "The next Kardashians? How Rihanna and A$AP Rocky are building a family fashion empire",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aVm5TSDdFN0FwdnhZNktoUUFXc0xVUUczNkw2YzFqdllIMnE1V2h2SldUb1pUR3ZpR0dUaTUycDRSME4wZGFTNl9hTW1zMl9vcTFpZmVEYkR2cWUtVGpZUA?oc=5",
-          "source": "ynetnews.com",
-          "publishedAt": "2026-12-12T20:46:57Z",
-          "polarity": 0.0353,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ]
+      "topStories": []
     },
     "polar-capital-technology-trust": {
       "companyName": "Polar Capital Technology Trust PLC",
@@ -3258,26 +3337,40 @@
       "ticker": "SGRO.L",
       "slug": "segro",
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.6,
-      "confidence": 0.0,
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.1,
+      "confidence": 15.4,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -13.2,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.4",
+          "evidenceArticleIds": [
+            "2539a918f3975297"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "2539a918f3975297",
+          "storyClusterId": "story-001",
+          "title": "SEGRO Plc (SEGXF) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvUmpBd2gxb041akVnS0dLNl9sWF9CSG9lYjJJSkdLOWlnMldkdW9YUWRvOVVqd0RHMGhzVU5iSE5TbWVfX3NWSUVLdjR2dVJ5YmJGMmxCdlFqN0lxRW5IenRQNA?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-12T12:50:15Z",
+          "polarity": -0.0306,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "shell": {
       "companyName": "Shell",

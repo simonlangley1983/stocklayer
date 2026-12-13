@@ -10817,37 +10817,51 @@
     },
     {
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.3,
-      "confidence": 0.0,
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.0,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 6,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 4,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "missing_company_alias": 6
+        "missing_company_alias": 3
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "3fe353acb3da2c95",
+          "storyClusterId": "story-001",
+          "title": "Carmarthen businesses welcome Marks & Spencer news",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzl1ek1MckROek5lQkFxcy1VR2F4dllMS2hMcTJLcmFpTnMyNzh0UlBMZk0xT0piUE1JRkJSUHRsYzJEdWJBZlVKaXNpbmtvTXViOE9RNFNvWGl3TlpGZ2x6X2tjdmF3ZTM5M0dlbUFFV2xDVmlEWkpaYU0zMDN2ZEZ5YWsyR1hjU29WTXlVV3dJUE9kX0dLcXRBRUFIZVdf?oc=5",
+          "source": "tenby-today.co.uk",
+          "publishedAt": "2026-12-12T08:00:00Z",
+          "polarity": -0.012,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "3fe353acb3da2c95"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -4.4
     }
   ]
 }

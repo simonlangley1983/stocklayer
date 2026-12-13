@@ -7858,35 +7858,61 @@
     },
     {
       "date": "2026-12-12",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 54.9,
-      "confidence": 0.0,
+      "dailyScore": 49.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 54.2,
+      "confidence": 31.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 2,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.0174,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "7c71c288a78d1fb8",
+          "storyClusterId": "story-001",
+          "title": "Coca-Cola HBC AG (CHB.JO) Recent Insider Transactions - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wZ3habmdFYmdUUWlIVkpHMmhLV0pIRDByZmt4QkpiTkpMNDZHdXhWQ0YweXZYLTB6RVdhQnUxOUtKakkwdDhIaU51NGFTMGIxU2pEX1NQNEdMNW9DOWw4YU5tWFNadjA2RWhTY2xlNUE?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-12T13:01:08Z",
+          "polarity": -0.0279,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "47346bcb3df8f5b9",
+          "storyClusterId": "story-002",
+          "title": "Coca-Cola HBC AG (CHB.JO) H1 FY2026 earnings call transcript",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdmxycTktNjRQVWt2ZDhVMDZFMS1JUTlCMkt3VW1zb1MtYmVtbUE1SXdRaThQNDhQLUFsWTdZT1c0VmcxSmktNGJfY3JCSTluQktZUHQ2V2Jjdjl1RjQ0amRhY3VMWGdtQkRxYl9uLUdHdVpTdWtBc3hMNWZURFp3aHFxajQ3ZnE1MmowLUN4cDBPMUU?oc=5",
+          "source": "finance.yahoo.com",
+          "publishedAt": "2026-12-12T23:37:53Z",
+          "polarity": 0.0069,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 31.8",
+          "evidenceArticleIds": [
+            "7c71c288a78d1fb8",
+            "47346bcb3df8f5b9"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -15.6
     }
   ]
 }
