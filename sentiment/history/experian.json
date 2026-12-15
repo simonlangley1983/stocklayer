@@ -11781,6 +11781,76 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-14",
+      "dailyScore": 60.0,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 52.1,
+      "confidence": 36.2,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 14,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 1,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.383,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 12
+      },
+      "topStories": [
+        {
+          "id": "29efc37cd2307192",
+          "storyClusterId": "story-001",
+          "title": "Experian shares technical analysis: Upward price move as GBX3,352 resistance looms",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUldGZ0Z5MUx1TzlscDhwV2dSZ3RmSE9IMkszWEFHVXlfRllSTXFfNWZYZVNqN0gxWUQwWEtNdW1GdFNkNGVCd2NtdHZWaUpsa25kc19qYXNYQS1HSmV1cTFkQ012OXNGeHNvSzFYUndkckhBTHJBWm5MYXB3eWYtRWg5MzlqTWVGck9j?oc=5",
+          "source": "tradersunion.com",
+          "publishedAt": "2026-12-14T09:18:47Z",
+          "polarity": 0.7834,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "0983fbd7c9343865",
+          "storyClusterId": "story-002",
+          "title": "Experian Reports Share Purchases Under Repurchase Programme",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONXp3WldENnVIM3d3Z3loZjNKMjdIaDZDUlRkbHduOTdDNDFrakt2QUZrZUowY1V0UXB3eTUwOF9UUVZvZ3dPV0duMHRZTXhDbFlLQzBmVTFRd1lZX01iczhxM1Fxczl0UzhEY0RaQ3d3bEFVbk1XQndZY1pMclNSQ3lZejh3Rk1BajYxaks0OFpWQ1piQ2Y4TEFpenVBR0c2el9ucVYtVWE5ZkwzVXJEa0J3dw?oc=5",
+          "source": "tipranks.com",
+          "publishedAt": "2026-12-14T12:38:04Z",
+          "polarity": 0.0174,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "share_buyback",
+          "direction": "positive",
+          "severity": "medium",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "0983fbd7c9343865"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 36.2",
+          "evidenceArticleIds": [
+            "29efc37cd2307192",
+            "0983fbd7c9343865"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 10.5
     }
   ]
 }
