@@ -5938,35 +5938,49 @@
     },
     {
       "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 48.4,
-      "confidence": 0.0,
+      "dailyScore": 36.2,
+      "dailyLabel": "Negative",
+      "rollingScore": 46.9,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
       "neutralStoryCount": 0,
-      "negativeStoryCount": 0,
+      "negativeStoryCount": 1,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "2a10bdd6d87077dd",
+          "storyClusterId": "story-001",
+          "title": "Alliance Witan slips Tuesday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWo3bnNqVTBObG0zaG9QNDRoWmJnWDZnY19UZDhZcWxCMkxfRFh4RHotclBydTJwS3BoR2ZUQjY4bTh1QTBHUnlmMUtHSFpqQWFXdnlWYlowLTVaenBTOGFMRlNoTzVnZV81dTdOQTdqRHR4bExKVFJ3ZnN0VDNWSVNScXNXTEtYTzFBU1M4T1JPdldWR1JSVElWNTdwOVgyQUJIbE9DVE9VNGRiSlE?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-15T17:07:00Z",
+          "polarity": -0.8267,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "2a10bdd6d87077dd"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 1.7
     }
   ]
 }

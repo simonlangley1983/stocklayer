@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-16T07:30:48.921256Z",
+  "generatedAt": "2026-12-16T16:12:22.664454Z",
   "asOfDate": "2026-12-15",
   "companies": {
     "airtel-africa": {
@@ -295,26 +295,40 @@
       "ticker": "ALW.L",
       "slug": "alliance-witan",
       "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 48.4,
-      "confidence": 0.0,
+      "dailyScore": 36.2,
+      "dailyLabel": "Negative",
+      "rollingScore": 46.9,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 1.7,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "2a10bdd6d87077dd"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "2a10bdd6d87077dd",
+          "storyClusterId": "story-001",
+          "title": "Alliance Witan slips Tuesday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWo3bnNqVTBObG0zaG9QNDRoWmJnWDZnY19UZDhZcWxCMkxfRFh4RHotclBydTJwS3BoR2ZUQjY4bTh1QTBHUnlmMUtHSFpqQWFXdnlWYlowLTVaenBTOGFMRlNoTzVnZV81dTdOQTdqRHR4bExKVFJ3ZnN0VDNWSVNScXNXTEtYTzFBU1M4T1JPdldWR1JSVElWNTdwOVgyQUJIbE9DVE9VNGRiSlE?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-15T17:07:00Z",
+          "polarity": -0.8267,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ]
     },
     "antofagasta": {
       "companyName": "Antofagasta PLC",
@@ -560,15 +574,15 @@
       "ticker": "AZN.L",
       "slug": "astrazeneca",
       "date": "2026-12-15",
-      "dailyScore": 62.1,
+      "dailyScore": 60.6,
       "dailyLabel": "Positive",
-      "rollingScore": 60.3,
-      "confidence": 64.4,
+      "rollingScore": 60.1,
+      "confidence": 64.6,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 85,
-      "sourceCount": 69,
-      "changeFromPreviousScoredDay": -3.3,
+      "storyCount": 63,
+      "sourceCount": 54,
+      "changeFromPreviousScoredDay": -4.8,
       "flags": [
         {
           "type": "merger_acquisition",
@@ -578,26 +592,26 @@
           "evidenceArticleIds": [
             "be8599d98495c36f",
             "79ee826a95a1faff",
-            "e2e07c977f6a8316",
+            "cba8c6ad5074330d",
             "db1e59a6ae46f390",
+            "e2e07c977f6a8316",
             "9624b4cc3f937209",
-            "9334c60e2dcec971",
-            "96992db65e126bc7",
-            "1dfdd5de43af2352",
             "5aabe6d9a9800db9",
-            "21100b64f7433b36"
+            "21100b64f7433b36",
+            "1dfdd5de43af2352",
+            "96992db65e126bc7"
           ],
-          "sourceCount": 11
+          "sourceCount": 9
         },
         {
           "type": "coverage_spike",
           "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "85 stories versus trailing median 9.5",
+          "detail": "63 stories versus trailing median 9.5",
           "evidenceArticleIds": [
             "051215c1fca2526d",
-            "07b3763e7b3d2348",
+            "97aaad8daf9585bf",
             "17a4e499bbcba4ea",
             "6064cb5ce2fca829",
             "2c9426f8a01289b3"
@@ -611,7 +625,7 @@
           "detail": "The provider result ceiling was reached for this day",
           "evidenceArticleIds": [
             "051215c1fca2526d",
-            "07b3763e7b3d2348",
+            "97aaad8daf9585bf",
             "17a4e499bbcba4ea",
             "6064cb5ce2fca829",
             "2c9426f8a01289b3"
@@ -621,7 +635,7 @@
       "topStories": [
         {
           "id": "051215c1fca2526d",
-          "storyClusterId": "story-075",
+          "storyClusterId": "story-054",
           "title": "AstraZeneca Stocks Move Lower After $11.2 Billion Deal to Buy Rhythm Pharmaceuticals",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT3RUMTRnczRlZzZsNEFvRnhqR0JSRTZKbWl1WTBNTk13QkxMUW5MU0VmM20yQml5NTlYazNMaEFIRUFYR1h0SDQzbW5iNjl3b09sbG9PMXNNcHV2Unc2MnoyZmI2U1Rhc3RudWt5NVJuVk91S0QybzdUcDhMNlQyeXREWWlKTndGaWxpT0p6RnRETDhmQWt1U25uQjNOVDc1S20zS2Rfdks4VmxQX3FZRlgzelFnVko3dmVOYlpuZkxlY25BeWRrY2dmS2twc2JmSTlvX2s3Q1J0emM?oc=5",
           "source": "tradingview.com",
@@ -631,19 +645,19 @@
           "publisherCount": 1
         },
         {
-          "id": "07b3763e7b3d2348",
-          "storyClusterId": "story-010",
-          "title": "AstraZeneca will expand its portfolio of anti-obesity drugs through an $11 billion acquisition",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNk85SnVRRlJDS3lyUHBaUExFb1l2eVl5bko1UmVnRUg3VExpeXIzRElaa25lUkRYdTZwVC1pQmE0ZWpQOGxTVElHUTZCMVZETjNqRHVsVGhpTDVoeUdBcTdVQlRfSFQ3TTIyb1Q5dG1UcEJ5ZEt0YXFweExqdWhmRWM2SjNFODBJdjJlcWVUcXl6eUd3ZWJCWm04TUNDbHJUYV93bGg2ZW1BekQwR3hWMkVwVlc5N3ViTEliZzU3dWFzRnM?oc=5",
-          "source": "en.oninvest.com",
-          "publishedAt": "2026-12-15T08:51:04Z",
-          "polarity": 0.9086,
-          "sentiment": "Very positive",
+          "id": "97aaad8daf9585bf",
+          "storyClusterId": "story-063",
+          "title": "AstraZeneca faces $405M fee if regulators block Rhythm deal",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGMyY2NWWmkwbGNOc1VYODY2N3R1TFFrSTRfbGMweVI5dXd1NFp2ZmVYTHoxQVRaM3JEa1FwXzV2T3EzNG54bUloZGV6VDMtM0s3WmpSX3hqZDNmZjZvLXZGempfTFQySE82TjVvZk11dG9abGNFOTRiUXpGVnFRWkVkSWdBM3pmeTZ0dlk0WEVHX2NNODBXUzQzTlNBTk85UnRr0gFaQVVfeXFMTWJiMWhvSFM1SGlzbWRjTGhzQnBVNVJhMmptbTVSZk0ySXFVQnJsclphWDRGVVpRc0ppeEFOc3MyakRJVHpJR196bzVlSDROb3kzTWd0b3lSNFhR?oc=5",
+          "source": "mlex.com",
+          "publishedAt": "2026-12-15T23:54:47Z",
+          "polarity": -0.9258,
+          "sentiment": "Very negative",
           "publisherCount": 1
         },
         {
           "id": "17a4e499bbcba4ea",
-          "storyClusterId": "story-071",
+          "storyClusterId": "story-050",
           "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTUF5Q0pUMEFQQnB5VHVsVi01ZHNfT004MHBCXzQxU3E0QkZvaVBxRVlrQXZwS0xIWEpmNEdrc3psSFJzNGg5ZHpKbnAzT2FuQzNKZ3hrc0RvMmFZVDllODd4bjJmX2w1SEdPNVhvT3lBVlF1aG13RUpsUTlyNkxoT3FJVG92V1A2aE9HbzRUZ0JpODJZbjZEUlg5dHBPUQ?oc=5",
           "source": "biopharmadive.com",
@@ -654,7 +668,7 @@
         },
         {
           "id": "6064cb5ce2fca829",
-          "storyClusterId": "story-033",
+          "storyClusterId": "story-026",
           "title": "AstraZeneca bolsters rare obesity portfolio with $11.2bn Rhythm acquisition",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVdseThacndIMTgwelc5SGVZc2ZTcW4xd3JkLU5ZeTJiS3NHVGtWUDNiVnB1OUNiRWpIdlNxd1pFdmRfTjVRUWtSNEpPVGJUTGxxYllrQnZIYWxMR1pGODQyR2hZeXJBNHFkYWFhQXZMXzBxTU9zaHZFc3BTMEp5QzBvYVZCTHJpNndhcHlxWTJvOU1sMHVBX3VMSkVjQjNxRW1PelEyWkFEdjBnTnotUHU2aWRqOHpxTVQ1cEItMA?oc=5",
           "source": "pharmaceutical-technology.com",
@@ -665,7 +679,7 @@
         },
         {
           "id": "2c9426f8a01289b3",
-          "storyClusterId": "story-056",
+          "storyClusterId": "story-040",
           "title": "Breakingviews - COMMENTARY: AstraZeneca’s obesity sweep helps fill a void",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUFHSTVIR1FkNS1iOU5VczhWMTRWRngtS2RVN3lVQkZtLWVKSmxVaENKZnhMaVBVTUwyLU8wVGxhR2p4X3IxLU9sQzAydmpfZmlILXkxdkpLZnNjNU5welRmX01CNlQyeVBOMXJ4VnNXWFp3NFAtVjhiTnNaVzVZbEk0dnFVU1o5Ql9weDBjbGdvMGxHcGpJdHd3OHdKcUJQZ2l3ZnJB?oc=5",
           "source": "reuters.com",
@@ -809,16 +823,26 @@
       "ticker": "BARC.L",
       "slug": "barclays",
       "date": "2026-12-15",
-      "dailyScore": 44.5,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 50.4,
-      "confidence": 44.2,
-      "confidenceBand": "medium",
+      "dailyScore": 50.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.3,
+      "confidence": 11.4,
+      "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 6,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": -5.7,
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 0.1,
       "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 11.4",
+          "evidenceArticleIds": [
+            "d2f8b0f291ca6939"
+          ]
+        },
         {
           "type": "collection_degraded",
           "direction": "neutral",
@@ -826,67 +850,19 @@
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
           "evidenceArticleIds": [
-            "1fe141096174d4cf",
-            "6dea7dc5ea5f3d9f",
-            "d2f8b0f291ca6939",
-            "f0823ed96422a49f",
-            "11b18d22b2f7b397"
+            "d2f8b0f291ca6939"
           ]
         }
       ],
       "topStories": [
         {
-          "id": "1fe141096174d4cf",
-          "storyClusterId": "story-006",
-          "title": "Barclays PLC (BCS) Stock Down 3.0% but Still Overvalued -- GF Score: 78/100",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHpSV2haSHoxNm9hTHVHb0xxeU9WU1BuYVY2SG1xVGxEY2laVy1hS3prSW42Y3F1YmZIQnFNRzZFbFAyTXBVbUVVZkFDUkRMY0VmZ1AyYzZvcE1oMDJscWw2X0tYV3hXN2VVTTQtd0g1RWNsWEhqdS1teEpFcnJwYkNvWnY3NUlKR0puQXlFVjdvNzN5MlI3c2FwUmN5RXlOWmRMUHdsaWc?oc=5",
-          "source": "gurufocus.com",
-          "publishedAt": "2026-12-15T22:49:29Z",
-          "polarity": -0.9573,
-          "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "6dea7dc5ea5f3d9f",
-          "storyClusterId": "story-003",
-          "title": "REG - Barclays PLC Adv Medical Solutns. - Form 8.3 ADVANCED MEDICAL SOLUTIONS GROUP PLC",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGlkOWtNZnhqSXZRMnVRbjd0S0JUc1dub1ZaS3RQckNYM1kzOW9VaTFCc3dvUm0tZlRrbjF1bEw0Vm13Q05iUTFULTVMZEZPLWtRRVZuajRBYWZ2RHZNbmdMRGdsSWQyUERhc3hzLUMtNGthMk52MTBIWlE5dVhWcElsTDFyZHF4aEtwUDREeVFYa2NfOHRibXBmQTdvUk1UejZIb2Yyb1Qtd181SDEyRC1oN2FxVFNYQ0JVTlJNYzZISWhkRlN2UUtraVRUODRiNm1oMF9QUF9aa1EwejF3dTZEbGpmSFMwcEl6NnNWYw?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-15T13:12:38Z",
-          "polarity": 0.0266,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
           "id": "d2f8b0f291ca6939",
-          "storyClusterId": "story-005",
+          "storyClusterId": "story-001",
           "title": "REG - Mobico Group PLC Barclays PLC - Holding(s) in Company",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ0ZSUDhzMTY5Mk93ckN2dHFHMmw3WnhiTk9GRkF1bDlLbVFrVkFxWmdia3AteW5XSEg1eEVYQXJLd2c3cFNlRDJ2REhHTlFjSWJqeTRuM051UXBzeEhja0pQU2JmcXBGNEFiYUd1VmhqNlhCaFlyckc4bnpmODVqTzEzUXh3YUZaOHBUV19EMDhXdUN5Tm5DLV91Uzk5cDE5bndFTWJSUWNwcEtOTUlhOGxwNmFrdzBIczlvRkF0azI4aC1scjh0RWNR?oc=5",
           "source": "tradingview.com",
           "publishedAt": "2026-12-15T16:35:05Z",
           "polarity": 0.0176,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "f0823ed96422a49f",
-          "storyClusterId": "story-002",
-          "title": "REG - Barclays PLC Ashtead Tech Hldgs - Form 8.3 ASHTEAD TECHNOLOGY HOLDINGS PLC",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZE9GdDdncEF5b2Z2bkNkdmQ0S19zbWNTQWtPYTNLVlB1cEdYM29QNC0yV0VtQl9uWmFRRXhvaUdaR3JoU3dQX3pjeFY5Umt4dUptb2FMY2wyT2FMRC0xTGpsOFhfNTA0eGNudlcwZ2ZhZmxlb3FQa3NwbkV5dmwwb1EtdkdIc2gwN2hyVDM4YjdFQ3JSOTQzb2JZc1RvdjVnV2dhZ2cwTU52djNnM0J2TG5fWVBPdjVpbXdHY2tiUnlkR0ljbUZpdlRzSTJOYkNmOWdFN19iaDFVU2VCMFdCUXFkMlBhMjQ?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-15T13:12:17Z",
-          "polarity": 0.0155,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        },
-        {
-          "id": "11b18d22b2f7b397",
-          "storyClusterId": "story-001",
-          "title": "REG - Barclays PLC Mobico Group PLC - Form 8.3 MOBICO GROUP PLC",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEJLNDFMZ0RneFpzNm1QOFFhZmhwVXZpc3VFZTZEeDRhUGMyTy04RHd2Vm9KQ2d6bzhrX2l6dXJTSm9ZSXg0RlhCSWNuSHVMY05UZ1BKc3NzMmhHMXdTR3JJbnN6cnZCdFVLZUplUjhQOVMzdzQzZ3o2NzNTUmxUSHoyckVuekJFYTl0d1F0bXQwOWZzTnZkaC1PdTVtMjQ4czZxdEZEaGxRYTdwTU9taDUtckUyWjBCV044bUVPS1JjZUJtX2ExSll6clB6NW42?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-15T13:12:04Z",
-          "polarity": 0.006,
           "sentiment": "Neutral / mixed",
           "publisherCount": 1
         }
@@ -1228,30 +1204,16 @@
       "ticker": "BP.L",
       "slug": "bp",
       "date": "2026-12-15",
-      "dailyScore": 52.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.6,
-      "confidence": 68.0,
+      "dailyScore": 62.0,
+      "dailyLabel": "Positive",
+      "rollingScore": 55.2,
+      "confidence": 61.3,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 18,
-      "sourceCount": 17,
-      "changeFromPreviousScoredDay": -7.3,
+      "storyCount": 7,
+      "sourceCount": 7,
+      "changeFromPreviousScoredDay": 1.9,
       "flags": [
-        {
-          "type": "coverage_spike",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "18 stories versus trailing median 6",
-          "evidenceArticleIds": [
-            "6ff218197bc07d3c",
-            "33afda08b2cb7037",
-            "f2d37bafcb4d86d6",
-            "8e1fe8cbab906c8b",
-            "ec6a1971258327ab"
-          ]
-        },
         {
           "type": "high_disagreement",
           "direction": "mixed",
@@ -1259,11 +1221,11 @@
           "status": "calculated",
           "detail": "Positive and negative coverage is unusually dispersed",
           "evidenceArticleIds": [
-            "6ff218197bc07d3c",
-            "33afda08b2cb7037",
+            "fcf0fb82c22a168f",
             "f2d37bafcb4d86d6",
-            "8e1fe8cbab906c8b",
-            "ec6a1971258327ab"
+            "12ab672130da7361",
+            "9be6248d9daf2c14",
+            "80f2df7cbb95ac92"
           ]
         },
         {
@@ -1273,40 +1235,29 @@
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
           "evidenceArticleIds": [
-            "6ff218197bc07d3c",
-            "33afda08b2cb7037",
+            "fcf0fb82c22a168f",
             "f2d37bafcb4d86d6",
-            "8e1fe8cbab906c8b",
-            "ec6a1971258327ab"
+            "12ab672130da7361",
+            "9be6248d9daf2c14",
+            "80f2df7cbb95ac92"
           ]
         }
       ],
       "topStories": [
         {
-          "id": "6ff218197bc07d3c",
-          "storyClusterId": "story-012",
-          "title": "Oil Stocks Slipped As BP Mapped Out Its 2025-2030 Targets",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmVDel9LS29ldzlGZURuVkpDbUhDZkU5YU9GY2tqUHFqWUtpODMtVTZWWWU3bTNycEdIRTVLWkQtSWFoa2RmMzNzRTZXU3RmVVd1b0h2djNtT0ZQTGRmR2l4RndiRnlGR0FTSmVYUFJaYkhGSkI3aGZQOWRvd2ZzSHdaRFA2aWJoUjB1azJfcw?oc=5",
-          "source": "finimize.com",
-          "publishedAt": "2026-12-15T15:37:25Z",
-          "polarity": -0.9601,
-          "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "33afda08b2cb7037",
-          "storyClusterId": "story-014",
-          "title": "BP Plans to Bring Back Billions in Buybacks, but Oil Trading Warning Spooks Investors",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjR2TUI2S1QwQzkyU2FfZzl4TUFPakFDNDJNWjJZOXhDMFhPTUtUSER0bjNSLV8wSzZ0RFRScG9RcGxqcy1KRWQwbVVaT0M1QlZBbkU1SFFwbmZSYXY3VTloZFJzeXR1OXdSRTB6bjhybWY4MV9yN3lyVXI2YldvUWRjWmdqZzl6N1NoTjd4dkNrdWh3bTlCTnhsMmhzcXdGMi1rMzF3ZWtBX0dzNUp4SFJpcENtLWxEQjFpaGJvWVNFaTRYbS13SmNKa3ZsSHRIampCVjhrOU5QNms?oc=5",
-          "source": "tradingview.com",
-          "publishedAt": "2026-12-15T17:38:37Z",
-          "polarity": -0.9377,
-          "sentiment": "Very negative",
+          "id": "fcf0fb82c22a168f",
+          "storyClusterId": "story-007",
+          "title": "BP plans to slash costs by £4.7bn as new boss pushes firm back to oil and gas",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wZXlmamVNbHlvSjIxZlZYSldWWVBuS3Nyb1dKS2hVY2VlZE9peEx6WG9MNHVWekdmZElITEJqbDZwZVU0WXBmZFpiOG9wMnhKbVB4ZzZiMWk3QlBPdWpaUEVSMUctY09zNHN1Y3dkbUpVZWh1UFFSaWRB?oc=5",
+          "source": "thesun.co.uk",
+          "publishedAt": "2026-12-15T22:38:00Z",
+          "polarity": 0.9078,
+          "sentiment": "Very positive",
           "publisherCount": 1
         },
         {
           "id": "f2d37bafcb4d86d6",
-          "storyClusterId": "story-007",
+          "storyClusterId": "story-001",
           "title": "BP to shrink oil output in chief Meg O’Neill’s strategy overhaul",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGtBRnZIMnA1cWpwcnVob0piR1RaZjFZam14djJGNEF4R19oZWFVcHR3bVJybDZOTmtoRzZmalRpWTZ6UG9HbUlyeHBSQmd0Q1dscF9ybUVHcWV5U3VJcTNCaGJBMzNtQVdsc1ZjVGZXcWU4ZHItSHUwa1FvUC0zZVdQNms?oc=5",
           "source": "ft.com",
@@ -1316,26 +1267,37 @@
           "publisherCount": 1
         },
         {
-          "id": "8e1fe8cbab906c8b",
-          "storyClusterId": "story-018",
-          "title": "BP to cut oil production by 200,000 barrels in 2027",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeENVRlU4bWdyNzVhSnl0NXhBZE5UNEwyVjZacEVPUGRidWlyREJoQUxjbGlRMkY2YWxzemZWam1HNF9VdW1teHowTk9NNW5ub0VySjBSbnFIS25ib0tfR0R4MjlOaVQ3TXRlQ1A0Y2V4VS1QM0FSMy13Y0dzRFNGVHNIZXV4NDloR29tM0JGREo4T2RHT0R6SQ?oc=5",
-          "source": "semafor.com",
-          "publishedAt": "2026-12-15T22:10:00Z",
-          "polarity": -0.8833,
-          "sentiment": "Very negative",
+          "id": "12ab672130da7361",
+          "storyClusterId": "story-004",
+          "title": "BP chief says ‘case for oil and gas is compelling’",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjBObVdWRHFaMEpsdThUYXc2WjlEQks1MFZYX1AtTnlDZlowV2pKYXAtaXZCQXdPTWIxWVI2VUthZ3RLclZ5TDdLTnVkQnpBNE9KTWFfc3d3NmRqSEkxbGlqemhSVGxnWkpnWU9FZldoSDlWWFpXQTRJVFdnTnlIaGJyRUhqMWY3cjltc3k5RGZsVmlL?oc=5",
+          "source": "dailybusinessgroup.co.uk",
+          "publishedAt": "2026-12-15T15:22:46Z",
+          "polarity": 0.7844,
+          "sentiment": "Very positive",
           "publisherCount": 1
         },
         {
-          "id": "ec6a1971258327ab",
-          "storyClusterId": "story-005",
-          "title": "UK oil giant BP aims to slash costs 30% by 2030",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlBKUVRCYXlFR3EwV1pvYm1melFQTklsWEJpZWIxZENtbzFYclk5cWxicUNPcnVidFVRQzhQNGZkeGZFOUtrNkVzR05VOEtZMTNNSmdZZU90SmU2ckduVGNyTEhOR1B0Y1hEQnVSWl9qN1Q0dmRaUG5FNm15QldwS1ZRWQ?oc=5",
-          "source": "finance.yahoo.com",
-          "publishedAt": "2026-12-15T13:10:58Z",
-          "polarity": 0.8763,
+          "id": "9be6248d9daf2c14",
+          "storyClusterId": "story-002",
+          "title": "BP's North Sea exit transforms minnow Serica Energy into a whale thanks to an astonishing £2.7bn deal",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNalRKYm5hZDBDVWZIUGd0Y2NsOXpsblJLNWRaZXF6OW9FZjNuQ3F1UHBkU3lQODU2WEVoMzZxQWxaSGdQaVpOOVdLclF6Nnp3ZVhqNmE3ME5HbndIUWZDdmRyNURMTGxIYXFtUG9TU1k3dFFNYTVGenIyNEF3TEVVUmNKSXpxWklWUUduOVc1cjRxd1NxMTFlUzNscVhfOTZQcWpfSmRBN244V0ktWUpwUENKNUxvQ2dJMkF3NU54aU0tQXJzYjZDMnRndUFjQk1iRVNBbWtEcVJoZlhYaFJEZWVEay03c2VodGJEMmg5WEdXOVZVZi1rLXVhN1pkaDQwZy1VX1VJR3M?oc=5",
+          "source": "thisismoney.co.uk",
+          "publishedAt": "2026-12-15T13:29:30Z",
+          "polarity": 0.7176,
           "sentiment": "Very positive",
-          "publisherCount": 2
+          "publisherCount": 1
+        },
+        {
+          "id": "80f2df7cbb95ac92",
+          "storyClusterId": "story-003",
+          "title": "Panmure raises Serica Energy target after $2.45bn BP North Sea deal",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb2pnblpGZUEtWmNTWVVBYVBjcDRLZ2pvQVlWeFhkUmVCRTJEdzZGMlV1eXJVNkRseU1lTGxuMkQtOU9iOFBxbUVBMGxoUDNrZVZ5YWxJWUN3d1VRRVBtTTFnTGxQa1ZCWFk5M08xUm1mSHRlcUUzei16cjJlNGx3ekhJSGhyUnNzb05VZw?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-15T14:00:00Z",
+          "polarity": 0.4501,
+          "sentiment": "Positive",
+          "publisherCount": 1
         }
       ]
     },
@@ -1664,26 +1626,40 @@
       "ticker": "CPG.L",
       "slug": "compass",
       "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
       "rollingScore": 49.4,
-      "confidence": 0.0,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -15.1,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "ae8a8dab4e818be1"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "ae8a8dab4e818be1",
+          "storyClusterId": "story-001",
+          "title": "Compass Group PLC (CMPGF) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9seU9xbXFRMWdJc21fM3psclZlN2gtSVpCYW53TWpkV00zcmlJWUJyT3ZGaGNfQ0FQTGlHaTZWcVFxbFBydm52bWI0OUFrUE85N1l3?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-15T08:28:19Z",
+          "polarity": -0.0253,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "croda-international": {
       "companyName": "Croda International PLC",
@@ -4359,26 +4335,23 @@
       "ticker": "NXT.L",
       "slug": "next",
       "date": "2026-12-15",
-      "dailyScore": 57.0,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 51.2,
-      "confidence": 27.3,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.4,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": 7.0,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 27.3",
-          "evidenceArticleIds": [
-            "3b90916819e553ce",
-            "60b4f5ba47668da5"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -4386,36 +4359,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "3b90916819e553ce",
-            "60b4f5ba47668da5"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "topStories": [
-        {
-          "id": "3b90916819e553ce",
-          "storyClusterId": "story-001",
-          "title": "M&S opens major fashion, home & beauty returns centre, for 'next phase of online growth'",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQblJ6UENZOFlfRHdyNmlvNWpBandrWl9obHgzREQwSF9qaTdwR1JKOE1qaHVILTFTWnpNV0hFR2JXM0VLVVRqTEpmQkdYZ2VBWll3eGhIdWcyQXJHYk1rY1ZKMnlxTmlZNnQxYmxXdEM3cS12MGVNaG9vOURxTThNN3gtZEVGZVJGYjVwbS1CU3RvbWFjeVVjd1BBZV9qYmZ5UC1GSzB4TmM1bkRLb3NmZzBLQmRyU0Vwc1pxT3EzdGxHencwNU1CWUpaOA?oc=5",
-          "source": "ww.fashionnetwork.com",
-          "publishedAt": "2026-12-15T14:17:21Z",
-          "polarity": 0.7568,
-          "sentiment": "Very positive",
-          "publisherCount": 1
-        },
-        {
-          "id": "60b4f5ba47668da5",
-          "storyClusterId": "story-002",
-          "title": "Next to close McArthurGlen store within weeks in blow to retail park",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWUZTT05DSXNoR1YwVFdhdDdGSTBhbk0xcVJtS2J4RVFxMEhLcktoMUw0d3VJdVdxd2xhWHZNdFlDRUZ6dmQxVUVhMDZrSFRvMUhVQ3pwNFVXSTQ2RENtdU5OaDdtS005dDdZeXRKb2U2d1lkUEoyU2JqZTBScDJhbER6cF8wdXh5dDRsUW5rUXdXTV9JbnfSAZsBQVVfeXFMTy1OWVNudDI0UjVlQldpZnF6QkQwdDNaazJKTGFtU3l0OTRENmZnb3JvTlpmZTN6aHIxZnEyQzBCUzc5WTlVU2lfc3RuR1ZvdXphakJwbndtTUVQQ2lHZE9VQ1FRZkR2Q0dHckY3eW5NZkhaQXFta3haY2V2RTBGSmR6bzZqMXljaTlmdXR4bDFUTFN3NDlzWFZKY28?oc=5",
-          "source": "walesonline.co.uk",
-          "publishedAt": "2026-12-15T15:52:23Z",
-          "polarity": -0.1986,
-          "sentiment": "Slightly negative",
-          "publisherCount": 1
-        }
-      ]
+      "topStories": []
     },
     "polar-capital-technology-trust": {
       "companyName": "Polar Capital Technology Trust PLC",
@@ -4552,26 +4499,40 @@
       "ticker": "PSH.L",
       "slug": "pershing-square",
       "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.9,
-      "confidence": 0.0,
+      "dailyScore": 49.4,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.8,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -1.0,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "a91dd8bdb82dc055"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "a91dd8bdb82dc055",
+          "storyClusterId": "story-001",
+          "title": "Pershing Square Holdings, Ltd. Releases Date of Annual London Investor Presentation",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRThtNlVCRm5HZ1pncjJEQ3ZUcXZLRGZNbE5NeVpSVURjNnp5cUJUb3lHSTVRdS13M1BlQ001Mmw4QUp6QjRNMl9RazhrU1Bia3Y5c3RONjE4NGNjS3NubjQ1QkIzbGttYlFmQ3lDSi1JM2hTQW9PakprdXB3UGNWc1UxeVB1aXdicVRhYi1DOUNYQi1BMjJvTnNKY0lwU01oZlFNX25FYkZnbGxJODVNSzYtVFdpV2pkV2duUlIxNFMwQU1qRmJLZmxiUzRaWWs?oc=5",
+          "source": "marketscreener.com",
+          "publishedAt": "2026-12-15T21:31:06Z",
+          "polarity": -0.038,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "pearson": {
       "companyName": "Pearson PLC",
@@ -4803,38 +4764,38 @@
       "companyName": "Reckitt Benckiser Group PLC",
       "ticker": "RKT.L",
       "slug": "reckitt-benckiser",
-      "date": "2026-12-14",
-      "dailyScore": 58.6,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 48.8,
-      "confidence": 19.6,
+      "date": "2026-12-15",
+      "dailyScore": 49.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.0,
+      "confidence": 15.2,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": 6.6,
+      "changeFromPreviousScoredDay": -9.1,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 19.6",
+          "detail": "Confidence is 15.2",
           "evidenceArticleIds": [
-            "50e0827c43634253"
+            "c6025ecdf9e6e317"
           ]
         }
       ],
       "topStories": [
         {
-          "id": "50e0827c43634253",
+          "id": "c6025ecdf9e6e317",
           "storyClusterId": "story-001",
-          "title": "Reckitt Benckiser stock forecast: Consolidation expected as downside risk outweighs recovery prospects",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcjVUSy1vd25fVFR5RFRlbHVwdUhnYnNLRFBYMFZTSERTUG1KT1lySmdTYW05ZFlGVzJGM1FmS1BDTkxUTEZKXzNyR0pVSUc3ZWZvRmRJWGtJMWh0cHloNGJOWnQ5ZGtJVm1ieGtBaWNSc3pvMVVzY1ZYYmtKVWlVV1lYSHZ0eEd2ZTdTNnIzaVpJMU0?oc=5",
-          "source": "tradersunion.com",
-          "publishedAt": "2026-12-14T09:36:36Z",
-          "polarity": 0.5174,
-          "sentiment": "Very positive",
+          "title": "Reckitt Benckiser Group plc (RBGLY) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mc2VfQ3BvUzBQaHQtSk1KZGphM2gtbFJTVUVNdU00UjlkblZmZGxqN2RqVUsxR2NvT014b0RUeXFia3QxTnpNcTdRNVBrUE5kSHJZ?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-15T15:31:27Z",
+          "polarity": -0.0306,
+          "sentiment": "Neutral / mixed",
           "publisherCount": 1
         }
       ]
@@ -5073,27 +5034,41 @@
       "companyName": "Sage Group PLC",
       "ticker": "SGE.L",
       "slug": "sage",
-      "date": "2026-12-14",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.5,
-      "confidence": 0.0,
+      "date": "2026-12-15",
+      "dailyScore": 48.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.3,
+      "confidence": 15.4,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -0.8,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.4",
+          "evidenceArticleIds": [
+            "772a665a075a9a59"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "772a665a075a9a59",
+          "storyClusterId": "story-001",
+          "title": "Why Sage 50 Accounting Software Is Not Opening After an Update",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lvclBWUTl3QXV0QWJlSXZvRHZDbjRVVG51bkNZNWZRRURvdnB1RmFfTnpGY2dEbTE0VEI5eXZEUWpuTGpUYldwRFEzem5mby1YMzJlMXZpaTdGOG5JLW5JOWNtNWx0dVY0NDNPSHFVUFBhS1p4dTdDTEdGdWNCdnNmUzJLUk01dHRxOW9sMjU2R0YwS1FFSVBn?oc=5",
+          "source": "nerdbot.com",
+          "publishedAt": "2026-12-15T10:46:38Z",
+          "polarity": -0.0708,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "segro": {
       "companyName": "Segro PLC",
@@ -5260,71 +5235,71 @@
       "companyName": "Smiths Group PLC",
       "ticker": "SMIN.L",
       "slug": "smiths",
-      "date": "2026-12-14",
-      "dailyScore": 44.1,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 48.8,
-      "confidence": 79.3,
+      "date": "2026-12-15",
+      "dailyScore": 53.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.7,
+      "confidence": 79.7,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 10,
-      "sourceCount": 10,
-      "changeFromPreviousScoredDay": -7.6,
+      "storyCount": 8,
+      "sourceCount": 7,
+      "changeFromPreviousScoredDay": 9.1,
       "flags": [],
       "topStories": [
         {
-          "id": "22ea957eb30958ed",
-          "storyClusterId": "story-007",
-          "title": "Smiths Group Plc Removes £153m John Crane Asbestos Liability",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXB2ZzQ4b1ZVWWVlY2IxLTU0R0xraXRwcldGRkJsQlBFNXNIdzhVY1QxSVdkd0pwZ2lhbi1wOHNDT01jYUJWTTJubFA2d0EyNm84b2pyR2RiQU5JdXZrMW5GQ3lES3hEWUktVGdXUlVVcF81Tm5NSEh5aUtlODBtTFhneTBqaVJTWWxqYnRRUS11QUpXU0hoN3VhdmN0clJ6NWcwVnNESmVnbkZ3aGIw?oc=5",
-          "source": "directorstalkinterviews.com",
-          "publishedAt": "2026-12-14T15:26:35Z",
-          "polarity": -0.8357,
-          "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "a0be4d4d2ac0418d",
+          "id": "426dbb47e172ad4b",
           "storyClusterId": "story-008",
-          "title": "Officers check reports of noises near Smiths Mill, Johnstown OH",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWxIZVNjYU1nc2FqbElYNHM3MDBlNUNhaTV2OHFjR3RzUVQ2bkt1UzIwWkRWdHg5dnhKWHM5eUFwTVdaWmgzLUF6RHpBNU9DVk42TkxjanVJMTJodlB5RXFBak9GbldYc2w4ZlBMY0w1dnFLeHdXakVxWTJEdWYtcHdILWhfMHhZUDlLcHhSaWhRazd6dHJ2UFJUZ0VDQ0Y5aTRnbUw2aFlMS01IZ1A1R0Q1dm9xdWpfUVJjcTh0dC12MTA?oc=5",
-          "source": "newsbreak.com",
-          "publishedAt": "2026-12-14T18:18:27Z",
-          "polarity": -0.8074,
+          "title": "Smiths Group slips Tuesday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRUdTc09qdHVUZ3lKV1JMb1NNeFFYZFpMTFVnREU2V2J6V0JmMDg0ZExRUVVVS0IzQk1ZNVNxZGNINVJhdUdIYk53a1VmTHdrUlNIUDkzSlAyTDNjTWQwNGFZR1JwRm9qekJTdzNheWcxNjA2SEVkbmhIeWo0WldILXhHLXQxbkg2OFNSV3h2Y2Vwc2xaZzFLQVhxNm1NMFY5dFRmV3BMVFhKWEk?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-15T17:06:00Z",
+          "polarity": -0.9148,
           "sentiment": "Very negative",
           "publisherCount": 1
         },
         {
-          "id": "deb94ae2b81537f8",
-          "storyClusterId": "story-002",
-          "title": "Smiths Group offloads asbestos liabilities to AnchorPoint Industries",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDJOcXdhaW54N2JiRERIWW1LS1NoSkhac211S0xvTjRYNWJFZXg4dGg3R3NPektUQWpzcFVrdzdBb25YN1lWSUQ3M2h0SklxYVZmbURxM082R2xHcWh3V1FBWk5Xb3FmcExiZ29TUnNiN1ZjNGhpR0dHVng1MFE2SVFsWUlMbGF0dndMRHVvMHFrbXBpZ0pNR2N5STZRNDAyOEhlcE1nYmI0U2pYLXNQRXp0dUNnY1U?oc=5",
-          "source": "lse.co.uk",
-          "publishedAt": "2026-12-14T11:30:00Z",
-          "polarity": -0.2541,
+          "id": "6fd85077823590c4",
+          "storyClusterId": "story-007",
+          "title": "Smiths Group (LSE:SMIN) Draws Attention After a increased Market Move Today",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPelhfeVN6aVVES3NxbmJkODh4SkxyNFhZWWtLMDdxRkZUV0l0dmhGc0hhcExJUEhBZENteTVndEI0TC1QR0F2dkI3TFFCZG1FeW16UEh6ZkpVaTQ1c3FTNEJjaGxoZkk2WWdITjFBVXNXTnJoN1luVDhMQnhDd3h6R0NzWXJtYWxCdFA4R2p1b2FXbll6UHdfdHdURmo2T0tOUnlKZ3JkVzE0V0E4bm1LdXJPVzBVcmVjcEE?oc=5",
+          "source": "kalkinemedia.com",
+          "publishedAt": "2026-12-15T16:00:00Z",
+          "polarity": 0.8967,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "88ec874714837171",
+          "storyClusterId": "story-006",
+          "title": "$10M recreation grant application gets endorsement from Smiths Falls council",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10TVZHbVdMWVY3Z29NNmlaTnNXc25JUzVFMm5DekNtSVFjQzlPWW1ySjFSSF9zbnNuTGoxLUU3N0xQYXpiU3BGQm84REtTMWx3WXYxMGN6VXZ4RXhmeUlBRXlVRllPWHYwcWhTblJkeUdDNTA?oc=5",
+          "source": "hometownnews.ca",
+          "publishedAt": "2026-12-15T14:30:04Z",
+          "polarity": 0.863,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "2a411b67d16e4d88",
+          "storyClusterId": "story-003",
+          "title": "“There’s a part of his fanbase that would love him to be stuck in the ’90s with a lot of jangly guitars”: Morrissey producer Joe Chiccarelli tells us why The Smiths’ former frontman can’t look back",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOTWdmU2x1MUxaT0locDBZbF8wQVd0Zl80cGhaT2VITTljYTBtY3d3d3J0SWFPTENsODdhRzlLUkxNcVBwWWs1OC1wUHRHRmVsRVUzZVU4ZkFyODdxWUVtVnFwLVc5Y21JUWphcWZ4THExUHBzMW5ITHNXVlpJOUoxNVEwcXAwM3AtYW1LTk41Q3JnMVd6bVF2VU9NVnV4MVhiN2lucmUwRHdYckJQSEtPME53TFJKRTJHdXNRZ2ZaRGU2OVJtUXNybHg0S09OMW51WHh6YXJwaGEwYjBwM0s5XzQzZzkzRXlIYVhTeXBPZmIwNmFSMTZ2RGsyNkl4RXhHZTdGSGRTcjkzUTdZWU5QUkxqMEwzZzRXUkh2QzNuejFONWFReDFqQVcxdWNxZFBHZU8wMlFlbWlFOGIzVjcxaTZ3NUxBMUZMVno4YUZhRGRlSmRUVVlJUDE4a0NYVlVhcWhj?oc=5",
+          "source": "musicradar.com",
+          "publishedAt": "2026-12-15T10:28:48Z",
+          "polarity": -0.2284,
           "sentiment": "Negative",
           "publisherCount": 1
         },
         {
-          "id": "0809f4beccc0737b",
-          "storyClusterId": "story-004",
-          "title": "Smiths Pays to Shed John Crane’s Asbestos Burden",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRTd2cFpnLW13aFAweHYtaDJiRHVLVEN3eUpvRnhmdjVmRFNJQnFSS1hRNFFFTURGZUtNWldQaVhVZjR3aXVkcTRoWEVKUlVNelJZejh1d0RIWXRFaUJJNjhLQUpmSVpmWXdwMWxhNjRwWmQ5RTZYa1R2TklXbW9hc3R6VXNBdElOWnFmUlNpeGxRblFsejhwdW5pSnJyOXhRUlZSLWc4Szc3TTY5dGZSMA?oc=5",
-          "source": "finchannel.com",
-          "publishedAt": "2026-12-14T14:13:41Z",
-          "polarity": 0.1951,
-          "sentiment": "Slightly positive",
-          "publisherCount": 1
-        },
-        {
-          "id": "96ca69de0e79e672",
-          "storyClusterId": "story-006",
-          "title": "Smiths Falls mayor wants to balance policing costs with community safety",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd295dzBDWUkzeTA3WGVEM29RQXBxSFRQS2wwcVpYM0dpdTBKZC1GZlNVNnNfRlpKTk52RGJwaFNnRF84aEI5RnZ1LXFSb25rdkFkdEZwODF0TGl4TGJLRnJ5UFdXNDQ3bXEwWjJtTVowcG40REVZQ09WemdtTDh1NDczS0h0dGZvNlFsSGRRVTMtUTBnR0UzV1QyX2hpME1zTC01ZXd6SVVZejczVWR6aExR?oc=5",
+          "id": "62488a36e047045f",
+          "storyClusterId": "story-005",
+          "title": "Smiths Falls residents invited to weigh in on 2027 municipal budget",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVVHQU8yZ3VTV3VWRFZ5MkVGR0V5QUM3WkpYeG9ZNVBLa01VRE9iTXF6RktTVXZZRjByOERxZy10czl4VFI0RFA5cXZBX3BxRlBPTERrcno5dUY3elNCa1F2UXJYLWdldnZqVjZ2T2g4S1pCLUJhc3ZhYkYyYUhtWmdmN1IyMENCYm41SGdzSUR3bjNzcHcwa1NqcDZkY1g0eWtUWXpDUk16ckE?oc=5",
           "source": "lanarkleedstoday.ca",
-          "publishedAt": "2026-12-14T14:48:44Z",
-          "polarity": 0.1607,
-          "sentiment": "Slightly positive",
+          "publishedAt": "2026-12-15T13:15:00Z",
+          "polarity": 0.0353,
+          "sentiment": "Neutral / mixed",
           "publisherCount": 1
         }
       ]
@@ -6030,70 +6005,70 @@
       "companyName": "Weir Group PLC",
       "ticker": "WEIR.L",
       "slug": "weir",
-      "date": "2026-12-14",
-      "dailyScore": 52.7,
+      "date": "2026-12-15",
+      "dailyScore": 50.8,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.9,
-      "confidence": 76.9,
+      "rollingScore": 51.6,
+      "confidence": 73.7,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 8,
+      "storyCount": 9,
       "sourceCount": 8,
-      "changeFromPreviousScoredDay": 2.8,
+      "changeFromPreviousScoredDay": -1.9,
       "flags": [],
       "topStories": [
         {
-          "id": "584bc84c397f9e61",
-          "storyClusterId": "story-004",
-          "title": "‘Weir-Do’: Leon Weir accused of knocking out uncle’s teeth; burglarizing ex’s home",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa0pNVzdNdC1fUk5aLTg0Q245azV6YUIyOC1wYnp3TDRHWXFsdzJtSDQ1LVB0R0J0aldTMXQ1ZVRCV1d3ZEQwUS0zYTVVbllWZk9JbzBXVXN0RFFkd19NbXJwUmZfQXAydnFaRTFRdV9GLVFCRnE1aTNKVmp2Ul9vc29sR2djck1HMkVMVGo4clI4ZS1uYW4zak9lTi1HcDdKWjBGTEFSZTI1UmxneDFoZmlicGdIbTFJQVkwTFFScDI?oc=5",
-          "source": "breakingbelizenews.com",
-          "publishedAt": "2026-12-14T15:08:11Z",
-          "polarity": -0.7289,
-          "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "f2bf47345f574d31",
-          "storyClusterId": "story-001",
-          "title": "South Gyeongsang Province Installs Nation's First Multi-Functional Water Storage Weir for Wildfire Suppression",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUdlM3FZZkJHWFBpTWpNWVhaY1pDZ2hFa08ydVM3SlZmLXZKa3puMFdpNU9sS3NYcDg3dzNaaVVyY0ttZ1JOQUJTUDU5TWhrOS1sWXc1UDI4YWJLOS14THQ2UlkzQ0UxU0R2dTVSVkt5X0F2N1UwQTk4N1ZzeGVoR2VSVnAwOEZU?oc=5",
-          "source": "chosun.com",
-          "publishedAt": "2026-12-14T08:20:48Z",
-          "polarity": 0.655,
-          "sentiment": "Very positive",
-          "publisherCount": 1
-        },
-        {
-          "id": "edcb6e68a287c1ff",
-          "storyClusterId": "story-007",
-          "title": "BlackRock Raises Direct Voting Stake in Weir PLC Above 5% Threshold",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSjZVRmcyTVgyZ1ZYN2ZPOGVMRWRrVW0ycTl3RzVNdnl1M2ZRZXNTZFQ1bS1GNG4zNW1Tby1QdVhQTTZ6dm5vZFRtcXhnaHdZeGZGUFJKdU5PUEtIMWpWS3ZsODNjMFNzMTI1WFAxZVM3M0JfeXlodmxDRDcwZHJjVXpEWTdXOGlSNlBtN0ZmcUdGOHRORDVwZTBtU3NNck44bmg0OTY3S1BTdkk?oc=5",
-          "source": "kalkine.co.uk",
-          "publishedAt": "2026-12-14T16:44:00Z",
-          "polarity": 0.4817,
+          "id": "59413cca4b109ea7",
+          "storyClusterId": "story-005",
+          "title": "NSW water boss calls for major Darling River weir removal",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPek5uLVV2THZCMGszWk04cndYZ1JaTlltby1obW9zN1NqSUhtSE5YTFhfX0VoYWlzT284aU0yQ3N0RXZQRlUwZUtrMml4LUdxNGZSM3lsZDJZdklsQkZxeDdWV055eUpFeW90cVVNN2NFWS1nWG1lMlM3RlJCbFhoMUdNSkFwWlRubzJzTGxIWWw1a2JJWkpxajVZSzNHdDR4ZktnT2hIMW1uWnowdjZ0WlhCdXg5NVJLRUNUVEwxOG1sbHdDNTAzTFJEMEZ0MEROd0w5Qmt2XzNGX0tJb0JlRTRfTTRHS1pzcS1icQ?oc=5",
+          "source": "weeklytimesnow.com.au",
+          "publishedAt": "2026-12-15T18:02:42Z",
+          "polarity": 0.2089,
           "sentiment": "Positive",
           "publisherCount": 1
         },
         {
-          "id": "a741ab832b9a1ca4",
+          "id": "634b6a2e6ae0071a",
           "storyClusterId": "story-008",
-          "title": "Warren Haynes’ 34th Annual Christmas Jam Offers Collaborations Galore and Bobby Weir Tribute",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdGxiNTMySFVKcDQ3Vlo4ZnlqVDBiRlBvQ2tHbTFORVFmcTBQWUJhYk1tSHUycW8xSnltMzduMVRkbTBTUTYzVTN0SEw2a0pxMDg5SVZteEtwT3loeS1IV0ZMWUdSU05qUWdwSzFzTVZSR1Rpbkk3R19BTmIwMERlcHdTVWdxMktSQjUzcVJxSG83Xzl5ZHFNNGc1X19PVWhQWmliZE8tdThNd2h5dnprdXJ4Ri1KTkRv?oc=5",
-          "source": "jambands.com",
-          "publishedAt": "2026-12-14T21:33:00Z",
-          "polarity": 0.1168,
-          "sentiment": "Slightly positive",
+          "title": "Michael Anthony Weir Obituary (1960-2026) | Greenville, SC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8weE5jYXpYcjZJWFlYcFJIRkk0R0hVa0NJaDE0TTlsWmtBbDVNU0RBRUhxb0ZoSE8yUmNkcEFJWEtrMjRBVWdSVFROOHhkaTZuMGFtWTBBVWJhWTZVQ1BmU19uNzZKLW54dVRld3NxUjV2N0dsQWUyQzBtazI2eGc?oc=5",
+          "source": "echovita.com",
+          "publishedAt": "2026-12-15T19:33:18Z",
+          "polarity": -0.0333,
+          "sentiment": "Neutral / mixed",
           "publisherCount": 1
         },
         {
-          "id": "aa75c6e1fa76f201",
-          "storyClusterId": "story-006",
-          "title": "Weir's Catering hosting free Christmas Day dinner so no one dines alone at Christmas",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6M1RJdlJRSUdpVXJTV0VUNkhfUFA3bVI4VGlkZDltREpiOGlYek1COFlwd0x2VFRNRVlWY3Rnc002SENYZm01bEpQY3dLUjJfQUd2OEJDa1BOVjVFd2g4bWNxRTE?oc=5",
-          "source": "world-spectator.com",
-          "publishedAt": "2026-12-14T16:08:14Z",
-          "polarity": 0.0171,
+          "id": "7e7f51e981232777",
+          "storyClusterId": "story-004",
+          "title": "Why the Market Story Around Weir Group (LSE:WEIR) Is Evolving",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0xyRUtGVWVMR2dTRmFtZTZEN1M0Y2VXQlhYQ1BWV3I0cEdOUmxDbFZUNTFYdDBnY2pJX2NJckV0cnNyaVpnN1V6RmxBOURodEJ0ZzEwRnYwM0pES0loZ2sxOEpfZXJ2VGkxa3RlNG13S0VJMFhpRFlKakJRcXFWcl9KMkh2RUZPd0YxRS1aNHdOY0ZaN3RCeEZrTS0yVTF2MHRKcUxXZw?oc=5",
+          "source": "kalkinemedia.com",
+          "publishedAt": "2026-12-15T16:00:00Z",
+          "polarity": -0.0268,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "4d25a82ce0eac499",
+          "storyClusterId": "story-009",
+          "title": "Don Was to perform The Grateful Dead's \"Terrapin Station\" in full to honor Don's longtime collaborator Bob Weir and the landmark album's 50th anniversary",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOVGxNajE3bV9IdURFbk9vRElxZ1FyOHBubWRod0h5dlZicDNjbklNYXJJUWFZYkFsN0pMQWRpNllNc3I1MFRZR05oaWhacTBiam1CcVdCSW5FMHlIdUxFZTRyYndXVmJvUzVpajV5RVo1YkhodnRjSkhzUmQxdWZuSUczZHJOMUtxVV9vdGNxMUk3cmFjNXpDRTBZZTJmUmVYUEtCRjRFbHB3REJCOHM3MUtkbXhqWV9NNWlGczdVMXRfcXFBd0ZxRHZCRm5TSnlQd0hOYl8wcmNfU1l2blFqUnRGQ1IxY0dLX0UwMEhyc0s4YW5KOW9IOTNtQ2x1TWVMWWVkby1EeGltanI2bmRlRURMQ0hJWXFwQTdRbXhlTkV4YllaLXI3TQ?oc=5",
+          "source": "newjerseystage.com",
+          "publishedAt": "2026-12-15T20:09:49Z",
+          "polarity": 0.024,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "f33b0bb892ad2a1f",
+          "storyClusterId": "story-001",
+          "title": "Weir Group (LSE:WEIR) Names Angus Cockburn As Its Next Chair",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2lRd25NY1JNWGZZZ2J0MWIyUjdvUXphVjUtWXAybG5IV1JkeEh2Tl9yeWZYZXFvQUJITE1wYkVEZEU0bFU0N2w0VThiMzFQdjg3cTNKbUZPR1FPb1BmZ0VwZ05ZMU5seVJZVnhmdUVHdU84MS10eE9BWFpidmluNHMwVU1qZ2dYWjZXRU9uWk02c0FYOW01RklzZV9Na28?oc=5",
+          "source": "kalkinemedia.com",
+          "publishedAt": "2026-12-15T10:31:00Z",
+          "polarity": -0.0181,
           "sentiment": "Neutral / mixed",
           "publisherCount": 1
         }
