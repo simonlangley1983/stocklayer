@@ -6169,49 +6169,34 @@
     },
     {
       "date": "2026-12-16",
-      "dailyScore": 50.9,
-      "dailyLabel": "Neutral / mixed",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
       "rollingScore": 50.4,
-      "confidence": 11.5,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 87,
-      "eligibleArticleCount": 1,
-      "storyCount": 1,
-      "effectiveStoryCount": 1.0,
-      "sourceCount": 1,
+      "candidateCount": 3,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 1,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 81,
-        "missing_company_alias": 5
+        "ambiguous_company_without_alias": 3
       },
-      "topStories": [
-        {
-          "id": "e868e15d202d5783",
-          "storyClusterId": "story-001",
-          "title": "Fashion brand stocked by Next enters administration",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd185RkNRZWRFaGd4akNQWHVsVTI3ZVJUV01KQVBBOFVUd2pqZTl5a0ZhTGpqcHgzT0VVSlJWY1Z6TW1ybkUwNDlVZmZrdXMtVTNId21adGxPMk8tRW4tVTR3VXZtbk03Yk1hYTVQczBGaFB4R2dhWXNVMERsQ05XanM2T1JwdGtCdUdxOGJMUTRhb2hRM3JVNw?oc=5",
-          "source": "walesfarmer.co.uk",
-          "publishedAt": "2026-12-16T14:45:44Z",
-          "polarity": 0.0538,
-          "sentiment": "Neutral / mixed",
-          "publisherCount": 1
-        }
-      ],
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 11.5",
-          "evidenceArticleIds": [
-            "e868e15d202d5783"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -6219,12 +6204,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "e868e15d202d5783"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": 0.9
+      "changeFromPreviousScoredDay": null
     }
   ]
 }

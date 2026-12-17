@@ -8227,37 +8227,51 @@
     },
     {
       "date": "2026-12-16",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.4,
-      "confidence": 0.0,
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.0,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
       "candidateCount": 5,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "missing_company_alias": 5
+        "missing_company_alias": 4
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "76f4dd4ff0743beb",
+          "storyClusterId": "story-001",
+          "title": "Land Securities Group PLC (LSU2.SG) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1heUpjbFM3THdVc3RObmQwem9aaDA5N0dMMHdkZjNDZ09FWUV5U2JBak5DVWV5ZFBYQnNmbFZ6b3VRMU16a1YtQURJWjQyVW5BTDJhcEh2STUtTklWMFJ6Mk80eXdqdw?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-16T14:23:16Z",
+          "polarity": -0.0241,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "76f4dd4ff0743beb"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 0.0
     }
   ]
 }

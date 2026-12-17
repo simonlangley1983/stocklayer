@@ -7820,37 +7820,51 @@
     },
     {
       "date": "2026-12-16",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.3,
-      "confidence": 0.0,
+      "dailyScore": 49.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.8,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 3,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 4,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 3
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "a73837252f777ef9",
+          "storyClusterId": "story-001",
+          "title": "Standard Life plc (1BF.DU) Seasonal returns chart",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zR3BDZ2VTbFdMa1dKS0x3cTJWVFBEaUVwYVdIdl9BOXBvaEpyaE5qRlVjQV9MZE1qaXFhVEFvcFVEZFFNOUZ2eFJHdmlFU3pXOGtyQWt5RkRTdkw4YUp3RTZWdUI?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-16T08:17:33Z",
+          "polarity": -0.0405,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "a73837252f777ef9"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -8.6
     }
   ]
 }
