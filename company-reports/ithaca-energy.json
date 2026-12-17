@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:55:57.064301Z",
+  "generatedAt": "2026-12-17T03:27:47.192796Z",
   "company": {
     "companyName": "Ithaca Energy PLC",
     "ticker": "ITH.L",
@@ -15,11 +15,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-10-11",
-    "periodEnd": "2026-12-15",
-    "observationCount": 66,
-    "scoredDayCount": 44,
-    "latestScore": 51.4,
-    "latestScoreDate": "2026-12-15",
+    "periodEnd": "2026-12-16",
+    "observationCount": 67,
+    "scoredDayCount": 45,
+    "latestScore": 49.6,
+    "latestScoreDate": "2026-12-16",
     "series": [
       {
         "date": "2026-10-11",
@@ -614,6 +614,15 @@
         "sourceCount": 3,
         "confidence": 48.8,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-16",
+        "dailyScore": 49.6,
+        "rollingScore": 51.9,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 15.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -728,17 +737,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 54.8,
+    "score": 54.6,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 54.8,
+        "score": 54.6,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 44 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 45 scored days in the latest 90 calendar days; 30-day half-life."
       }
     ],
     "methodology": "Overall confidence combines press sentiment (40%), annual-report tone (35%) and emerging themes (25%). Missing signals are excluded and lower-quality evidence pulls the result towards neutral rather than creating a positive score. Where lexical tone is unavailable, annual-report direction is represented once through emerging themes to prevent double counting."
@@ -846,6 +855,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "fbc404ee0fb27489f08c",
+      "type": "leadership_restructuring",
+      "title": "Ithaca Energy (LSE:ITH) Appoints A New Chief Executive",
+      "date": "2026-12-16",
+      "status": "pending_review",
+      "reviewDate": "2027-03-16",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFF4akJOQWw2dVo4a191b3d3X254Q2NiR0Y2dndGZ3pHcDhVMVJNbmpianVDSm5LcG95aHh3Wm8wZ3NPM3F5aU9ZRk12VDFEaVhTUUtWWEhzckVtaVQ4ckd6Q1pSS052MUVqSGltT0hKRFVIZ3d0S21DTDg5ODJISkNxRzJOdzZoNlM3RnhWQVRNUE5ha2pLWXY2UQ?oc=5",
+          "publisher": "kalkinemedia.com",
+          "date": "2026-12-16"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "400f4e9fc4e34a5147c3",
       "type": "clinical",

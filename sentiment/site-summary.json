@@ -3,7 +3,7 @@
   "methodologyVersion": "1.0.0",
   "universe": "uk-100",
   "joinKey": "slug",
-  "generatedAt": "2026-12-17T01:55:54.371851Z",
+  "generatedAt": "2026-12-17T03:27:43.218826Z",
   "asOfDate": "2026-12-16",
   "companyCount": 100,
   "companies": {
@@ -11,61 +11,68 @@
       "companyName": "Airtel Africa PLC",
       "ticker": "AAF.L",
       "slug": "airtel-africa",
-      "date": "2026-12-15",
-      "dailyScore": 64.1,
+      "date": "2026-12-16",
+      "dailyScore": 60.5,
       "dailyLabel": "Positive",
-      "rollingScore": 59.4,
-      "confidence": 69.5,
-      "confidenceBand": "medium",
+      "rollingScore": 58.9,
+      "confidence": 71.5,
+      "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 5,
-      "changeFromPreviousScoredDay": -5.8,
-      "flags": [
-        {
-          "type": "share_buyback",
-          "direction": "positive",
-          "severity": "medium",
-          "status": "possible"
-        }
-      ]
+      "storyCount": 6,
+      "sourceCount": 6,
+      "changeFromPreviousScoredDay": -3.6,
+      "flags": []
     },
     "anglo-american": {
       "companyName": "Anglo American PLC",
       "ticker": "AAL.L",
       "slug": "anglo-american",
-      "date": "2026-12-15",
-      "dailyScore": 52.6,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 48.1,
-      "confidence": 49.2,
-      "confidenceBand": "medium",
+      "date": "2026-12-16",
+      "dailyScore": 38.5,
+      "dailyLabel": "Negative",
+      "rollingScore": 46.9,
+      "confidence": 36.1,
+      "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 3,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": 5.6,
-      "flags": []
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -14.1,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 36.1"
+        }
+      ]
     },
     "aberdeen-group": {
       "companyName": "Aberdeen Group PLC",
       "ticker": "ABDN.L",
       "slug": "aberdeen-group",
-      "date": "2026-12-15",
-      "dailyScore": 52.9,
+      "date": "2026-12-16",
+      "dailyScore": 48.6,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.4,
-      "confidence": 83.7,
+      "rollingScore": 50.0,
+      "confidence": 82.3,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 52,
-      "sourceCount": 37,
-      "changeFromPreviousScoredDay": -3.3,
+      "storyCount": 62,
+      "sourceCount": 36,
+      "changeFromPreviousScoredDay": -4.3,
       "flags": [
         {
           "type": "leadership_change",
           "direction": "neutral",
           "severity": "high",
-          "status": "confirmed"
+          "status": "possible"
+        },
+        {
+          "type": "cybersecurity_incident",
+          "direction": "negative",
+          "severity": "critical",
+          "status": "possible"
         }
       ]
     },
@@ -73,34 +80,10 @@
       "companyName": "Associated British Foods PLC",
       "ticker": "ABF.L",
       "slug": "associated-british-foods",
-      "date": "2026-12-15",
-      "dailyScore": 45.7,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.1,
-      "confidence": 16.5,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -3.8,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 16.5"
-        }
-      ]
-    },
-    "admiral": {
-      "companyName": "Admiral Group PLC",
-      "ticker": "ADM.L",
-      "slug": "admiral",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
-      "rollingScore": 51.5,
+      "rollingScore": 49.2,
       "confidence": 0.0,
       "confidenceBand": "low",
       "coverageStatus": "no_coverage",
@@ -117,27 +100,51 @@
         }
       ]
     },
-    "alliance-witan": {
-      "companyName": "Alliance Witan PLC",
-      "ticker": "ALW.L",
-      "slug": "alliance-witan",
-      "date": "2026-12-15",
-      "dailyScore": 36.2,
-      "dailyLabel": "Negative",
-      "rollingScore": 46.9,
-      "confidence": 19.7,
+    "admiral": {
+      "companyName": "Admiral Group PLC",
+      "ticker": "ADM.L",
+      "slug": "admiral",
+      "date": "2026-12-16",
+      "dailyScore": 65.0,
+      "dailyLabel": "Positive",
+      "rollingScore": 53.0,
+      "confidence": 19.6,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": 1.7,
+      "changeFromPreviousScoredDay": 10.1,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 19.7"
+          "detail": "Confidence is 19.6"
+        }
+      ]
+    },
+    "alliance-witan": {
+      "companyName": "Alliance Witan PLC",
+      "ticker": "ALW.L",
+      "slug": "alliance-witan",
+      "date": "2026-12-16",
+      "dailyScore": 50.5,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 47.6,
+      "confidence": 15.9,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 14.3,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 15.9"
         }
       ]
     },
@@ -145,39 +152,39 @@
       "companyName": "Antofagasta PLC",
       "ticker": "ANTO.L",
       "slug": "antofagasta",
-      "date": "2026-12-15",
-      "dailyScore": 45.6,
+      "date": "2026-12-16",
+      "dailyScore": 45.1,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 47.2,
-      "confidence": 62.7,
+      "rollingScore": 47.1,
+      "confidence": 51.9,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": 8.9,
+      "storyCount": 11,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": -0.5,
       "flags": []
     },
     "auto-trader": {
       "companyName": "Auto Trader Group PLC",
       "ticker": "AUTO.L",
       "slug": "auto-trader",
-      "date": "2026-12-15",
-      "dailyScore": 49.7,
-      "dailyLabel": "Neutral / mixed",
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
       "rollingScore": 49.6,
-      "confidence": 49.2,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 3,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": -0.1,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "high_disagreement",
-          "direction": "mixed",
-          "severity": "medium",
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
           "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -185,30 +192,23 @@
       "companyName": "Aviva PLC",
       "ticker": "AV.L",
       "slug": "aviva",
-      "date": "2026-12-15",
-      "dailyScore": 67.4,
-      "dailyLabel": "Positive",
-      "rollingScore": 51.6,
-      "confidence": 74.3,
+      "date": "2026-12-16",
+      "dailyScore": 49.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.0,
+      "confidence": 80.1,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 6,
-      "changeFromPreviousScoredDay": 23.7,
+      "storyCount": 20,
+      "sourceCount": 17,
+      "changeFromPreviousScoredDay": -18.4,
       "flags": [
         {
-          "type": "sentiment_jump",
-          "direction": "positive",
+          "type": "sentiment_drop",
+          "direction": "negative",
           "severity": "high",
           "status": "calculated",
-          "detail": "Daily score increased by 23.7 points"
-        },
-        {
-          "type": "good_press",
-          "direction": "positive",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Daily press score is 67.4"
+          "detail": "Daily score decreased by 18.4 points"
         }
       ]
     },
@@ -216,16 +216,16 @@
       "companyName": "AstraZeneca",
       "ticker": "AZN.L",
       "slug": "astrazeneca",
-      "date": "2026-12-15",
-      "dailyScore": 63.8,
+      "date": "2026-12-16",
+      "dailyScore": 61.2,
       "dailyLabel": "Positive",
-      "rollingScore": 60.6,
-      "confidence": 64.3,
-      "confidenceBand": "medium",
+      "rollingScore": 59.9,
+      "confidence": 85.8,
+      "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 61,
-      "sourceCount": 58,
-      "changeFromPreviousScoredDay": -1.6,
+      "storyCount": 42,
+      "sourceCount": 40,
+      "changeFromPreviousScoredDay": -2.6,
       "flags": [
         {
           "type": "merger_acquisition",
@@ -234,11 +234,81 @@
           "status": "confirmed"
         },
         {
+          "type": "fine_or_lawsuit",
+          "direction": "negative",
+          "severity": "high",
+          "status": "possible"
+        },
+        {
           "type": "coverage_spike",
           "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "61 stories versus trailing median 9.5"
+          "detail": "42 stories versus trailing median 9.5"
+        }
+      ]
+    },
+    "bae-systems": {
+      "companyName": "BAE Systems",
+      "ticker": "BA.L",
+      "slug": "bae-systems",
+      "date": "2026-12-16",
+      "dailyScore": 60.1,
+      "dailyLabel": "Positive",
+      "rollingScore": 61.5,
+      "confidence": 88.1,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 16,
+      "sourceCount": 11,
+      "changeFromPreviousScoredDay": -8.0,
+      "flags": []
+    },
+    "babcock-international": {
+      "companyName": "Babcock International Group PLC",
+      "ticker": "BAB.L",
+      "slug": "babcock-international",
+      "date": "2026-12-16",
+      "dailyScore": 59.0,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 50.4,
+      "confidence": 17.7,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 23.2,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 17.7"
+        }
+      ]
+    },
+    "barclays": {
+      "companyName": "Barclays",
+      "ticker": "BARC.L",
+      "slug": "barclays",
+      "date": "2026-12-16",
+      "dailyScore": 48.9,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.9,
+      "confidence": 58.3,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 15,
+      "sourceCount": 8,
+      "changeFromPreviousScoredDay": -1.3,
+      "flags": [
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "15 stories versus trailing median 3.5"
         },
         {
           "type": "collection_degraded",
@@ -249,51 +319,115 @@
         }
       ]
     },
-    "bae-systems": {
-      "companyName": "BAE Systems",
-      "ticker": "BA.L",
-      "slug": "bae-systems",
-      "date": "2026-12-15",
-      "dailyScore": 68.1,
-      "dailyLabel": "Positive",
-      "rollingScore": 63.0,
-      "confidence": 85.7,
+    "british-american-tobacco": {
+      "companyName": "British American Tobacco",
+      "ticker": "BATS.L",
+      "slug": "british-american-tobacco",
+      "date": "2026-12-16",
+      "dailyScore": 52.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.0,
+      "confidence": 84.9,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 12,
-      "sourceCount": 12,
-      "changeFromPreviousScoredDay": -1.8,
+      "storyCount": 42,
+      "sourceCount": 42,
+      "changeFromPreviousScoredDay": 6.2,
+      "flags": []
+    },
+    "tritax-big-box": {
+      "companyName": "Tritax Big Box REIT PLC",
+      "ticker": "BBOX.L",
+      "slug": "tritax-big-box",
+      "date": "2026-12-16",
+      "dailyScore": 52.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.1,
+      "confidence": 15.7,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -3.2,
       "flags": [
         {
-          "type": "good_press",
-          "direction": "positive",
-          "severity": "medium",
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
           "status": "calculated",
-          "detail": "Daily press score is 68.1"
+          "detail": "Confidence is 15.7"
         }
       ]
     },
-    "babcock-international": {
-      "companyName": "Babcock International Group PLC",
-      "ticker": "BAB.L",
-      "slug": "babcock-international",
-      "date": "2026-12-15",
-      "dailyScore": 35.8,
-      "dailyLabel": "Negative",
-      "rollingScore": 49.1,
-      "confidence": 40.7,
+    "balfour-beatty": {
+      "companyName": "Balfour Beatty PLC",
+      "ticker": "BBY.L",
+      "slug": "balfour-beatty",
+      "date": "2026-12-16",
+      "dailyScore": 43.7,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 52.2,
+      "confidence": 65.2,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 2,
+      "storyCount": 5,
+      "sourceCount": 6,
+      "changeFromPreviousScoredDay": -21.6,
+      "flags": [
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 21.6 points"
+        }
+      ]
+    },
+    "lion-finance-group": {
+      "companyName": "Lion Finance Group PLC",
+      "ticker": "BGEO.L",
+      "slug": "lion-finance-group",
+      "date": "2026-12-16",
+      "dailyScore": 64.5,
+      "dailyLabel": "Positive",
+      "rollingScore": 54.4,
+      "confidence": 19.3,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -1.5,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 19.3"
+        }
+      ]
+    },
+    "british-land": {
+      "companyName": "British Land Co PLC",
+      "ticker": "BLND.L",
+      "slug": "british-land",
+      "date": "2026-12-16",
+      "dailyScore": 57.8,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 50.8,
+      "confidence": 44.2,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 3,
       "sourceCount": 2,
-      "changeFromPreviousScoredDay": -15.6,
+      "changeFromPreviousScoredDay": 14.0,
       "flags": []
     },
-    "barclays": {
-      "companyName": "Barclays",
-      "ticker": "BARC.L",
-      "slug": "barclays",
-      "date": "2026-12-15",
+    "bunzl": {
+      "companyName": "Bunzl PLC",
+      "ticker": "BNZL.L",
+      "slug": "bunzl",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
       "rollingScore": 51.4,
@@ -310,149 +444,6 @@
           "severity": "low",
           "status": "calculated",
           "detail": "Collection succeeded but found no eligible coverage"
-        },
-        {
-          "type": "collection_degraded",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "The provider result ceiling was reached for this day"
-        }
-      ]
-    },
-    "british-american-tobacco": {
-      "companyName": "British American Tobacco",
-      "ticker": "BATS.L",
-      "slug": "british-american-tobacco",
-      "date": "2026-12-15",
-      "dailyScore": 45.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 48.1,
-      "confidence": 87.2,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 40,
-      "sourceCount": 37,
-      "changeFromPreviousScoredDay": -3.6,
-      "flags": []
-    },
-    "tritax-big-box": {
-      "companyName": "Tritax Big Box REIT PLC",
-      "ticker": "BBOX.L",
-      "slug": "tritax-big-box",
-      "date": "2026-12-15",
-      "dailyScore": 55.5,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 53.5,
-      "confidence": 33.7,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": -13.6,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 33.7"
-        }
-      ]
-    },
-    "balfour-beatty": {
-      "companyName": "Balfour Beatty PLC",
-      "ticker": "BBY.L",
-      "slug": "balfour-beatty",
-      "date": "2026-12-15",
-      "dailyScore": 65.3,
-      "dailyLabel": "Positive",
-      "rollingScore": 54.3,
-      "confidence": 19.7,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 20.4,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 19.7"
-        }
-      ]
-    },
-    "lion-finance-group": {
-      "companyName": "Lion Finance Group PLC",
-      "ticker": "BGEO.L",
-      "slug": "lion-finance-group",
-      "date": "2026-12-15",
-      "dailyScore": 66.0,
-      "dailyLabel": "Positive",
-      "rollingScore": 53.3,
-      "confidence": 37.9,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": 15.9,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 37.9"
-        }
-      ]
-    },
-    "british-land": {
-      "companyName": "British Land Co PLC",
-      "ticker": "BLND.L",
-      "slug": "british-land",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.5,
-      "confidence": 0.0,
-      "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
-      "flags": [
-        {
-          "type": "no_coverage",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
-        }
-      ]
-    },
-    "bunzl": {
-      "companyName": "Bunzl PLC",
-      "ticker": "BNZL.L",
-      "slug": "bunzl",
-      "date": "2026-12-15",
-      "dailyScore": 56.8,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 51.5,
-      "confidence": 63.5,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": 21.8,
-      "flags": [
-        {
-          "type": "sentiment_jump",
-          "direction": "positive",
-          "severity": "high",
-          "status": "calculated",
-          "detail": "Daily score increased by 21.8 points"
         }
       ]
     },
@@ -460,23 +451,35 @@
       "companyName": "BP",
       "ticker": "BP.L",
       "slug": "bp",
-      "date": "2026-12-15",
-      "dailyScore": 48.3,
+      "date": "2026-12-16",
+      "dailyScore": 53.6,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.0,
-      "confidence": 42.4,
+      "rollingScore": 52.9,
+      "confidence": 66.3,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 3,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": -11.8,
+      "storyCount": 19,
+      "sourceCount": 19,
+      "changeFromPreviousScoredDay": 5.3,
       "flags": [
         {
-          "type": "high_disagreement",
-          "direction": "mixed",
+          "type": "merger_acquisition",
+          "direction": "neutral",
+          "severity": "high",
+          "status": "possible"
+        },
+        {
+          "type": "divestment",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "possible"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
+          "detail": "19 stories versus trailing median 5.5"
         },
         {
           "type": "collection_degraded",
@@ -491,46 +494,46 @@
       "companyName": "Burberry Group PLC",
       "ticker": "BRBY.L",
       "slug": "burberry",
-      "date": "2026-12-15",
-      "dailyScore": 45.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.9,
-      "confidence": 84.9,
+      "date": "2026-12-16",
+      "dailyScore": 55.4,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 52.4,
+      "confidence": 71.8,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 12,
-      "sourceCount": 11,
-      "changeFromPreviousScoredDay": -6.6,
+      "storyCount": 7,
+      "sourceCount": 6,
+      "changeFromPreviousScoredDay": 9.6,
       "flags": []
     },
     "bt": {
       "companyName": "BT Group PLC",
       "ticker": "BT-A.L",
       "slug": "bt",
-      "date": "2026-12-15",
-      "dailyScore": 69.5,
-      "dailyLabel": "Positive",
-      "rollingScore": 54.2,
-      "confidence": 66.6,
+      "date": "2026-12-16",
+      "dailyScore": 59.1,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 54.7,
+      "confidence": 59.7,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 4,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": 13.8,
+      "storyCount": 11,
+      "sourceCount": 11,
+      "changeFromPreviousScoredDay": -10.4,
       "flags": [
         {
-          "type": "sentiment_jump",
-          "direction": "positive",
-          "severity": "high",
-          "status": "calculated",
-          "detail": "Daily score increased by 13.8 points"
-        },
-        {
-          "type": "good_press",
-          "direction": "positive",
+          "type": "coverage_spike",
+          "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Daily press score is 69.5"
+          "detail": "11 stories versus trailing median 2"
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day"
         }
       ]
     },
@@ -538,23 +541,23 @@
       "companyName": "Barratt Redrow PLC",
       "ticker": "BTRW.L",
       "slug": "barratt-redrow",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 47.1,
-      "confidence": 0.0,
+      "date": "2026-12-16",
+      "dailyScore": 34.4,
+      "dailyLabel": "Negative",
+      "rollingScore": 45.8,
+      "confidence": 19.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -15.0,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 19.8"
         }
       ]
     },
@@ -562,23 +565,23 @@
       "companyName": "Computacenter PLC",
       "ticker": "CCC.L",
       "slug": "computacenter",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.2,
-      "confidence": 0.0,
+      "date": "2026-12-16",
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.9,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -15.7,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 15.2"
         }
       ]
     },
@@ -586,10 +589,10 @@
       "companyName": "Coca-Cola Europacific Partners PLC",
       "ticker": "CCEP.L",
       "slug": "coca-cola-europacific-partners",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
-      "rollingScore": 52.6,
+      "rollingScore": 52.4,
       "confidence": 0.0,
       "confidenceBand": "low",
       "coverageStatus": "no_coverage",
@@ -610,23 +613,23 @@
       "companyName": "Coca-Cola HBC AG",
       "ticker": "CCH.L",
       "slug": "coca-cola-hbc",
-      "date": "2026-12-15",
-      "dailyScore": 49.2,
+      "date": "2026-12-16",
+      "dailyScore": 53.9,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 54.8,
-      "confidence": 15.6,
+      "rollingScore": 54.3,
+      "confidence": 16.1,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": -23.3,
+      "changeFromPreviousScoredDay": 4.7,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.6"
+          "detail": "Confidence is 16.1"
         }
       ]
     },
@@ -634,23 +637,23 @@
       "companyName": "Centrica PLC",
       "ticker": "CNA.L",
       "slug": "centrica",
-      "date": "2026-12-15",
-      "dailyScore": 64.5,
-      "dailyLabel": "Positive",
-      "rollingScore": 56.3,
-      "confidence": 19.4,
+      "date": "2026-12-16",
+      "dailyScore": 51.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 55.1,
+      "confidence": 15.3,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": 12.1,
+      "changeFromPreviousScoredDay": -13.5,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 19.4"
+          "detail": "Confidence is 15.3"
         }
       ]
     },
@@ -658,47 +661,39 @@
       "companyName": "Compass Group",
       "ticker": "CPG.L",
       "slug": "compass",
-      "date": "2026-12-15",
-      "dailyScore": 49.6,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.4,
-      "confidence": 15.2,
+      "date": "2026-12-16",
+      "dailyScore": 56.2,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 50.7,
+      "confidence": 75.4,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 8,
+      "sourceCount": 8,
+      "changeFromPreviousScoredDay": 6.6,
+      "flags": []
+    },
+    "croda-international": {
+      "companyName": "Croda International PLC",
+      "ticker": "CRDA.L",
+      "slug": "croda-international",
+      "date": "2026-12-16",
+      "dailyScore": 35.6,
+      "dailyLabel": "Negative",
+      "rollingScore": 49.3,
+      "confidence": 19.6,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": -15.1,
+      "changeFromPreviousScoredDay": -14.8,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.2"
-        }
-      ]
-    },
-    "croda-international": {
-      "companyName": "Croda International PLC",
-      "ticker": "CRDA.L",
-      "slug": "croda-international",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.3,
-      "confidence": 0.0,
-      "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
-      "flags": [
-        {
-          "type": "no_coverage",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 19.6"
         }
       ]
     },
@@ -706,10 +701,10 @@
       "companyName": "Convatec Group PLC",
       "ticker": "CTEC.L",
       "slug": "convatec",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
-      "rollingScore": 49.3,
+      "rollingScore": 49.4,
       "confidence": 0.0,
       "confidenceBand": "low",
       "coverageStatus": "no_coverage",
@@ -730,158 +725,50 @@
       "companyName": "DCC PLC",
       "ticker": "DCC.L",
       "slug": "dcc",
-      "date": "2026-12-15",
-      "dailyScore": 47.6,
+      "date": "2026-12-16",
+      "dailyScore": 49.7,
       "dailyLabel": "Neutral / mixed",
       "rollingScore": 49.9,
-      "confidence": 76.5,
+      "confidence": 74.1,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 14,
-      "sourceCount": 7,
-      "changeFromPreviousScoredDay": -4.6,
-      "flags": [
-        {
-          "type": "merger_acquisition",
-          "direction": "neutral",
-          "severity": "high",
-          "status": "possible"
-        }
-      ]
+      "storyCount": 17,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": 2.1,
+      "flags": []
     },
     "diageo": {
       "companyName": "Diageo",
       "ticker": "DGE.L",
       "slug": "diageo",
-      "date": "2026-12-15",
-      "dailyScore": 54.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.3,
-      "confidence": 79.7,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 9,
-      "sourceCount": 8,
-      "changeFromPreviousScoredDay": -1.0,
-      "flags": []
-    },
-    "diploma": {
-      "companyName": "Diploma PLC",
-      "ticker": "DPLM.L",
-      "slug": "diploma",
-      "date": "2026-12-15",
-      "dailyScore": 50.1,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.9,
-      "confidence": 15.3,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 0.6,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 15.3"
-        }
-      ]
-    },
-    "endeavour-mining": {
-      "companyName": "Endeavour Mining PLC",
-      "ticker": "EDV.L",
-      "slug": "endeavour-mining",
-      "date": "2026-12-15",
-      "dailyScore": 67.8,
-      "dailyLabel": "Positive",
-      "rollingScore": 56.6,
-      "confidence": 85.3,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 13,
-      "sourceCount": 12,
-      "changeFromPreviousScoredDay": 20.7,
-      "flags": [
-        {
-          "type": "sentiment_jump",
-          "direction": "positive",
-          "severity": "high",
-          "status": "calculated",
-          "detail": "Daily score increased by 20.7 points"
-        },
-        {
-          "type": "good_press",
-          "direction": "positive",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Daily press score is 67.8"
-        },
-        {
-          "type": "coverage_spike",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "13 stories versus trailing median 3"
-        }
-      ]
-    },
-    "experian": {
-      "companyName": "Experian",
-      "ticker": "EXPN.L",
-      "slug": "experian",
-      "date": "2026-12-15",
-      "dailyScore": 31.3,
+      "date": "2026-12-16",
+      "dailyScore": 39.9,
       "dailyLabel": "Negative",
-      "rollingScore": 48.3,
-      "confidence": 68.8,
-      "confidenceBand": "medium",
+      "rollingScore": 50.7,
+      "confidence": 71.0,
+      "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 4,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": -28.7,
+      "storyCount": 5,
+      "sourceCount": 5,
+      "changeFromPreviousScoredDay": -14.4,
       "flags": [
         {
           "type": "sentiment_drop",
           "direction": "negative",
           "severity": "high",
           "status": "calculated",
-          "detail": "Daily score decreased by 28.7 points"
-        },
-        {
-          "type": "bad_press",
-          "direction": "negative",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Daily press score is 31.3"
+          "detail": "Daily score decreased by 14.4 points"
         }
       ]
     },
-    "easyjet": {
-      "companyName": "easyJet PLC",
-      "ticker": "EZJ.L",
-      "slug": "easyjet",
-      "date": "2026-12-15",
-      "dailyScore": 49.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 48.3,
-      "confidence": 89.3,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 17,
-      "sourceCount": 24,
-      "changeFromPreviousScoredDay": -1.3,
-      "flags": []
-    },
-    "fandc-investment-trust": {
-      "companyName": "F&C Investment Trust PLC",
-      "ticker": "FCIT.L",
-      "slug": "fandc-investment-trust",
-      "date": "2026-12-15",
+    "diploma": {
+      "companyName": "Diploma PLC",
+      "ticker": "DPLM.L",
+      "slug": "diploma",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
-      "rollingScore": 51.4,
+      "rollingScore": 49.9,
       "confidence": 0.0,
       "confidenceBand": "low",
       "coverageStatus": "no_coverage",
@@ -898,27 +785,122 @@
         }
       ]
     },
-    "fresnillo": {
-      "companyName": "Fresnillo PLC",
-      "ticker": "FRES.L",
-      "slug": "fresnillo",
-      "date": "2026-12-15",
-      "dailyScore": 34.7,
+    "endeavour-mining": {
+      "companyName": "Endeavour Mining PLC",
+      "ticker": "EDV.L",
+      "slug": "endeavour-mining",
+      "date": "2026-12-16",
+      "dailyScore": 71.0,
+      "dailyLabel": "Positive",
+      "rollingScore": 58.3,
+      "confidence": 50.4,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 3,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 3.2,
+      "flags": [
+        {
+          "type": "good_press",
+          "direction": "positive",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Daily press score is 71.0"
+        }
+      ]
+    },
+    "experian": {
+      "companyName": "Experian",
+      "ticker": "EXPN.L",
+      "slug": "experian",
+      "date": "2026-12-16",
+      "dailyScore": 45.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 48.0,
+      "confidence": 71.6,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 6,
+      "sourceCount": 7,
+      "changeFromPreviousScoredDay": 14.5,
+      "flags": [
+        {
+          "type": "sentiment_jump",
+          "direction": "positive",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score increased by 14.5 points"
+        }
+      ]
+    },
+    "easyjet": {
+      "companyName": "easyJet PLC",
+      "ticker": "EZJ.L",
+      "slug": "easyjet",
+      "date": "2026-12-16",
+      "dailyScore": 38.2,
       "dailyLabel": "Negative",
-      "rollingScore": 48.1,
-      "confidence": 38.7,
+      "rollingScore": 46.5,
+      "confidence": 85.9,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 25,
+      "sourceCount": 22,
+      "changeFromPreviousScoredDay": -10.8,
+      "flags": [
+        {
+          "type": "industrial_action",
+          "direction": "negative",
+          "severity": "medium",
+          "status": "possible"
+        }
+      ]
+    },
+    "fandc-investment-trust": {
+      "companyName": "F&C Investment Trust PLC",
+      "ticker": "FCIT.L",
+      "slug": "fandc-investment-trust",
+      "date": "2026-12-16",
+      "dailyScore": 53.1,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.5,
+      "confidence": 16.0,
       "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": -14.8,
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 1.5,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 38.7"
+          "detail": "Confidence is 16.0"
+        }
+      ]
+    },
+    "fresnillo": {
+      "companyName": "Fresnillo PLC",
+      "ticker": "FRES.L",
+      "slug": "fresnillo",
+      "date": "2026-12-16",
+      "dailyScore": 50.1,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 48.5,
+      "confidence": 15.2,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 15.4,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 15.2"
         }
       ]
     },
@@ -926,29 +908,30 @@
       "companyName": "Games Workshop Group PLC",
       "ticker": "GAW.L",
       "slug": "games-workshop",
-      "date": "2026-12-15",
-      "dailyScore": 35.5,
-      "dailyLabel": "Negative",
-      "rollingScore": 49.6,
-      "confidence": 67.5,
-      "confidenceBand": "medium",
+      "date": "2026-12-16",
+      "dailyScore": 44.9,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 49.0,
+      "confidence": 39.2,
+      "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": -27.5,
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 9.4,
       "flags": [
         {
-          "type": "trading_update",
-          "direction": "neutral",
+          "type": "high_disagreement",
+          "direction": "mixed",
           "severity": "medium",
-          "status": "possible"
+          "status": "calculated",
+          "detail": "Positive and negative coverage is unusually dispersed"
         },
         {
-          "type": "sentiment_drop",
-          "direction": "negative",
-          "severity": "high",
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
           "status": "calculated",
-          "detail": "Daily score decreased by 27.5 points"
+          "detail": "Confidence is 39.2"
         }
       ]
     },
@@ -956,16 +939,16 @@
       "companyName": "Glencore",
       "ticker": "GLEN.L",
       "slug": "glencore",
-      "date": "2026-12-15",
-      "dailyScore": 45.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.0,
-      "confidence": 77.8,
+      "date": "2026-12-16",
+      "dailyScore": 55.1,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 53.1,
+      "confidence": 72.6,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 8,
+      "storyCount": 7,
       "sourceCount": 7,
-      "changeFromPreviousScoredDay": -7.1,
+      "changeFromPreviousScoredDay": 9.3,
       "flags": [
         {
           "type": "earnings_beat",
@@ -979,23 +962,29 @@
       "companyName": "GSK",
       "ticker": "GSK.L",
       "slug": "gsk",
-      "date": "2026-12-15",
-      "dailyScore": 56.8,
+      "date": "2026-12-16",
+      "dailyScore": 55.1,
       "dailyLabel": "Slightly positive",
-      "rollingScore": 51.5,
-      "confidence": 87.7,
+      "rollingScore": 52.1,
+      "confidence": 81.2,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 13,
-      "sourceCount": 12,
-      "changeFromPreviousScoredDay": 9.4,
+      "storyCount": 51,
+      "sourceCount": 23,
+      "changeFromPreviousScoredDay": -1.7,
       "flags": [
         {
-          "type": "high_disagreement",
-          "direction": "mixed",
+          "type": "merger_acquisition",
+          "direction": "neutral",
+          "severity": "high",
+          "status": "confirmed"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
+          "detail": "51 stories versus trailing median 16"
         }
       ]
     },
@@ -1003,104 +992,16 @@
       "companyName": "Halma PLC",
       "ticker": "HLMA.L",
       "slug": "halma",
-      "date": "2026-12-15",
-      "dailyScore": 38.3,
-      "dailyLabel": "Negative",
-      "rollingScore": 50.7,
-      "confidence": 30.0,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 4.3,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 30.0"
-        }
-      ]
-    },
-    "haleon": {
-      "companyName": "Haleon PLC",
-      "ticker": "HLN.L",
-      "slug": "haleon",
-      "date": "2026-12-15",
-      "dailyScore": 52.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.6,
-      "confidence": 74.5,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 5,
-      "changeFromPreviousScoredDay": 6.2,
-      "flags": [
-        {
-          "type": "high_disagreement",
-          "direction": "mixed",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
-        }
-      ]
-    },
-    "hsbc": {
-      "companyName": "HSBC",
-      "ticker": "HSBA.L",
-      "slug": "hsbc",
-      "date": "2026-12-15",
-      "dailyScore": 50.2,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.1,
-      "confidence": 71.4,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 8,
-      "changeFromPreviousScoredDay": -0.3,
-      "flags": []
-    },
-    "hiscox": {
-      "companyName": "Hiscox Ltd",
-      "ticker": "HSX.L",
-      "slug": "hiscox",
-      "date": "2026-12-15",
-      "dailyScore": 50.7,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.5,
-      "confidence": 15.2,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -14.7,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 15.2"
-        }
-      ]
-    },
-    "howden-joinery": {
-      "companyName": "Howden Joinery Group PLC",
-      "ticker": "HWDN.L",
-      "slug": "howden-joinery",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": 65.5,
       "dailyLabel": "Positive",
-      "rollingScore": 53.2,
+      "rollingScore": 52.5,
       "confidence": 19.7,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": 14.6,
+      "changeFromPreviousScoredDay": 27.2,
       "flags": [
         {
           "type": "low_confidence",
@@ -1111,27 +1012,129 @@
         }
       ]
     },
+    "haleon": {
+      "companyName": "Haleon PLC",
+      "ticker": "HLN.L",
+      "slug": "haleon",
+      "date": "2026-12-16",
+      "dailyScore": 51.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.1,
+      "confidence": 74.4,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 11,
+      "sourceCount": 6,
+      "changeFromPreviousScoredDay": -1.8,
+      "flags": [
+        {
+          "type": "merger_acquisition",
+          "direction": "neutral",
+          "severity": "high",
+          "status": "possible"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "11 stories versus trailing median 2.5"
+        }
+      ]
+    },
+    "hsbc": {
+      "companyName": "HSBC",
+      "ticker": "HSBA.L",
+      "slug": "hsbc",
+      "date": "2026-12-16",
+      "dailyScore": 54.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.8,
+      "confidence": 58.4,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 11,
+      "sourceCount": 9,
+      "changeFromPreviousScoredDay": 4.0,
+      "flags": [
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day"
+        }
+      ]
+    },
+    "hiscox": {
+      "companyName": "Hiscox Ltd",
+      "ticker": "HSX.L",
+      "slug": "hiscox",
+      "date": "2026-12-16",
+      "dailyScore": 55.4,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 52.6,
+      "confidence": 16.8,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 4.7,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 16.8"
+        }
+      ]
+    },
+    "howden-joinery": {
+      "companyName": "Howden Joinery Group PLC",
+      "ticker": "HWDN.L",
+      "slug": "howden-joinery",
+      "date": "2026-12-16",
+      "dailyScore": 50.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.6,
+      "confidence": 15.2,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -15.2,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 15.2"
+        }
+      ]
+    },
     "international-consolidated-airlines": {
       "companyName": "International Consolidated Airlines Group SA",
       "ticker": "IAG.L",
       "slug": "international-consolidated-airlines",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 54.6,
-      "confidence": 0.0,
+      "date": "2026-12-16",
+      "dailyScore": 34.5,
+      "dailyLabel": "Negative",
+      "rollingScore": 51.7,
+      "confidence": 19.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -42.3,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 19.8"
         }
       ]
     },
@@ -1139,7 +1142,7 @@
       "companyName": "Intermediate Capital Group PLC",
       "ticker": "ICG.L",
       "slug": "intermediate-capital",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
       "rollingScore": 50.3,
@@ -1163,71 +1166,55 @@
       "companyName": "IG Group Holdings PLC",
       "ticker": "IGG.L",
       "slug": "ig-group",
-      "date": "2026-12-15",
-      "dailyScore": 37.0,
-      "dailyLabel": "Negative",
+      "date": "2026-12-16",
+      "dailyScore": 45.5,
+      "dailyLabel": "Neutral / mixed",
       "rollingScore": 46.7,
-      "confidence": 89.4,
+      "confidence": 83.8,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 30,
-      "sourceCount": 26,
-      "changeFromPreviousScoredDay": -11.2,
-      "flags": [
-        {
-          "type": "high_disagreement",
-          "direction": "mixed",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
-        }
-      ]
+      "storyCount": 46,
+      "sourceCount": 34,
+      "changeFromPreviousScoredDay": 8.5,
+      "flags": []
     },
     "intercontinental-hotels": {
       "companyName": "InterContinental Hotels Group PLC",
       "ticker": "IHG.L",
       "slug": "intercontinental-hotels",
-      "date": "2026-12-15",
-      "dailyScore": 50.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.6,
-      "confidence": 37.3,
-      "confidenceBand": "low",
+      "date": "2026-12-16",
+      "dailyScore": 43.2,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 49.3,
+      "confidence": 60.0,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": -4.7,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 37.3"
-        }
-      ]
+      "storyCount": 4,
+      "sourceCount": 5,
+      "changeFromPreviousScoredDay": -7.1,
+      "flags": []
     },
     "3i": {
       "companyName": "3i Group",
       "ticker": "III.L",
       "slug": "3i",
-      "date": "2026-12-15",
-      "dailyScore": 38.8,
-      "dailyLabel": "Negative",
-      "rollingScore": 50.3,
-      "confidence": 36.5,
+      "date": "2026-12-16",
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.2,
+      "confidence": 15.2,
       "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": -10.9,
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 10.8,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 36.5"
+          "detail": "Confidence is 15.2"
         }
       ]
     },
@@ -1235,22 +1222,36 @@
       "companyName": "Imperial Brands PLC",
       "ticker": "IMB.L",
       "slug": "imperial-brands",
-      "date": "2026-12-15",
-      "dailyScore": 45.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.0,
-      "confidence": 81.9,
+      "date": "2026-12-16",
+      "dailyScore": 60.1,
+      "dailyLabel": "Positive",
+      "rollingScore": 51.9,
+      "confidence": 86.4,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 21,
-      "sourceCount": 20,
-      "changeFromPreviousScoredDay": 1.5,
+      "storyCount": 53,
+      "sourceCount": 37,
+      "changeFromPreviousScoredDay": 14.8,
       "flags": [
         {
           "type": "merger_acquisition",
           "direction": "neutral",
           "severity": "high",
           "status": "confirmed"
+        },
+        {
+          "type": "sentiment_jump",
+          "direction": "positive",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score increased by 14.8 points"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "53 stories versus trailing median 8"
         }
       ]
     },
@@ -1258,7 +1259,7 @@
       "companyName": "IMI PLC",
       "ticker": "IMI.L",
       "slug": "imi",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
       "rollingScore": 50.3,
@@ -1282,144 +1283,32 @@
       "companyName": "Informa PLC",
       "ticker": "INF.L",
       "slug": "informa",
-      "date": "2026-12-15",
-      "dailyScore": 58.3,
-      "dailyLabel": "Slightly positive",
+      "date": "2026-12-16",
+      "dailyScore": 53.8,
+      "dailyLabel": "Neutral / mixed",
       "rollingScore": 52.5,
-      "confidence": 52.2,
+      "confidence": 49.8,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
       "storyCount": 3,
       "sourceCount": 3,
-      "changeFromPreviousScoredDay": 5.5,
+      "changeFromPreviousScoredDay": -4.5,
       "flags": []
     },
     "investec": {
       "companyName": "Investec PLC",
       "ticker": "INVP.L",
       "slug": "investec",
-      "date": "2026-12-15",
-      "dailyScore": 51.9,
+      "date": "2026-12-16",
+      "dailyScore": 52.1,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.1,
-      "confidence": 50.0,
+      "rollingScore": 51.9,
+      "confidence": 65.2,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
       "storyCount": 4,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": -10.7,
-      "flags": []
-    },
-    "ithaca-energy": {
-      "companyName": "Ithaca Energy PLC",
-      "ticker": "ITH.L",
-      "slug": "ithaca-energy",
-      "date": "2026-12-15",
-      "dailyScore": 51.4,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.4,
-      "confidence": 48.8,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 3,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": 1.1,
-      "flags": []
-    },
-    "intertek": {
-      "companyName": "Intertek Group PLC",
-      "ticker": "ITRK.L",
-      "slug": "intertek",
-      "date": "2026-12-15",
-      "dailyScore": 50.5,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.2,
-      "confidence": 60.1,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 6,
       "sourceCount": 4,
-      "changeFromPreviousScoredDay": -1.2,
-      "flags": []
-    },
-    "jd-sports-fashion": {
-      "companyName": "JD Sports Fashion PLC",
-      "ticker": "JD.L",
-      "slug": "jd-sports-fashion",
-      "date": "2026-12-15",
-      "dailyScore": 49.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.7,
-      "confidence": 31.9,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 2,
-      "changeFromPreviousScoredDay": 14.0,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 31.9"
-        }
-      ]
-    },
-    "kingfisher": {
-      "companyName": "Kingfisher PLC",
-      "ticker": "KGF.L",
-      "slug": "kingfisher",
-      "date": "2026-12-15",
-      "dailyScore": 58.3,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 51.9,
-      "confidence": 73.5,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 7,
-      "sourceCount": 5,
-      "changeFromPreviousScoredDay": 8.5,
-      "flags": []
-    },
-    "land-securities": {
-      "companyName": "Land Securities Group PLC",
-      "ticker": "LAND.L",
-      "slug": "land-securities",
-      "date": "2026-12-15",
-      "dailyScore": 49.6,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.6,
-      "confidence": 15.3,
-      "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -9.9,
-      "flags": [
-        {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Confidence is 15.3"
-        }
-      ]
-    },
-    "legal-and-general": {
-      "companyName": "Legal & General Group PLC",
-      "ticker": "LGEN.L",
-      "slug": "legal-and-general",
-      "date": "2026-12-15",
-      "dailyScore": 52.4,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.5,
-      "confidence": 67.4,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": -0.6,
+      "changeFromPreviousScoredDay": 0.2,
       "flags": [
         {
           "type": "high_disagreement",
@@ -1430,27 +1319,161 @@
         }
       ]
     },
+    "ithaca-energy": {
+      "companyName": "Ithaca Energy PLC",
+      "ticker": "ITH.L",
+      "slug": "ithaca-energy",
+      "date": "2026-12-16",
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.9,
+      "confidence": 15.4,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -1.8,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 15.4"
+        }
+      ]
+    },
+    "intertek": {
+      "companyName": "Intertek Group PLC",
+      "ticker": "ITRK.L",
+      "slug": "intertek",
+      "date": "2026-12-16",
+      "dailyScore": 46.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.3,
+      "confidence": 74.4,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 9,
+      "sourceCount": 7,
+      "changeFromPreviousScoredDay": -3.8,
+      "flags": []
+    },
+    "jd-sports-fashion": {
+      "companyName": "JD Sports Fashion PLC",
+      "ticker": "JD.L",
+      "slug": "jd-sports-fashion",
+      "date": "2026-12-16",
+      "dailyScore": 34.5,
+      "dailyLabel": "Negative",
+      "rollingScore": 47.8,
+      "confidence": 19.7,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -14.8,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 19.7"
+        }
+      ]
+    },
+    "kingfisher": {
+      "companyName": "Kingfisher PLC",
+      "ticker": "KGF.L",
+      "slug": "kingfisher",
+      "date": "2026-12-16",
+      "dailyScore": 53.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.1,
+      "confidence": 77.4,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 13,
+      "sourceCount": 10,
+      "changeFromPreviousScoredDay": -4.5,
+      "flags": [
+        {
+          "type": "share_buyback",
+          "direction": "positive",
+          "severity": "medium",
+          "status": "possible"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "13 stories versus trailing median 4"
+        }
+      ]
+    },
+    "land-securities": {
+      "companyName": "Land Securities Group PLC",
+      "ticker": "LAND.L",
+      "slug": "land-securities",
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 52.4,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
+      "flags": [
+        {
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Collection succeeded but found no eligible coverage"
+        }
+      ]
+    },
+    "legal-and-general": {
+      "companyName": "Legal & General Group PLC",
+      "ticker": "LGEN.L",
+      "slug": "legal-and-general",
+      "date": "2026-12-16",
+      "dailyScore": 49.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.3,
+      "confidence": 48.5,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 3,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": -2.7,
+      "flags": []
+    },
     "lloyds": {
       "companyName": "Lloyds Banking Group",
       "ticker": "LLOY.L",
       "slug": "lloyds",
-      "date": "2026-12-15",
-      "dailyScore": 53.9,
+      "date": "2026-12-16",
+      "dailyScore": 47.4,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.4,
-      "confidence": 77.7,
-      "confidenceBand": "high",
+      "rollingScore": 49.9,
+      "confidence": 61.4,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 8,
-      "changeFromPreviousScoredDay": 7.8,
+      "storyCount": 4,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": -6.5,
       "flags": []
     },
     "londonmetric-property": {
       "companyName": "LondonMetric Property PLC",
       "ticker": "LMP.L",
       "slug": "londonmetric-property",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
       "rollingScore": 50.2,
@@ -1474,23 +1497,23 @@
       "companyName": "London Stock Exchange Group",
       "ticker": "LSEG.L",
       "slug": "lseg",
-      "date": "2026-12-15",
-      "dailyScore": 52.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 54.7,
-      "confidence": 63.3,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 6,
-      "changeFromPreviousScoredDay": -13.1,
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 54.3,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "sentiment_drop",
-          "direction": "negative",
-          "severity": "high",
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
           "status": "calculated",
-          "detail": "Daily score decreased by 13.1 points"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -1498,29 +1521,30 @@
       "companyName": "Marks & Spencer Group PLC",
       "ticker": "MKS.L",
       "slug": "marks-and-spencer",
-      "date": "2026-12-15",
-      "dailyScore": 66.8,
-      "dailyLabel": "Positive",
-      "rollingScore": 54.0,
-      "confidence": 75.4,
-      "confidenceBand": "high",
+      "date": "2026-12-16",
+      "dailyScore": 44.0,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 52.0,
+      "confidence": 59.8,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 6,
-      "sourceCount": 6,
-      "changeFromPreviousScoredDay": 4.0,
+      "storyCount": 3,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": -22.8,
       "flags": [
         {
-          "type": "analyst_upgrade",
-          "direction": "positive",
-          "severity": "low",
-          "status": "possible"
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 22.8 points"
         },
         {
-          "type": "good_press",
-          "direction": "positive",
+          "type": "high_disagreement",
+          "direction": "mixed",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Daily press score is 66.8"
+          "detail": "Positive and negative coverage is unusually dispersed"
         }
       ]
     },
@@ -1528,50 +1552,42 @@
       "companyName": "M&G PLC",
       "ticker": "MNG.L",
       "slug": "mandg",
-      "date": "2026-12-15",
-      "dailyScore": 58.6,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 51.9,
-      "confidence": 66.8,
+      "date": "2026-12-16",
+      "dailyScore": 49.1,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.3,
+      "confidence": 50.1,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 5,
-      "changeFromPreviousScoredDay": 8.5,
+      "storyCount": 7,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": -9.5,
       "flags": []
     },
     "melrose-industries": {
       "companyName": "Melrose Industries PLC",
       "ticker": "MRO.L",
       "slug": "melrose-industries",
-      "date": "2026-12-15",
-      "dailyScore": 54.3,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 53.1,
-      "confidence": 73.2,
-      "confidenceBand": "high",
+      "date": "2026-12-16",
+      "dailyScore": 43.5,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 51.2,
+      "confidence": 63.3,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 7,
-      "changeFromPreviousScoredDay": -4.6,
-      "flags": [
-        {
-          "type": "coverage_spike",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "8 stories versus trailing median 2"
-        }
-      ]
+      "storyCount": 5,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": -10.8,
+      "flags": []
     },
     "metlen-energy-metals": {
       "companyName": "Metlen Energy & Metals PLC",
       "ticker": "MTLN.L",
       "slug": "metlen-energy-metals",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
-      "rollingScore": 50.6,
+      "rollingScore": 50.5,
       "confidence": 0.0,
       "confidenceBand": "low",
       "coverageStatus": "no_coverage",
@@ -1592,23 +1608,43 @@
       "companyName": "National Grid",
       "ticker": "NG.L",
       "slug": "national-grid",
-      "date": "2026-12-15",
-      "dailyScore": 53.4,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 55.8,
-      "confidence": 85.6,
+      "date": "2026-12-16",
+      "dailyScore": 19.0,
+      "dailyLabel": "Very negative",
+      "rollingScore": 48.0,
+      "confidence": 94.9,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 12,
-      "sourceCount": 12,
-      "changeFromPreviousScoredDay": -3.2,
+      "storyCount": 48,
+      "sourceCount": 43,
+      "changeFromPreviousScoredDay": -34.4,
       "flags": [
         {
-          "type": "high_disagreement",
-          "direction": "mixed",
+          "type": "operational_incident",
+          "direction": "negative",
+          "severity": "high",
+          "status": "possible"
+        },
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 34.4 points"
+        },
+        {
+          "type": "bad_press",
+          "direction": "negative",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
+          "detail": "Daily press score is 19.0"
+        },
+        {
+          "type": "coverage_spike",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "48 stories versus trailing median 9.5"
         }
       ]
     },
@@ -1616,47 +1652,39 @@
       "companyName": "NatWest Group PLC",
       "ticker": "NWG.L",
       "slug": "natwest",
-      "date": "2026-12-15",
-      "dailyScore": 43.5,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 49.6,
-      "confidence": 81.6,
+      "date": "2026-12-16",
+      "dailyScore": 36.7,
+      "dailyLabel": "Negative",
+      "rollingScore": 47.3,
+      "confidence": 78.2,
       "confidenceBand": "high",
       "coverageStatus": "ok",
       "storyCount": 8,
       "sourceCount": 8,
-      "changeFromPreviousScoredDay": -3.1,
-      "flags": [
-        {
-          "type": "high_disagreement",
-          "direction": "mixed",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed"
-        }
-      ]
+      "changeFromPreviousScoredDay": -6.8,
+      "flags": []
     },
     "next": {
       "companyName": "Next PLC",
       "ticker": "NXT.L",
       "slug": "next",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
+      "date": "2026-12-16",
+      "dailyScore": 50.9,
+      "dailyLabel": "Neutral / mixed",
       "rollingScore": 50.4,
-      "confidence": 0.0,
+      "confidence": 11.5,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 0.9,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 11.5"
         },
         {
           "type": "collection_degraded",
@@ -1671,23 +1699,29 @@
       "companyName": "Polar Capital Technology Trust PLC",
       "ticker": "PCT.L",
       "slug": "polar-capital-technology-trust",
-      "date": "2026-12-15",
-      "dailyScore": 40.6,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 47.7,
-      "confidence": 17.9,
+      "date": "2026-12-16",
+      "dailyScore": 57.5,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 49.1,
+      "confidence": 17.4,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
       "sourceCount": 1,
-      "changeFromPreviousScoredDay": 14.9,
+      "changeFromPreviousScoredDay": 16.9,
       "flags": [
+        {
+          "type": "interim_results",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "possible"
+        },
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 17.9"
+          "detail": "Confidence is 17.4"
         }
       ]
     },
@@ -1695,46 +1729,39 @@
       "companyName": "Prudential PLC",
       "ticker": "PRU.L",
       "slug": "prudential",
-      "date": "2026-12-15",
-      "dailyScore": 51.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.4,
-      "confidence": 80.1,
+      "date": "2026-12-16",
+      "dailyScore": 58.3,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 51.1,
+      "confidence": 81.3,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 30,
-      "sourceCount": 27,
-      "changeFromPreviousScoredDay": 4.3,
-      "flags": [
-        {
-          "type": "share_buyback",
-          "direction": "positive",
-          "severity": "medium",
-          "status": "confirmed"
-        }
-      ]
+      "storyCount": 26,
+      "sourceCount": 25,
+      "changeFromPreviousScoredDay": 7.3,
+      "flags": []
     },
     "pershing-square": {
       "companyName": "Pershing Square Holdings Ltd",
       "ticker": "PSH.L",
       "slug": "pershing-square",
-      "date": "2026-12-15",
-      "dailyScore": 49.4,
-      "dailyLabel": "Neutral / mixed",
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
       "rollingScore": 49.8,
-      "confidence": 15.3,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -1.0,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.3"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -1742,39 +1769,39 @@
       "companyName": "Pearson PLC",
       "ticker": "PSON.L",
       "slug": "pearson",
-      "date": "2026-12-15",
-      "dailyScore": 43.2,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 49.6,
-      "confidence": 86.0,
+      "date": "2026-12-16",
+      "dailyScore": 48.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.4,
+      "confidence": 81.2,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 27,
-      "sourceCount": 25,
-      "changeFromPreviousScoredDay": -6.3,
+      "storyCount": 17,
+      "sourceCount": 16,
+      "changeFromPreviousScoredDay": 5.0,
       "flags": []
     },
     "relx": {
       "companyName": "RELX",
       "ticker": "REL.L",
       "slug": "relx",
-      "date": "2026-12-15",
-      "dailyScore": 50.8,
+      "date": "2026-12-16",
+      "dailyScore": 52.7,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.9,
-      "confidence": 15.3,
+      "rollingScore": 51.1,
+      "confidence": 32.5,
       "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 8.4,
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 1.9,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.3"
+          "detail": "Confidence is 32.5"
         }
       ]
     },
@@ -1782,36 +1809,42 @@
       "companyName": "Rio Tinto",
       "ticker": "RIO.L",
       "slug": "rio-tinto",
-      "date": "2026-12-15",
-      "dailyScore": 70.4,
+      "date": "2026-12-16",
+      "dailyScore": 71.2,
       "dailyLabel": "Positive",
-      "rollingScore": 60.5,
-      "confidence": 89.7,
+      "rollingScore": 61.8,
+      "confidence": 90.1,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 40,
-      "sourceCount": 30,
-      "changeFromPreviousScoredDay": -1.5,
+      "storyCount": 57,
+      "sourceCount": 47,
+      "changeFromPreviousScoredDay": 0.8,
       "flags": [
         {
           "type": "merger_acquisition",
           "direction": "neutral",
           "severity": "high",
-          "status": "confirmed"
+          "status": "possible"
+        },
+        {
+          "type": "analyst_upgrade",
+          "direction": "positive",
+          "severity": "low",
+          "status": "possible"
         },
         {
           "type": "good_press",
           "direction": "positive",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Daily press score is 70.4"
+          "detail": "Daily press score is 71.2"
         },
         {
           "type": "coverage_spike",
           "direction": "neutral",
           "severity": "medium",
           "status": "calculated",
-          "detail": "40 stories versus trailing median 9.5"
+          "detail": "57 stories versus trailing median 10.5"
         }
       ]
     },
@@ -1819,23 +1852,23 @@
       "companyName": "Reckitt Benckiser Group PLC",
       "ticker": "RKT.L",
       "slug": "reckitt-benckiser",
-      "date": "2026-12-15",
-      "dailyScore": 49.5,
+      "date": "2026-12-16",
+      "dailyScore": 45.7,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.0,
-      "confidence": 15.2,
+      "rollingScore": 48.6,
+      "confidence": 39.6,
       "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -9.1,
+      "storyCount": 2,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": -3.8,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.2"
+          "detail": "Confidence is 39.6"
         }
       ]
     },
@@ -1843,47 +1876,39 @@
       "companyName": "Rolls-Royce",
       "ticker": "RR.L",
       "slug": "rolls-royce",
-      "date": "2026-12-15",
-      "dailyScore": 73.5,
+      "date": "2026-12-16",
+      "dailyScore": 63.9,
       "dailyLabel": "Positive",
       "rollingScore": 60.1,
-      "confidence": 89.6,
+      "confidence": 88.2,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 35,
-      "sourceCount": 33,
-      "changeFromPreviousScoredDay": 1.3,
-      "flags": [
-        {
-          "type": "good_press",
-          "direction": "positive",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Daily press score is 73.5"
-        }
-      ]
+      "storyCount": 30,
+      "sourceCount": 31,
+      "changeFromPreviousScoredDay": -9.6,
+      "flags": []
     },
     "rentokil-initial": {
       "companyName": "Rentokil Initial PLC",
       "ticker": "RTO.L",
       "slug": "rentokil-initial",
-      "date": "2026-12-15",
-      "dailyScore": 50.6,
+      "date": "2026-12-16",
+      "dailyScore": 48.6,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.0,
-      "confidence": 15.2,
-      "confidenceBand": "low",
+      "rollingScore": 50.6,
+      "confidence": 40.6,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -4.1,
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -2.0,
       "flags": [
         {
-          "type": "low_confidence",
-          "direction": "neutral",
-          "severity": "low",
+          "type": "high_disagreement",
+          "direction": "mixed",
+          "severity": "medium",
           "status": "calculated",
-          "detail": "Confidence is 15.2"
+          "detail": "Positive and negative coverage is unusually dispersed"
         }
       ]
     },
@@ -1891,23 +1916,23 @@
       "companyName": "J Sainsbury PLC",
       "ticker": "SBRY.L",
       "slug": "j-sainsbury",
-      "date": "2026-12-15",
-      "dailyScore": 49.5,
+      "date": "2026-12-16",
+      "dailyScore": 50.5,
       "dailyLabel": "Neutral / mixed",
       "rollingScore": 50.2,
-      "confidence": 15.2,
+      "confidence": 31.9,
       "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -0.1,
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 1.0,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.2"
+          "detail": "Confidence is 31.9"
         }
       ]
     },
@@ -1915,39 +1940,47 @@
       "companyName": "Standard Life PLC",
       "ticker": "SDLF.L",
       "slug": "phoenix",
-      "date": "2026-12-15",
-      "dailyScore": 57.9,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 53.6,
-      "confidence": 60.5,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 4,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": 6.3,
-      "flags": []
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 53.3,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
+      "flags": [
+        {
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Collection succeeded but found no eligible coverage"
+        }
+      ]
     },
     "sage": {
       "companyName": "Sage Group PLC",
       "ticker": "SGE.L",
       "slug": "sage",
-      "date": "2026-12-15",
-      "dailyScore": 48.8,
-      "dailyLabel": "Neutral / mixed",
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
       "rollingScore": 50.3,
-      "confidence": 15.4,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -0.8,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 15.4"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -1955,39 +1988,39 @@
       "companyName": "Segro PLC",
       "ticker": "SGRO.L",
       "slug": "segro",
-      "date": "2026-12-15",
-      "dailyScore": 62.6,
-      "dailyLabel": "Positive",
-      "rollingScore": 53.9,
-      "confidence": 64.3,
-      "confidenceBand": "medium",
+      "date": "2026-12-16",
+      "dailyScore": 51.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.2,
+      "confidence": 71.4,
+      "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 7,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": 10.9,
+      "storyCount": 6,
+      "sourceCount": 5,
+      "changeFromPreviousScoredDay": -10.8,
       "flags": []
     },
     "shell": {
       "companyName": "Shell",
       "ticker": "SHEL.L",
       "slug": "shell",
-      "date": "2026-12-15",
-      "dailyScore": 59.9,
+      "date": "2026-12-16",
+      "dailyScore": 57.0,
       "dailyLabel": "Slightly positive",
-      "rollingScore": 49.7,
-      "confidence": 75.9,
-      "confidenceBand": "high",
+      "rollingScore": 50.9,
+      "confidence": 50.6,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 6,
-      "sourceCount": 6,
-      "changeFromPreviousScoredDay": 15.1,
+      "storyCount": 5,
+      "sourceCount": 5,
+      "changeFromPreviousScoredDay": -2.9,
       "flags": [
         {
-          "type": "sentiment_jump",
-          "direction": "positive",
-          "severity": "high",
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
           "status": "calculated",
-          "detail": "Daily score increased by 15.1 points"
+          "detail": "The provider result ceiling was reached for this day"
         }
       ]
     },
@@ -1995,23 +2028,23 @@
       "companyName": "Smiths Group PLC",
       "ticker": "SMIN.L",
       "slug": "smiths",
-      "date": "2026-12-15",
-      "dailyScore": 53.2,
+      "date": "2026-12-16",
+      "dailyScore": 54.8,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.7,
-      "confidence": 79.7,
+      "rollingScore": 50.7,
+      "confidence": 82.6,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 8,
-      "sourceCount": 7,
-      "changeFromPreviousScoredDay": 9.1,
+      "storyCount": 14,
+      "sourceCount": 9,
+      "changeFromPreviousScoredDay": 1.6,
       "flags": []
     },
     "scottish-mortgage-investment-trust": {
       "companyName": "Scottish Mortgage Investment Trust PLC",
       "ticker": "SMT.L",
       "slug": "scottish-mortgage-investment-trust",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "dailyScore": null,
       "dailyLabel": "No coverage",
       "rollingScore": 49.9,
@@ -2035,47 +2068,39 @@
       "companyName": "Smith & Nephew PLC",
       "ticker": "SN.L",
       "slug": "smith-and-nephew",
-      "date": "2026-12-15",
-      "dailyScore": 45.1,
+      "date": "2026-12-16",
+      "dailyScore": 50.5,
       "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.1,
-      "confidence": 81.0,
-      "confidenceBand": "high",
+      "rollingScore": 49.4,
+      "confidence": 48.8,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 7,
-      "sourceCount": 7,
-      "changeFromPreviousScoredDay": -6.7,
-      "flags": [
-        {
-          "type": "coverage_spike",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "7 stories versus trailing median 2"
-        }
-      ]
+      "storyCount": 3,
+      "sourceCount": 3,
+      "changeFromPreviousScoredDay": 5.4,
+      "flags": []
     },
     "spirax": {
       "companyName": "Spirax Group PLC",
       "ticker": "SPX.L",
       "slug": "spirax",
-      "date": "2026-12-15",
-      "dailyScore": 72.1,
-      "dailyLabel": "Positive",
-      "rollingScore": 54.5,
-      "confidence": 33.7,
+      "date": "2026-12-16",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 54.1,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 2,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 7.1,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 33.7"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -2083,23 +2108,23 @@
       "companyName": "SSE PLC",
       "ticker": "SSE.L",
       "slug": "sse",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.7,
-      "confidence": 0.0,
+      "date": "2026-12-16",
+      "dailyScore": 60.9,
+      "dailyLabel": "Positive",
+      "rollingScore": 54.3,
+      "confidence": 18.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -3.0,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 18.3"
         }
       ]
     },
@@ -2107,39 +2132,54 @@
       "companyName": "Standard Chartered PLC",
       "ticker": "STAN.L",
       "slug": "standard-chartered",
-      "date": "2026-12-15",
-      "dailyScore": 49.7,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 48.2,
-      "confidence": 74.9,
-      "confidenceBand": "high",
+      "date": "2026-12-16",
+      "dailyScore": 30.5,
+      "dailyLabel": "Negative",
+      "rollingScore": 45.3,
+      "confidence": 66.9,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 6,
-      "sourceCount": 6,
-      "changeFromPreviousScoredDay": 0.1,
-      "flags": []
+      "storyCount": 4,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": -19.2,
+      "flags": [
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 19.2 points"
+        },
+        {
+          "type": "bad_press",
+          "direction": "negative",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Daily press score is 30.5"
+        }
+      ]
     },
     "st-jamess-place": {
       "companyName": "St James's Place PLC",
       "ticker": "STJ.L",
       "slug": "st-jamess-place",
-      "date": "2026-12-15",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.0,
-      "confidence": 0.0,
+      "date": "2026-12-16",
+      "dailyScore": 37.5,
+      "dailyLabel": "Negative",
+      "rollingScore": 49.0,
+      "confidence": 36.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -27.5,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage"
+          "detail": "Confidence is 36.7"
         }
       ]
     },
@@ -2147,23 +2187,30 @@
       "companyName": "Severn Trent PLC",
       "ticker": "SVT.L",
       "slug": "severn-trent",
-      "date": "2026-12-15",
-      "dailyScore": 51.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 50.5,
-      "confidence": 66.4,
+      "date": "2026-12-16",
+      "dailyScore": 66.2,
+      "dailyLabel": "Positive",
+      "rollingScore": 53.1,
+      "confidence": 64.9,
       "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 5,
-      "sourceCount": 5,
-      "changeFromPreviousScoredDay": 14.7,
+      "storyCount": 4,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": 15.2,
       "flags": [
         {
           "type": "sentiment_jump",
           "direction": "positive",
           "severity": "high",
           "status": "calculated",
-          "detail": "Daily score increased by 14.7 points"
+          "detail": "Daily score increased by 15.2 points"
+        },
+        {
+          "type": "good_press",
+          "direction": "positive",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Daily press score is 66.2"
         }
       ]
     },
@@ -2171,22 +2218,23 @@
       "companyName": "Tesco PLC",
       "ticker": "TSCO.L",
       "slug": "tesco",
-      "date": "2026-12-15",
-      "dailyScore": 53.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 46.2,
-      "confidence": 86.3,
-      "confidenceBand": "high",
+      "date": "2026-12-16",
+      "dailyScore": 59.0,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 48.7,
+      "confidence": 63.2,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 37,
-      "sourceCount": 34,
-      "changeFromPreviousScoredDay": 11.5,
+      "storyCount": 80,
+      "sourceCount": 76,
+      "changeFromPreviousScoredDay": 6.0,
       "flags": [
         {
-          "type": "analyst_upgrade",
-          "direction": "positive",
-          "severity": "low",
-          "status": "possible"
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day"
         }
       ]
     },
@@ -2194,111 +2242,118 @@
       "companyName": "Unilever",
       "ticker": "ULVR.L",
       "slug": "unilever",
-      "date": "2026-12-15",
-      "dailyScore": 56.4,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 53.3,
-      "confidence": 82.3,
+      "date": "2026-12-16",
+      "dailyScore": 51.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.7,
+      "confidence": 82.1,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 14,
-      "sourceCount": 14,
-      "changeFromPreviousScoredDay": 0.3,
+      "storyCount": 17,
+      "sourceCount": 17,
+      "changeFromPreviousScoredDay": -4.7,
       "flags": []
     },
     "united-utilities": {
       "companyName": "United Utilities Group PLC",
       "ticker": "UU.L",
       "slug": "united-utilities",
-      "date": "2026-12-15",
-      "dailyScore": 53.7,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 52.5,
-      "confidence": 80.0,
-      "confidenceBand": "high",
+      "date": "2026-12-16",
+      "dailyScore": 55.1,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 52.7,
+      "confidence": 62.5,
+      "confidenceBand": "medium",
       "coverageStatus": "ok",
-      "storyCount": 9,
-      "sourceCount": 8,
-      "changeFromPreviousScoredDay": -9.9,
-      "flags": [
-        {
-          "type": "coverage_spike",
-          "direction": "neutral",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "9 stories versus trailing median 2"
-        }
-      ]
+      "storyCount": 4,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": 1.4,
+      "flags": []
     },
     "vodafone": {
       "companyName": "Vodafone Group PLC",
       "ticker": "VOD.L",
       "slug": "vodafone",
-      "date": "2026-12-15",
-      "dailyScore": 62.8,
-      "dailyLabel": "Positive",
-      "rollingScore": 56.9,
-      "confidence": 83.4,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 16,
-      "sourceCount": 15,
-      "changeFromPreviousScoredDay": 7.2,
-      "flags": []
-    },
-    "weir": {
-      "companyName": "Weir Group PLC",
-      "ticker": "WEIR.L",
-      "slug": "weir",
-      "date": "2026-12-15",
-      "dailyScore": 50.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.6,
-      "confidence": 73.7,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 9,
-      "sourceCount": 8,
-      "changeFromPreviousScoredDay": -1.9,
-      "flags": []
-    },
-    "wpp": {
-      "companyName": "WPP PLC",
-      "ticker": "WPP.L",
-      "slug": "wpp",
-      "date": "2026-12-15",
-      "dailyScore": 55.6,
-      "dailyLabel": "Slightly positive",
-      "rollingScore": 53.6,
-      "confidence": 79.0,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 13,
-      "sourceCount": 12,
-      "changeFromPreviousScoredDay": -1.0,
-      "flags": []
-    },
-    "whitbread": {
-      "companyName": "Whitbread PLC",
-      "ticker": "WTB.L",
-      "slug": "whitbread",
-      "date": "2026-12-15",
-      "dailyScore": 44.6,
+      "date": "2026-12-16",
+      "dailyScore": 43.7,
       "dailyLabel": "Slightly negative",
-      "rollingScore": 53.4,
-      "confidence": 54.1,
-      "confidenceBand": "medium",
+      "rollingScore": 53.8,
+      "confidence": 90.3,
+      "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 3,
-      "sourceCount": 3,
-      "changeFromPreviousScoredDay": -16.2,
+      "storyCount": 18,
+      "sourceCount": 13,
+      "changeFromPreviousScoredDay": -19.1,
       "flags": [
         {
           "type": "sentiment_drop",
           "direction": "negative",
           "severity": "high",
           "status": "calculated",
-          "detail": "Daily score decreased by 16.2 points"
+          "detail": "Daily score decreased by 19.1 points"
+        },
+        {
+          "type": "high_disagreement",
+          "direction": "mixed",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Positive and negative coverage is unusually dispersed"
+        }
+      ]
+    },
+    "weir": {
+      "companyName": "Weir Group PLC",
+      "ticker": "WEIR.L",
+      "slug": "weir",
+      "date": "2026-12-16",
+      "dailyScore": 46.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.6,
+      "confidence": 77.5,
+      "confidenceBand": "high",
+      "coverageStatus": "ok",
+      "storyCount": 10,
+      "sourceCount": 11,
+      "changeFromPreviousScoredDay": -4.0,
+      "flags": []
+    },
+    "wpp": {
+      "companyName": "WPP PLC",
+      "ticker": "WPP.L",
+      "slug": "wpp",
+      "date": "2026-12-16",
+      "dailyScore": 56.6,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 53.8,
+      "confidence": 59.7,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 4,
+      "sourceCount": 4,
+      "changeFromPreviousScoredDay": 1.0,
+      "flags": []
+    },
+    "whitbread": {
+      "companyName": "Whitbread PLC",
+      "ticker": "WTB.L",
+      "slug": "whitbread",
+      "date": "2026-12-16",
+      "dailyScore": 41.2,
+      "dailyLabel": "Slightly negative",
+      "rollingScore": 51.4,
+      "confidence": 36.8,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "storyCount": 2,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": -3.4,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 36.8"
         }
       ]
     }

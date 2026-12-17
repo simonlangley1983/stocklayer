@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:55:57.064301Z",
+  "generatedAt": "2026-12-17T03:27:47.192796Z",
   "company": {
     "companyName": "Whitbread PLC",
     "ticker": "WTB.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-05",
-    "periodEnd": "2026-12-15",
-    "observationCount": 160,
-    "scoredDayCount": 136,
-    "latestScore": 44.6,
-    "latestScoreDate": "2026-12-15",
+    "periodEnd": "2026-12-16",
+    "observationCount": 161,
+    "scoredDayCount": 137,
+    "latestScore": 41.2,
+    "latestScoreDate": "2026-12-16",
     "series": [
       {
         "date": "2026-07-05",
@@ -1465,6 +1465,15 @@
         "sourceCount": 3,
         "confidence": 54.1,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-16",
+        "dailyScore": 41.2,
+        "rollingScore": 51.4,
+        "storyCount": 2,
+        "sourceCount": 2,
+        "confidence": 36.8,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2205,17 +2214,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 53.9,
+    "score": 53.7,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 54.1,
+        "score": 53.6,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 71 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 72 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2411,6 +2420,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "db9bdb1a39881d2e90f3",
+      "type": "acquisition",
+      "title": "Whitbread acquires Brent Cross Town site for hotel",
+      "date": "2026-12-16",
+      "status": "pending_review",
+      "reviewDate": "2027-06-14",
+      "direction": "Slightly positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2xWN3c0SmRaOGlwYm5Ua3JqUUFya092aGxiN2Ewb0c4a1dCYzFEbmxiLU1Td3RhR3VFa0Q3dzJhLXRKakZjMG1Jb1BNZi1XSUYtdkhWTlQ5dTVsQVhDYlh5cWZVRTNYZlpmMjhKd2FCb3Rrem1ZNG5HOXdSc2VMS2hQdmVsYlBGdGNUb1ZvdFE?oc=5",
+          "publisher": "greenstreetnews.com",
+          "date": "2026-12-16"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "1e44ccb500b467eb87d3",
       "type": "acquisition",

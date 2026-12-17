@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:55:57.064301Z",
+  "generatedAt": "2026-12-17T03:27:47.192796Z",
   "company": {
     "companyName": "National Grid",
     "ticker": "NG.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-15",
-    "observationCount": 157,
-    "scoredDayCount": 152,
-    "latestScore": 53.4,
-    "latestScoreDate": "2026-12-15",
+    "periodEnd": "2026-12-16",
+    "observationCount": 158,
+    "scoredDayCount": 153,
+    "latestScore": 19.0,
+    "latestScoreDate": "2026-12-16",
     "series": [
       {
         "date": "2026-06-30",
@@ -1438,19 +1438,18 @@
         "sourceCount": 12,
         "confidence": 85.6,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-16",
+        "dailyScore": 19.0,
+        "rollingScore": 48.0,
+        "storyCount": 48,
+        "sourceCount": 43,
+        "confidence": 94.9,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
-      {
-        "date": "2026-10-15",
-        "type": "high_disagreement",
-        "title": "National Grid's Winter Forecast Shows A Slight Drop In The Gas Bill",
-        "source": "cnynews.com",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2ZldYUDQ4T2pkblV0Nks5LVRSdGRIWWJDMEpHWWVIM2hmSUwtX2NvZm5hRjkwZFhBbVV4Y0x3QzZhMEVGb3VqTXYzcEQtdFpZTTU3bWw5dl9OeE5JYi04WllxclIyUkdtVkdvUGcyblRJZw?oc=5",
-        "direction": "mixed",
-        "detail": "Positive and negative coverage is unusually dispersed",
-        "significance": 1.607
-      },
       {
         "date": "2026-10-19",
         "type": "sentiment_drop",
@@ -1470,16 +1469,6 @@
         "direction": "mixed",
         "detail": "Positive and negative coverage is unusually dispersed",
         "significance": 1.615
-      },
-      {
-        "date": "2026-11-06",
-        "type": "interim_results",
-        "title": "National Grid shares drop nearly 2% after strong earnings met with selling pressure",
-        "source": "tradersunion.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjlUZGNHb19tVlBsQkJGaXQzQ3d4ZDdHU3NTaC1qVW8wX2VMeFk1R2tRamZndlZKWGxMRlVHU0ZaNjFxajh4SjZlZDlPN0JTZHdsbWlCS0o4d0VqUkhTT0FHSXBDVTRfZzRjM2VheEYySUd1NWFCcnNzQ21lWWFmY0lzQjd5c0hJdGVLQXBWTTB1UQ?oc=5",
-        "direction": "neutral",
-        "detail": null,
-        "significance": 1.607
       },
       {
         "date": "2026-11-16",
@@ -1540,6 +1529,26 @@
         "direction": "mixed",
         "detail": "Positive and negative coverage is unusually dispersed",
         "significance": 1.725
+      },
+      {
+        "date": "2026-12-16",
+        "type": "operational_incident",
+        "title": "Nigeria’s national grid suffers partial collapse, supply drops to 35MW",
+        "source": "thepointng.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTJjVVl4QXY4c2NBX29haTZTV3dRS24yZlpNRjRUcGpfQVhfcVZBSS1aTUgxMXFHZE93VGxjQXQ2Ymk2WVJIb3Q5VjJBdFF0OVRXcDl3b3ZiUHRFTEI0eVBoanByNjNkZkhGeFVWRFdLcG84M01XVVFCV1pvdzJSazY3ekpWdFBqdkp0elM0bkpOUEJJMUthRi1aZnA?oc=5",
+        "direction": "negative",
+        "detail": null,
+        "significance": 1.614
+      },
+      {
+        "date": "2026-12-16",
+        "type": "operational_incident",
+        "title": "BREAKING: National Grid Suffers Major Collapse As 838.8MW Generation Drops -",
+        "source": "tvcnews.tv",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjV5SmhHT3BTWlZ5aWl0MFdjSHNMOE5xcW9yS0IzcGVvV3NjbmU4d2l4UEVBMk12V3FxMTR6VTBYaFF4RkJaRHgwY2d1RHdFODB5TlB2aXBRLWFGSkhHSG1qMk04RVpOamF6MFBfM0hhQnFBcndCenZGY2ZiaVczajV5eXNLZm1HeDU0ZEJKalRCVno1VGpWZkZRQjVyZw?oc=5",
+        "direction": "negative",
+        "detail": null,
+        "significance": 1.614
       }
     ]
   },
@@ -2105,17 +2114,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 36.4,
+    "score": 36.0,
     "label": "Low",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 56.8,
+        "score": 55.8,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2192,16 +2201,6 @@
       "approximateDate": true
     },
     {
-      "date": "2026-10-15",
-      "type": "high_disagreement",
-      "title": "National Grid's Winter Forecast Shows A Slight Drop In The Gas Bill",
-      "source": "cnynews.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2ZldYUDQ4T2pkblV0Nks5LVRSdGRIWWJDMEpHWWVIM2hmSUwtX2NvZm5hRjkwZFhBbVV4Y0x3QzZhMEVGb3VqTXYzcEQtdFpZTTU3bWw5dl9OeE5JYi04WllxclIyUkdtVkdvUGcyblRJZw?oc=5",
-      "direction": "mixed",
-      "detail": "Positive and negative coverage is unusually dispersed",
-      "significance": 1.607
-    },
-    {
       "date": "2026-10-19",
       "type": "sentiment_drop",
       "title": "Nigeria’s National Grid Suffers Multiple Trippings On 330kV Transmission Line",
@@ -2220,16 +2219,6 @@
       "direction": "mixed",
       "detail": "Positive and negative coverage is unusually dispersed",
       "significance": 1.615
-    },
-    {
-      "date": "2026-11-06",
-      "type": "interim_results",
-      "title": "National Grid shares drop nearly 2% after strong earnings met with selling pressure",
-      "source": "tradersunion.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjlUZGNHb19tVlBsQkJGaXQzQ3d4ZDdHU3NTaC1qVW8wX2VMeFk1R2tRamZndlZKWGxMRlVHU0ZaNjFxajh4SjZlZDlPN0JTZHdsbWlCS0o4d0VqUkhTT0FHSXBDVTRfZzRjM2VheEYySUd1NWFCcnNzQ21lWWFmY0lzQjd5c0hJdGVLQXBWTTB1UQ?oc=5",
-      "direction": "neutral",
-      "detail": null,
-      "significance": 1.607
     },
     {
       "date": "2026-11-16",
@@ -2290,6 +2279,26 @@
       "direction": "mixed",
       "detail": "Positive and negative coverage is unusually dispersed",
       "significance": 1.725
+    },
+    {
+      "date": "2026-12-16",
+      "type": "operational_incident",
+      "title": "Nigeria’s national grid suffers partial collapse, supply drops to 35MW",
+      "source": "thepointng.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWTJjVVl4QXY4c2NBX29haTZTV3dRS24yZlpNRjRUcGpfQVhfcVZBSS1aTUgxMXFHZE93VGxjQXQ2Ymk2WVJIb3Q5VjJBdFF0OVRXcDl3b3ZiUHRFTEI0eVBoanByNjNkZkhGeFVWRFdLcG84M01XVVFCV1pvdzJSazY3ekpWdFBqdkp0elM0bkpOUEJJMUthRi1aZnA?oc=5",
+      "direction": "negative",
+      "detail": null,
+      "significance": 1.614
+    },
+    {
+      "date": "2026-12-16",
+      "type": "operational_incident",
+      "title": "BREAKING: National Grid Suffers Major Collapse As 838.8MW Generation Drops -",
+      "source": "tvcnews.tv",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjV5SmhHT3BTWlZ5aWl0MFdjSHNMOE5xcW9yS0IzcGVvV3NjbmU4d2l4UEVBMk12V3FxMTR6VTBYaFF4RkJaRHgwY2d1RHdFODB5TlB2aXBRLWFGSkhHSG1qMk04RVpOamF6MFBfM0hhQnFBcndCenZGY2ZiaVczajV5eXNLZm1HeDU0ZEJKalRCVno1VGpWZkZRQjVyZw?oc=5",
+      "direction": "negative",
+      "detail": null,
+      "significance": 1.614
     },
     {
       "date": "2026-12-31",
