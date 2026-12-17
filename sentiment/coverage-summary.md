@@ -2,6 +2,6 @@
 
 Period: 2026-09-18 to 2026-12-16
 
-Completed: 8475/9000 company-days (94.17%). Pending: 525.
+Completed: 8568/9000 company-days (95.2%). Pending: 432.
 
-With eligible news: 6503. Successful checks with no eligible news: 1972. Latest day checked: 0/100 companies.
+With eligible news: 6579. Successful checks with no eligible news: 1989. Latest day checked: 93/100 companies.

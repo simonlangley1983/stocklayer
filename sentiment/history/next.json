@@ -6166,6 +6166,65 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-16",
+      "dailyScore": 50.9,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.4,
+      "confidence": 11.5,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 87,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 81,
+        "missing_company_alias": 5
+      },
+      "topStories": [
+        {
+          "id": "e868e15d202d5783",
+          "storyClusterId": "story-001",
+          "title": "Fashion brand stocked by Next enters administration",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd185RkNRZWRFaGd4akNQWHVsVTI3ZVJUV01KQVBBOFVUd2pqZTl5a0ZhTGpqcHgzT0VVSlJWY1Z6TW1ybkUwNDlVZmZrdXMtVTNId21adGxPMk8tRW4tVTR3VXZtbk03Yk1hYTVQczBGaFB4R2dhWXNVMERsQ05XanM2T1JwdGtCdUdxOGJMUTRhb2hRM3JVNw?oc=5",
+          "source": "walesfarmer.co.uk",
+          "publishedAt": "2026-12-16T14:45:44Z",
+          "polarity": 0.0538,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 11.5",
+          "evidenceArticleIds": [
+            "e868e15d202d5783"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "e868e15d202d5783"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 0.9
     }
   ]
 }
