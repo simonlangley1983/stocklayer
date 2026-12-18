@@ -1,40 +1,44 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-17T22:40:48.010535Z",
+  "generatedAt": "2026-12-18T02:01:24.795605Z",
   "date": null,
   "dateRange": {
-    "start": "2026-09-18",
-    "end": "2026-12-16"
+    "start": "2026-09-19",
+    "end": "2026-12-17"
   },
   "provider": "gdelt-doc-v2",
   "model": "ProsusAI/finbert",
   "selectedCompanyCount": 100,
   "requestedDayCount": 90,
   "requestedObservationCount": 9000,
-  "completedObservationCount": 8568,
-  "completeness": 0.952,
+  "completedObservationCount": 8482,
+  "completeness": 0.9424,
   "minimumCompleteness": 0.9,
   "status": "ok",
   "companies": [
     {
       "slug": "airtel-africa",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 75,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 74,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "anglo-american",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 82,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 81,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -44,9 +48,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 60,
-      "coverageDayCount": 87,
+      "coverageDayCount": 86,
       "failedDates": [
-        "2026-09-18",
         "2026-09-24",
         "2026-09-25",
         "2026-09-26",
@@ -75,10 +78,10 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-24",
         "2026-09-25",
         "2026-09-26",
@@ -114,44 +117,52 @@
     },
     {
       "slug": "associated-british-foods",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 60,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "admiral",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 31,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 30,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "alliance-witan",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 35,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 34,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "antofagasta",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 90,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -160,14 +171,15 @@
       "slug": "auto-trader",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 85,
-      "coverageDayCount": 54,
+      "completedDayCount": 84,
+      "coverageDayCount": 53,
       "failedDates": [
         "2026-10-16",
         "2026-10-23",
         "2026-12-01",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-16",
@@ -183,7 +195,7 @@
       "status": "ok",
       "requestedDayCount": 90,
       "completedDayCount": 90,
-      "coverageDayCount": 90,
+      "coverageDayCount": 89,
       "failedDates": [],
       "truncatedDates": [],
       "requestCount": 0,
@@ -193,12 +205,13 @@
       "slug": "astrazeneca",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 87,
-      "coverageDayCount": 90,
+      "completedDayCount": 86,
+      "coverageDayCount": 89,
       "failedDates": [
         "2026-10-06",
         "2026-10-30",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-06",
@@ -210,22 +223,26 @@
     },
     {
       "slug": "bae-systems",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 89,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "babcock-international",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 58,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -235,9 +252,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 57,
-      "coverageDayCount": 58,
+      "coverageDayCount": 57,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-10-01",
         "2026-10-02",
@@ -269,10 +285,10 @@
         "2026-12-10",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-10-01",
         "2026-10-02",
@@ -314,9 +330,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 54,
-      "coverageDayCount": 85,
+      "coverageDayCount": 84,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -351,10 +366,10 @@
         "2026-12-02",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -398,10 +413,11 @@
       "slug": "tritax-big-box",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
+      "completedDayCount": 88,
       "coverageDayCount": 37,
       "failedDates": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -414,7 +430,6 @@
       "completedDayCount": 62,
       "coverageDayCount": 40,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -441,7 +456,8 @@
         "2026-10-12",
         "2026-10-13",
         "2026-10-14",
-        "2026-10-15"
+        "2026-10-15",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -449,11 +465,13 @@
     },
     {
       "slug": "lion-finance-group",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 50,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -462,10 +480,11 @@
       "slug": "british-land",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 29,
+      "completedDayCount": 88,
+      "coverageDayCount": 28,
       "failedDates": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -475,10 +494,11 @@
       "slug": "bunzl",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 69,
+      "completedDayCount": 88,
+      "coverageDayCount": 68,
       "failedDates": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -489,9 +509,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 67,
-      "coverageDayCount": 77,
+      "coverageDayCount": 76,
       "failedDates": [
-        "2026-09-18",
         "2026-09-28",
         "2026-09-29",
         "2026-09-30",
@@ -513,10 +532,10 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-28",
         "2026-09-29",
         "2026-09-30",
@@ -545,11 +564,13 @@
     },
     {
       "slug": "burberry",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 86,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 85,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -558,13 +579,14 @@
       "slug": "bt",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 86,
-      "coverageDayCount": 67,
+      "completedDayCount": 85,
+      "coverageDayCount": 66,
       "failedDates": [
         "2026-10-05",
         "2026-10-06",
         "2026-10-07",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-05",
@@ -577,110 +599,130 @@
     },
     {
       "slug": "barratt-redrow",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 67,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 66,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "computacenter",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 67,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 66,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "coca-cola-europacific-partners",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 68,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 67,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "coca-cola-hbc",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 72,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 71,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "centrica",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 76,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 75,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "compass",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 79,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 78,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "croda-international",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 50,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "convatec",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 58,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "dcc",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 71,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 70,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "diageo",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 84,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 83,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -689,10 +731,11 @@
       "slug": "diploma",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 27,
+      "completedDayCount": 88,
+      "coverageDayCount": 26,
       "failedDates": [
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -700,22 +743,26 @@
     },
     {
       "slug": "endeavour-mining",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 80,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "experian",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 79,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 78,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -727,7 +774,6 @@
       "completedDayCount": 65,
       "coverageDayCount": 62,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -751,7 +797,8 @@
         "2026-10-09",
         "2026-10-10",
         "2026-10-11",
-        "2026-11-25"
+        "2026-11-25",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-11-25"
@@ -761,33 +808,39 @@
     },
     {
       "slug": "fandc-investment-trust",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 26,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 25,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "fresnillo",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 74,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 73,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "games-workshop",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 80,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -796,10 +849,11 @@
       "slug": "glencore",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 88,
+      "completedDayCount": 88,
+      "coverageDayCount": 87,
       "failedDates": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -809,10 +863,11 @@
       "slug": "gsk",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
-        "2026-10-28"
+        "2026-10-28",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-28"
@@ -824,10 +879,11 @@
       "slug": "halma",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 61,
+      "completedDayCount": 88,
+      "coverageDayCount": 60,
       "failedDates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -835,11 +891,13 @@
     },
     {
       "slug": "haleon",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 80,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -849,9 +907,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 59,
-      "coverageDayCount": 79,
+      "coverageDayCount": 78,
       "failedDates": [
-        "2026-09-18",
         "2026-09-22",
         "2026-09-23",
         "2026-09-24",
@@ -881,10 +938,10 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-14",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-22",
         "2026-09-23",
         "2026-09-24",
@@ -922,10 +979,11 @@
       "slug": "hiscox",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 62,
+      "completedDayCount": 88,
+      "coverageDayCount": 61,
       "failedDates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -935,10 +993,11 @@
       "slug": "howden-joinery",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 51,
+      "completedDayCount": 88,
+      "coverageDayCount": 50,
       "failedDates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -946,22 +1005,26 @@
     },
     {
       "slug": "international-consolidated-airlines",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 59,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 58,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "intermediate-capital",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 16,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -971,9 +1034,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 80,
-      "coverageDayCount": 86,
+      "coverageDayCount": 85,
       "failedDates": [
-        "2026-09-18",
         "2026-09-22",
         "2026-09-23",
         "2026-09-24",
@@ -982,10 +1044,10 @@
         "2026-10-03",
         "2026-10-06",
         "2026-10-23",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-22",
         "2026-09-23",
         "2026-09-24",
@@ -1000,22 +1062,26 @@
     },
     {
       "slug": "intercontinental-hotels",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 77,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 76,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "3i",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 67,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 66,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1024,11 +1090,12 @@
       "slug": "imperial-brands",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 88,
-      "coverageDayCount": 80,
+      "completedDayCount": 87,
+      "coverageDayCount": 79,
       "failedDates": [
         "2026-11-26",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-11-26"
@@ -1038,11 +1105,13 @@
     },
     {
       "slug": "imi",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 23,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 22,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1051,10 +1120,11 @@
       "slug": "informa",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 74,
+      "completedDayCount": 88,
+      "coverageDayCount": 73,
       "failedDates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1064,10 +1134,11 @@
       "slug": "investec",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 83,
+      "completedDayCount": 88,
+      "coverageDayCount": 82,
       "failedDates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1080,7 +1151,6 @@
       "completedDayCount": 67,
       "coverageDayCount": 45,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -1102,7 +1172,8 @@
         "2026-10-07",
         "2026-10-08",
         "2026-10-09",
-        "2026-10-10"
+        "2026-10-10",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1110,33 +1181,39 @@
     },
     {
       "slug": "intertek",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 80,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "jd-sports-fashion",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 56,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "kingfisher",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 87,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 86,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1145,10 +1222,11 @@
       "slug": "land-securities",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 69,
+      "completedDayCount": 88,
+      "coverageDayCount": 68,
       "failedDates": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1156,22 +1234,26 @@
     },
     {
       "slug": "legal-and-general",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 83,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 82,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "lloyds",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 90,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1180,10 +1262,11 @@
       "slug": "londonmetric-property",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
+      "completedDayCount": 88,
       "coverageDayCount": 35,
       "failedDates": [
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1193,10 +1276,11 @@
       "slug": "lseg",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 79,
+      "completedDayCount": 88,
+      "coverageDayCount": 78,
       "failedDates": [
-        "2026-10-14"
+        "2026-10-14",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-14"
@@ -1206,44 +1290,52 @@
     },
     {
       "slug": "marks-and-spencer",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 82,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 81,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "mandg",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 88,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 87,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "melrose-industries",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 53,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "metlen-energy-metals",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 44,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1263,10 +1355,11 @@
       "slug": "natwest",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
-        "2026-10-30"
+        "2026-10-30",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-30"
@@ -1279,9 +1372,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 2,
-      "coverageDayCount": 16,
+      "coverageDayCount": 15,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -1368,10 +1460,10 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -1465,11 +1557,13 @@
     },
     {
       "slug": "polar-capital-technology-trust",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 47,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1478,10 +1572,11 @@
       "slug": "prudential",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
-        "2026-10-13"
+        "2026-10-13",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-13"
@@ -1491,22 +1586,26 @@
     },
     {
       "slug": "pershing-square",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 49,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "pearson",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 88,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 87,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1515,10 +1614,11 @@
       "slug": "relx",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 83,
+      "completedDayCount": 88,
+      "coverageDayCount": 82,
       "failedDates": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1528,11 +1628,12 @@
       "slug": "rio-tinto",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 88,
-      "coverageDayCount": 90,
+      "completedDayCount": 87,
+      "coverageDayCount": 89,
       "failedDates": [
         "2026-10-14",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-14",
@@ -1543,11 +1644,13 @@
     },
     {
       "slug": "reckitt-benckiser",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 76,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 75,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1556,10 +1659,11 @@
       "slug": "rolls-royce",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 89,
+      "completedDayCount": 88,
+      "coverageDayCount": 88,
       "failedDates": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1567,33 +1671,39 @@
     },
     {
       "slug": "rentokil-initial",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 57,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 56,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "j-sainsbury",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
+      "completedDayCount": 89,
       "coverageDayCount": 43,
-      "failedDates": [],
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "phoenix",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 76,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 75,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1602,7 +1712,7 @@
       "slug": "sage",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 83,
+      "completedDayCount": 82,
       "coverageDayCount": 43,
       "failedDates": [
         "2026-10-16",
@@ -1611,7 +1721,8 @@
         "2026-10-27",
         "2026-11-09",
         "2026-11-12",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-16",
@@ -1626,11 +1737,13 @@
     },
     {
       "slug": "segro",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 74,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 73,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1640,9 +1753,8 @@
       "status": "degraded",
       "requestedDayCount": 90,
       "completedDayCount": 65,
-      "coverageDayCount": 77,
+      "coverageDayCount": 76,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-26",
         "2026-09-28",
@@ -1666,10 +1778,10 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-10",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-26",
         "2026-09-28",
@@ -1700,11 +1812,13 @@
     },
     {
       "slug": "smiths",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 89,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1713,10 +1827,11 @@
       "slug": "scottish-mortgage-investment-trust",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
+      "completedDayCount": 88,
       "coverageDayCount": 41,
       "failedDates": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1724,11 +1839,13 @@
     },
     {
       "slug": "smith-and-nephew",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 81,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 80,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1737,10 +1854,11 @@
       "slug": "spirax",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 59,
+      "completedDayCount": 88,
+      "coverageDayCount": 58,
       "failedDates": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1748,11 +1866,13 @@
     },
     {
       "slug": "sse",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 58,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1761,11 +1881,12 @@
       "slug": "standard-chartered",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 88,
-      "coverageDayCount": 86,
+      "completedDayCount": 87,
+      "coverageDayCount": 85,
       "failedDates": [
         "2026-10-08",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-10-08"
@@ -1775,22 +1896,26 @@
     },
     {
       "slug": "st-jamess-place",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 58,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
     },
     {
       "slug": "severn-trent",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 71,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 70,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1799,14 +1924,15 @@
       "slug": "tesco",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 85,
-      "coverageDayCount": 84,
+      "completedDayCount": 84,
+      "coverageDayCount": 83,
       "failedDates": [
         "2026-09-23",
         "2026-09-24",
         "2026-09-25",
         "2026-10-01",
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-17"
       ],
       "truncatedDates": [
         "2026-09-23",
@@ -1820,11 +1946,13 @@
     },
     {
       "slug": "unilever",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 90,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1833,10 +1961,11 @@
       "slug": "united-utilities",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 67,
+      "completedDayCount": 88,
+      "coverageDayCount": 66,
       "failedDates": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1846,10 +1975,11 @@
       "slug": "vodafone",
       "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 89,
-      "coverageDayCount": 89,
+      "completedDayCount": 88,
+      "coverageDayCount": 88,
       "failedDates": [
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1857,11 +1987,13 @@
     },
     {
       "slug": "weir",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 89,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
@@ -1873,7 +2005,6 @@
       "completedDayCount": 62,
       "coverageDayCount": 58,
       "failedDates": [
-        "2026-09-18",
         "2026-09-19",
         "2026-09-20",
         "2026-09-21",
@@ -1900,7 +2031,8 @@
         "2026-10-12",
         "2026-10-13",
         "2026-10-14",
-        "2026-10-15"
+        "2026-10-15",
+        "2026-12-17"
       ],
       "truncatedDates": [],
       "requestCount": 0,
@@ -1908,11 +2040,13 @@
     },
     {
       "slug": "whitbread",
-      "status": "ok",
+      "status": "degraded",
       "requestedDayCount": 90,
-      "completedDayCount": 90,
-      "coverageDayCount": 73,
-      "failedDates": [],
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
+      "failedDates": [
+        "2026-12-17"
+      ],
       "truncatedDates": [],
       "requestCount": 0,
       "error": null
