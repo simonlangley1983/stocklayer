@@ -6206,6 +6206,78 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-17",
+      "dailyScore": 52.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.7,
+      "confidence": 24.4,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 88,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 2,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0232,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 81,
+        "missing_company_alias": 5
+      },
+      "topStories": [
+        {
+          "id": "d80dbc40dc026170",
+          "storyClusterId": "story-001",
+          "title": "British fashion brand stocked in Next collapses just days before Christmas",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1VEMG5OV29OSFRLalhjOEoxeGRleTU2LVZvNktwMGJWcFBtXy1oOUlIWk13a1dicDNnTkNnMUh6d3BWZ0lQZ2pNZVhVUjZBVmd3bmNSeEJoRWFHbWMtVDFnVFNGb1hCVWp2SkdPVzd3cEl0M1NFNV9CYmFDeTFQQ1BaNy13YXJGY1I0WXdFbFdPRVYwQ0Zv?oc=5",
+          "source": "thesun.co.uk",
+          "publishedAt": "2026-12-17T12:40:00Z",
+          "polarity": 0.1336,
+          "sentiment": "Slightly positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "3e8f690487c91489",
+          "storyClusterId": "story-002",
+          "title": "\"Indoor fashion\" is a go as Next create a chic, Henley lounging set in the colours of winter, £34",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMm9xSU9UNVJ2eEtaN2thOGF4QmxUVVllYmRNTi1fc1hsYVY2MHNvdkRTNFl0X3JOaHRxZWZQcnh1bUtObkNTWnZ4RVhkU2dWN1RlSFN0WmdMalAyWHhUZUk1d3pkT3BGQnlTQlloRDhPWW9JTnQzWGo0ZzlOT0FhbW9rM1VNN1MzQ3RGby13UlB0VGhC?oc=5",
+          "source": "goodhousekeeping.com",
+          "publishedAt": "2026-12-17T13:23:26Z",
+          "polarity": 0.0872,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 24.4",
+          "evidenceArticleIds": [
+            "d80dbc40dc026170",
+            "3e8f690487c91489"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "d80dbc40dc026170",
+            "3e8f690487c91489"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 2.8
     }
   ]
 }
