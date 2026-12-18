@@ -3,8 +3,8 @@
   "methodologyVersion": "1.0.0",
   "universe": "uk-100",
   "joinKey": "slug",
-  "generatedAt": "2026-12-17T22:40:48.010535Z",
-  "asOfDate": "2026-12-16",
+  "generatedAt": "2026-12-18T02:01:24.795605Z",
+  "asOfDate": "2026-12-17",
   "companyCount": 100,
   "companies": {
     "airtel-africa": {
@@ -192,23 +192,23 @@
       "companyName": "Aviva PLC",
       "ticker": "AV.L",
       "slug": "aviva",
-      "date": "2026-12-16",
-      "dailyScore": 49.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.0,
-      "confidence": 80.1,
-      "confidenceBand": "high",
-      "coverageStatus": "ok",
-      "storyCount": 20,
-      "sourceCount": 17,
-      "changeFromPreviousScoredDay": -18.4,
+      "date": "2026-12-17",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.9,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "sentiment_drop",
-          "direction": "negative",
-          "severity": "high",
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
           "status": "calculated",
-          "detail": "Daily score decreased by 18.4 points"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
@@ -1610,43 +1610,23 @@
       "companyName": "National Grid",
       "ticker": "NG.L",
       "slug": "national-grid",
-      "date": "2026-12-16",
-      "dailyScore": 19.0,
-      "dailyLabel": "Very negative",
-      "rollingScore": 48.0,
-      "confidence": 94.9,
-      "confidenceBand": "high",
+      "date": "2026-12-17",
+      "dailyScore": 50.1,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 48.4,
+      "confidence": 15.9,
+      "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 48,
-      "sourceCount": 43,
-      "changeFromPreviousScoredDay": -34.4,
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": 31.1,
       "flags": [
         {
-          "type": "operational_incident",
-          "direction": "negative",
-          "severity": "high",
-          "status": "possible"
-        },
-        {
-          "type": "sentiment_drop",
-          "direction": "negative",
-          "severity": "high",
-          "status": "calculated",
-          "detail": "Daily score decreased by 34.4 points"
-        },
-        {
-          "type": "bad_press",
-          "direction": "negative",
-          "severity": "medium",
-          "status": "calculated",
-          "detail": "Daily press score is 19.0"
-        },
-        {
-          "type": "coverage_spike",
+          "type": "low_confidence",
           "direction": "neutral",
-          "severity": "medium",
+          "severity": "low",
           "status": "calculated",
-          "detail": "48 stories versus trailing median 9.5"
+          "detail": "Confidence is 15.9"
         }
       ]
     },
