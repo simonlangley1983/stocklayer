@@ -7117,37 +7117,51 @@
     },
     {
       "date": "2026-12-18",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
       "rollingScore": 49.4,
-      "confidence": 0.0,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 1,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 1
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "4adf2b0d3f5c3419",
+          "storyClusterId": "story-001",
+          "title": "Associated British Foods plc (ASBFY) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJVVlKV0NEeTlpWDNGdmFRalpqaW5icmdqOEtrbnpJQXVsY0RKekJ6eE5MblgyQThwSkRta21IRW9kSmZVT0tiZDE2aTMybl9VQ2pj?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-18T20:36:35Z",
+          "polarity": -0.0214,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "4adf2b0d3f5c3419"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 3.9
     }
   ]
 }

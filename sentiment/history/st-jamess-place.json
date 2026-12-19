@@ -6476,37 +6476,51 @@
     },
     {
       "date": "2026-12-18",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.5,
-      "confidence": 0.0,
+      "dailyScore": 62.6,
+      "dailyLabel": "Positive",
+      "rollingScore": 51.1,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 1,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
-      "positiveStoryCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 1,
       "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 1
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "ded04fafbe390c15",
+          "storyClusterId": "story-001",
+          "title": "St. James's Place rises Friday, outperforms market",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTm1yak9lb2ItTFlaSk9TNTFkRXd1amMtNzlaSnZLeWEyU0w2Yk1EZWUtLTF3azYzRTk5SVZuUHdnWjBydFhaR21SRmczOHNNV3psLXhVSlpmT0Z0ZzMyRm9xd3BOSUM2YVc3M1kxTjdELXk0UmYtSWdYem9BZ1daVmw2WFUxT3JSUzJDNWUzc1R4VVJUY3lpNU5tbmhNSk83Ym85NnhvZUN5THFG?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-18T17:06:00Z",
+          "polarity": 0.7581,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "ded04fafbe390c15"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 11.0
     }
   ]
 }
