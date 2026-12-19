@@ -6784,35 +6784,49 @@
     },
     {
       "date": "2026-12-18",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.4,
-      "confidence": 0.0,
+      "dailyScore": 48.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.1,
+      "confidence": 15.4,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "06bcaf5cd8d0b387",
+          "storyClusterId": "story-001",
+          "title": "International Consolidated Airlines Group S.A. (IAG/GBX) Earnings Date, Reports and Estimates",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BOHpaY2o1VER2YU40NzJoMDNxd1FlMlZhMGMyOEZFOUY0d0ZDN0NHdmJEWVozZnJpaXVodWk2YXNycHpqbW9xZkNjNllqZFJxVmoxQkpRbmhTUVhURGc?oc=5",
+          "source": "tradersunion.com",
+          "publishedAt": "2026-12-18T11:17:03Z",
+          "polarity": -0.0735,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.4",
+          "evidenceArticleIds": [
+            "06bcaf5cd8d0b387"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 14.3
     }
   ]
 }
