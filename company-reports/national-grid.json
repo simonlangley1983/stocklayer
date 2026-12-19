@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:51:54.161300Z",
+  "generatedAt": "2026-12-19T02:26:41.877790Z",
   "company": {
     "companyName": "National Grid",
     "ticker": "NG.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-17",
-    "observationCount": 159,
-    "scoredDayCount": 154,
-    "latestScore": 50.1,
-    "latestScoreDate": "2026-12-17",
+    "periodEnd": "2026-12-18",
+    "observationCount": 160,
+    "scoredDayCount": 155,
+    "latestScore": 29.8,
+    "latestScoreDate": "2026-12-18",
     "series": [
       {
         "date": "2026-06-30",
@@ -1456,6 +1456,15 @@
         "sourceCount": 1,
         "confidence": 15.9,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-18",
+        "dailyScore": 29.8,
+        "rollingScore": 44.8,
+        "storyCount": 22,
+        "sourceCount": 21,
+        "confidence": 94.2,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1498,16 +1507,6 @@
         "direction": "neutral",
         "detail": "38 stories versus trailing median 10.5",
         "significance": 1.838
-      },
-      {
-        "date": "2026-11-19",
-        "type": "operational_incident",
-        "title": "National Grid stock outlook: Weak momentum raises risk of deeper declines",
-        "source": "tradersunion.com",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmNqTXVrbE5HLXJfWlFXeVhYVllwVllRMXQwa091TmN5RlNlZk1lOEIwaUhHQ0R4cHhRS2prVGVDWGhtRS1Zci1FR2RDU01kVlhFSTI4VkVhNk4wY2EtTTdnSlNNd0UycENNeDV6RjVBdS1FZ1Vvd2llaFFIRlpCejJkeUhaMkZqYmVNa3FBTQ?oc=5",
-        "direction": "negative",
-        "detail": null,
-        "significance": 1.607
       },
       {
         "date": "2026-12-02",
@@ -1558,6 +1557,16 @@
         "direction": "negative",
         "detail": null,
         "significance": 1.614
+      },
+      {
+        "date": "2026-12-18",
+        "type": "sentiment_drop",
+        "title": "Nigeria’s national grid collapses twice in 24 hours as generation falls to zero",
+        "source": "energy-news-network.com",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2ttRVVMNkZvWFpndUdxQVo1cHc0em14WUlxT05FcC1nR2lDcDVjYlZibGttNktURmhqcm9kdVI2ZlZrYU1qZGdkdWM5ai1DTG0wY1dIVUZTT05jTlRWNzlTRkoyMzRMazIwTDNXNy1nbnNPSE9lQmROUjBhZ0JFbndrbDl5NGJMLUNYNjUweURnWnZHR0E?oc=5",
+        "direction": "negative",
+        "detail": "Daily score decreased by 20.3 points",
+        "significance": 1.61
       }
     ]
   },
@@ -2123,17 +2132,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 35.9,
+    "score": 35.6,
     "label": "Low",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.6,
+        "score": 55.0,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2250,16 +2259,6 @@
       "significance": 1.838
     },
     {
-      "date": "2026-11-19",
-      "type": "operational_incident",
-      "title": "National Grid stock outlook: Weak momentum raises risk of deeper declines",
-      "source": "tradersunion.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmNqTXVrbE5HLXJfWlFXeVhYVllwVllRMXQwa091TmN5RlNlZk1lOEIwaUhHQ0R4cHhRS2prVGVDWGhtRS1Zci1FR2RDU01kVlhFSTI4VkVhNk4wY2EtTTdnSlNNd0UycENNeDV6RjVBdS1FZ1Vvd2llaFFIRlpCejJkeUhaMkZqYmVNa3FBTQ?oc=5",
-      "direction": "negative",
-      "detail": null,
-      "significance": 1.607
-    },
-    {
       "date": "2026-12-02",
       "type": "sentiment_drop",
       "title": "NERC: Businesses May Dump National Grid Over Unreliable Power Supply",
@@ -2308,6 +2307,16 @@
       "direction": "negative",
       "detail": null,
       "significance": 1.614
+    },
+    {
+      "date": "2026-12-18",
+      "type": "sentiment_drop",
+      "title": "Nigeria’s national grid collapses twice in 24 hours as generation falls to zero",
+      "source": "energy-news-network.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2ttRVVMNkZvWFpndUdxQVo1cHc0em14WUlxT05FcC1nR2lDcDVjYlZibGttNktURmhqcm9kdVI2ZlZrYU1qZGdkdWM5ai1DTG0wY1dIVUZTT05jTlRWNzlTRkoyMzRMazIwTDNXNy1nbnNPSE9lQmROUjBhZ0JFbndrbDl5NGJMLUNYNjUweURnWnZHR0E?oc=5",
+      "direction": "negative",
+      "detail": "Daily score decreased by 20.3 points",
+      "significance": 1.61
     },
     {
       "date": "2026-12-31",
