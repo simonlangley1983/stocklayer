@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T10:20:22.588272Z",
+  "generatedAt": "2026-12-19T10:56:01.921300Z",
   "company": {
     "companyName": "GSK",
     "ticker": "GSK.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-17",
-    "observationCount": 152,
-    "scoredDayCount": 149,
-    "latestScore": 62.7,
-    "latestScoreDate": "2026-12-17",
+    "periodEnd": "2026-12-18",
+    "observationCount": 153,
+    "scoredDayCount": 150,
+    "latestScore": 52.8,
+    "latestScoreDate": "2026-12-18",
     "series": [
       {
         "date": "2026-06-15",
@@ -1393,6 +1393,15 @@
         "sourceCount": 24,
         "confidence": 84.5,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-18",
+        "dailyScore": 52.8,
+        "rollingScore": 53.5,
+        "storyCount": 13,
+        "sourceCount": 11,
+        "confidence": 80.7,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1987,17 +1996,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 52.7,
+    "score": 52.6,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 56.2,
+        "score": 56.1,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2175,6 +2184,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "d3e44228f0ea488d1043",
+      "type": "clinical",
+      "title": "Following Egyptian Drug Authority approval, GSK launches Nucala for severe asthma in Egypt - Health - Egypt",
+      "date": "2026-12-18",
+      "status": "pending_review",
+      "reviewDate": "2027-06-16",
+      "direction": "Positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMDBRWC1UZlQ4VGI3RVM0cy1nazBIOTFkZE9URDBaR1BIbWdOTmJvVVQzY3Q3Mk1WN2REeHdiRjRiZHdVNmNnbmZjdzkxTjh6TG9wYks3X3FXSjZGVWlkejVZZlhlZERENW5Vbmg2ZDZpcHJCcGkyZkhENkMxSHhMRUstZWVyV2UxYVRpM0NRdXRpMjUyNmVKQU5sU0pNTXpaMzliRl9YQjNMNXdmWXQ1Z2RMU2FyMHMxUDFKN1h1bWI?oc=5",
+          "publisher": "english.ahram.org.eg",
+          "date": "2026-12-18"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "24e5858981c1282ed3df",
       "type": "acquisition",
