@@ -6246,6 +6246,65 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-18",
+      "dailyScore": 37.6,
+      "dailyLabel": "Negative",
+      "rollingScore": 48.9,
+      "confidence": 14.0,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 93,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 0,
+      "negativeStoryCount": 1,
+      "dispersion": 0.0,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 88,
+        "missing_company_alias": 4
+      },
+      "topStories": [
+        {
+          "id": "fc0b291eb34859c2",
+          "storyClusterId": "story-001",
+          "title": "British fashion brand stocked in Next collapses into administration - started 2018",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdEhzSDBjYjd4OUc1c1Z6cm9YcndlTWNZaUVWMHUwMnBZUEFpZTd0aVRhQ1A1c0lBQWw0cnJJOUduZzBWeDBvekJ6dzRUUDFQRHFDbXA4aVl2ejFoaW9SRnRtaTJrZ2FZWVFHdExXMThKUDhuODhPTEg1TUZrcHhzUXViT2VTLVVadG1Gc3hzRkhPcmFPSlHSAZsBQVVfeXFMTV9leGIyMnA3eTVJaWNvWnR2RnBqWEh6RUJhV2pOUkRJQzkyTGY5ampJS0x4WFk0dkpETkc5UWtrMzNZNWYtNXVqRVNVejdHNm9TdDVCZ0d5N09ON1VWQy1lLVBJQUhvT3RhcjJLRkU5M1pQTmpMd0lyUUZPR3BPNFF1X2tfZW9fUzJJNUlYWTZaUlNCVE1rSXZ1Wms?oc=5",
+          "source": "express.co.uk",
+          "publishedAt": "2026-12-18T14:13:00Z",
+          "polarity": -0.7415,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 14.0",
+          "evidenceArticleIds": [
+            "fc0b291eb34859c2"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "fc0b291eb34859c2"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -12.4
     }
   ]
 }

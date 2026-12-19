@@ -10596,6 +10596,76 @@
       ],
       "flags": [],
       "changeFromPreviousScoredDay": 4.5
+    },
+    {
+      "date": "2026-12-18",
+      "dailyScore": 52.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 52.9,
+      "confidence": 32.7,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 26,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 1,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.1314,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 24
+      },
+      "topStories": [
+        {
+          "id": "51b19a99814f4d71",
+          "storyClusterId": "story-001",
+          "title": "Informa (LSE:INF) Shares A Fresh Trading Update Across Events And Publishing",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYi1iSlhCekZMOWw4d2FYWmlTRzVpMEw3bmkyZE9zXzlGZ1Zsc0VpZTZKSGhNcVFKd2xKMlY3T1g4OVB1SHpYQVNXVGJpN3JsbjdFNTRFeS1mbEZlVmNkTzdBdFVlMGh1TDh3Q0tjc05VNnVSaDctc2tNWDV4djR0TW9yUXlIeXZ2aGxqMTZKQ05fdDlZRWZBaldBYmtKN3JsOV9IdHpMeE01VHhTVzRhZUlJWUNsOFRXdXhtMUxZMA?oc=5",
+          "source": "kalkinemedia.com",
+          "publishedAt": "2026-12-18T15:23:00Z",
+          "polarity": 0.2213,
+          "sentiment": "Positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "db6c0b4710aaf310",
+          "storyClusterId": "story-002",
+          "title": "MSCI AC EUROPE & ME/INFORMA (^108084-USD-STRD) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fUnFOdTZVdXRJdTRDOWUwRXMwZHRhWFktU3JVNTlFVHJudS1fNHpoaGtzaFdFTDFIZ3hTNjR5Y1FfM2VEODVYU0ljeVY5ZjdUNy1uY2pkdXFkc2p5bjlmel9Xbzd2dHRhaGc1SERkcWhYQU91?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-18T17:12:40Z",
+          "polarity": -0.0415,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "trading_update",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "51b19a99814f4d71"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 32.7",
+          "evidenceArticleIds": [
+            "51b19a99814f4d71",
+            "db6c0b4710aaf310"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -6.1
     }
   ]
 }
