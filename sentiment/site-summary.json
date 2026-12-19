@@ -3,7 +3,7 @@
   "methodologyVersion": "1.0.0",
   "universe": "uk-100",
   "joinKey": "slug",
-  "generatedAt": "2026-12-19T10:55:59.202446Z",
+  "generatedAt": "2026-12-19T14:44:31.655879Z",
   "asOfDate": "2026-12-18",
   "companyCount": 100,
   "companies": {
@@ -52,22 +52,22 @@
       "ticker": "ABDN.L",
       "slug": "aberdeen-group",
       "date": "2026-12-18",
-      "dailyScore": 52.2,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.4,
-      "confidence": 62.1,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 56,
-      "sourceCount": 41,
-      "changeFromPreviousScoredDay": -6.3,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 50.0,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "collection_degraded",
+          "type": "no_coverage",
           "direction": "neutral",
-          "severity": "medium",
+          "severity": "low",
           "status": "calculated",
-          "detail": "The provider result ceiling was reached for this day"
+          "detail": "Collection succeeded but found no eligible coverage"
         }
       ]
     },
