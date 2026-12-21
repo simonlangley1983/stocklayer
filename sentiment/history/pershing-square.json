@@ -7024,35 +7024,49 @@
     },
     {
       "date": "2026-12-20",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.0,
-      "confidence": 0.0,
+      "dailyScore": 48.0,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.8,
+      "confidence": 15.8,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "9367e240345b8285",
+          "storyClusterId": "story-001",
+          "title": "Pershing Square Holdings Ltd. (GG00BPFJTF46.SG) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrZm9helpkVjhyZ0F0bGEwbmVQN2drbWRNQ1VnOE1xVlloaFd5SldIeFZYSHpKaWJTNHdmMGhCZXdzQ3NkZjFRWkpDT2VYbVExdzlvN2x0Qk50N3FEd3JkSmFOT1MydzN1emxQdXhFdTM?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-20T19:36:59Z",
+          "polarity": -0.1176,
+          "sentiment": "Slightly negative",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.8",
+          "evidenceArticleIds": [
+            "9367e240345b8285"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -2.9
     }
   ]
 }
