@@ -6901,38 +6901,76 @@
     },
     {
       "date": "2026-12-20",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 53.4,
-      "confidence": 0.0,
+      "dailyScore": 51.2,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.1,
+      "confidence": 34.1,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 7,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 12,
+      "eligibleArticleCount": 3,
+      "storyCount": 3,
+      "effectiveStoryCount": 3.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 3,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.017,
       "rejectedCandidateCounts": {
         "ambiguous_company_without_alias": 3,
-        "missing_company_alias": 4
+        "missing_company_alias": 6
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "2090462cccd42338",
+          "storyClusterId": "story-002",
+          "title": "AVIC FUND MANAGEMENT CO LTD ZHONGHE HUINENG NEW ENERGY REITS Cash Flow – SSE:508030",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yNlhhOThNVGJLRW9pc2pNM0ZFMXJnSFQzYVVCcnBFMEFpZUs5RThjSVRueU5vMi02dDZzQWNUT21xMUtieXBqNWZmMzF5LTctMnRaRGl3eF9qMUl0R3JCWWEzTTFkTnMwS3V6eGxWdEhwYVZYaVdR?oc=5",
+          "source": "tradingview.com",
+          "publishedAt": "2026-12-20T18:28:40Z",
+          "polarity": 0.0638,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "5f37431722f7a911",
+          "storyClusterId": "story-001",
+          "title": "AVIC FUND MANAGEMENT CO LTD ZHONGHE HUINENG NEW ENERGY REITS Balance Sheet – SSE:508030",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96R2lxbm0wLVZBc1JGNk5hMEZHQ0xieTYxV2xTVUtHWW01ek1sa0RUTHpTT3V3aXNzU1JTMWNwSm1IS21oTm1Sa3lpQms0VGFncFpGUDM4RXRNdlQyZDh0YjNzNTIxMllDRDlfWVppaC1pbnRqWVJKMnFMRTU?oc=5",
+          "source": "tradingview.com",
+          "publishedAt": "2026-12-20T18:23:27Z",
+          "polarity": 0.0283,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "ca37cca2fdc5c45d",
+          "storyClusterId": "story-003",
+          "title": "AVIC FUND MANAGEMENT CO LTD ZHONGHE HUINENG NEW ENERGY REITS Statistics – SSE:508030",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3pGWjNFTzM3Nlppdnc2T09WVWxhbnRIc0RCcHJVQlFPSUJqZ21wT3ZhOU05UzNrOTFQbXE1V2lQaWZXTm9lMXZiWHJKVUVZNkRGSXN6Tkkxc3JFZG4xNEZvMG1Ic25TRWtDdGJiaTdZNGFsS3c1N2NzemNvSmFDRmJqay0taFk?oc=5",
+          "source": "tradingview.com",
+          "publishedAt": "2026-12-20T18:32:30Z",
+          "polarity": 0.0271,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 34.1",
+          "evidenceArticleIds": [
+            "2090462cccd42338",
+            "5f37431722f7a911",
+            "ca37cca2fdc5c45d"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 1.1
     }
   ]
 }
