@@ -7420,6 +7420,85 @@
       ],
       "flags": [],
       "changeFromPreviousScoredDay": 0.7
+    },
+    {
+      "date": "2026-12-22",
+      "dailyScore": 28.7,
+      "dailyLabel": "Negative",
+      "rollingScore": 48.3,
+      "confidence": 33.0,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 0,
+      "negativeStoryCount": 2,
+      "dispersion": 0.0313,
+      "rejectedCandidateCounts": {},
+      "topStories": [
+        {
+          "id": "6dbb58288d245c6a",
+          "storyClusterId": "story-001",
+          "title": "Convatec Data Breach Exposes Health and Financial Information",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RS2hRVV9lSzhaeU13dm55Q3RoYW4xSjNnTjJFTXFWaUZJTHJQclZjNVpiZm9zWEJfX0VlQm9FNXVHT1FIMS15cWZxYUQyRVNFcGk2OFJWX3dBRmg0WWQxRU5QeFEydw?oc=5",
+          "source": "claimdepot.com",
+          "publishedAt": "2026-12-22T18:11:50Z",
+          "polarity": -0.8848,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "4f70863e6875c0c6",
+          "storyClusterId": "story-002",
+          "title": "Convatec Data Breach Lawsuit Investigation",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtWEtJQXZLSV9aQnZHeGUyb2dHTHVNMGVTQTh0SnBra2JRbTdSd2Rrd3FXeWUyS2FqWTdFZDFqVXJwQkJhY2pTeG1weU1hNjIwYkJEY0RxZU44QTl1R1dIZnZTWjdVMWZfd0pQaGRyX2xHbFRZbFE?oc=5",
+          "source": "claimdepot.com",
+          "publishedAt": "2026-12-22T21:05:35Z",
+          "polarity": -0.8222,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "fine_or_lawsuit",
+          "direction": "negative",
+          "severity": "high",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "4f70863e6875c0c6"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "cybersecurity_incident",
+          "direction": "negative",
+          "severity": "critical",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "4f70863e6875c0c6",
+            "6dbb58288d245c6a"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 33.0",
+          "evidenceArticleIds": [
+            "6dbb58288d245c6a",
+            "4f70863e6875c0c6"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -30.1
     }
   ]
 }
