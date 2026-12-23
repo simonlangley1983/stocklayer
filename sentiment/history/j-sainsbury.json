@@ -6390,37 +6390,51 @@
     },
     {
       "date": "2026-12-22",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.8,
-      "confidence": 0.0,
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.7,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 3,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 4,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 3
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "02afd1ee1ba304c3",
+          "storyClusterId": "story-001",
+          "title": "J Sainsbury PLC Share Price - SBRY, RNS News, Articles, Quotes, & Charts (LON:SBRY)",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CYVhhUE5YVGJFcWlkWnNrR1lmQmVxREV1b3VrMHdHRW5lZTVzSXNNRVRFeURSTzBVQ1B6Ml85ZlRfNzFhb09fQlZzc0wyRXZNRzdENFkyUWpjYm5rVlp3ODJZbkVJRUpaOVFfblhjc25rSHc?oc=5",
+          "source": "proactiveinvestors.com",
+          "publishedAt": "2026-12-22T09:00:15Z",
+          "polarity": -0.0218,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "02afd1ee1ba304c3"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -5.6
     }
   ]
 }

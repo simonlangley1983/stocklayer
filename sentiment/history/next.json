@@ -6429,49 +6429,34 @@
     },
     {
       "date": "2026-12-22",
-      "dailyScore": 51.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.6,
-      "confidence": 11.6,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 49.3,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 80,
-      "eligibleArticleCount": 1,
-      "storyCount": 1,
-      "effectiveStoryCount": 1.0,
-      "sourceCount": 1,
+      "candidateCount": 8,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 1,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 74,
-        "missing_company_alias": 5
+        "ambiguous_company_without_alias": 8
       },
-      "topStories": [
-        {
-          "id": "68f84b4da9457bd7",
-          "storyClusterId": "story-001",
-          "title": "Coventry family retailer chooses SPAR and BTP+ for next chapter of business",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRU1mSVFlZHRReDJPQnVYaTJPV2FmYjB3NktYRVlXOTJfeUNKOEpyNGpsdno4b01nc3JBbGtyNE5Od25TbDVScXFaSUpuT1VKLUU5ZmtHbUd1alVsSVFsYWNUeU1EUm02RGV2c25RZ3IwcDVaRXdubU1TbUlLZ1kwNS1ZRE9FbHJpRThIT1JLeGlrU0VkYlFsVkh5ckI5OFZLSTVxR2J5TkZlZw?oc=5",
-          "source": "wholesalemanager.co.uk",
-          "publishedAt": "2026-12-22T12:41:19Z",
-          "polarity": 0.1055,
-          "sentiment": "Slightly positive",
-          "publisherCount": 1
-        }
-      ],
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 11.6",
-          "evidenceArticleIds": [
-            "68f84b4da9457bd7"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -6479,12 +6464,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "68f84b4da9457bd7"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": 14.2
+      "changeFromPreviousScoredDay": null
     }
   ]
 }
