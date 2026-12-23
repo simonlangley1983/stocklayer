@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:59:29.494675Z",
+  "generatedAt": "2026-12-23T03:30:02.405599Z",
   "company": {
     "companyName": "Prudential PLC",
     "ticker": "PRU.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-21",
-    "observationCount": 164,
-    "scoredDayCount": 160,
-    "latestScore": 58.2,
-    "latestScoreDate": "2026-12-21",
+    "periodEnd": "2026-12-22",
+    "observationCount": 165,
+    "scoredDayCount": 161,
+    "latestScore": 63.3,
+    "latestScoreDate": "2026-12-22",
     "series": [
       {
         "date": "2026-06-30",
@@ -1501,6 +1501,15 @@
         "sourceCount": 18,
         "confidence": 82.9,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-22",
+        "dailyScore": 63.3,
+        "rollingScore": 55.2,
+        "storyCount": 13,
+        "sourceCount": 12,
+        "confidence": 84.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2095,17 +2104,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 44.2,
+    "score": 44.3,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 51.9,
+        "score": 52.2,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2283,6 +2292,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "d06dcbba6ef2b87cb793",
+      "type": "clinical",
+      "title": "ICICI Life stock faces Prudential stake reduction after IRDAI approval",
+      "date": "2026-12-22",
+      "status": "pending_review",
+      "reviewDate": "2027-06-20",
+      "direction": "Positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc2VvRjJySmNMZnIzNlMyZzhxQkVUbnFEY2dneXpBQnFRdmE3bkZ1NTZsdlRqTjZEcnRMVXh3Mmh4TDd4d3BJTEh0aC1VY1VTS29iY1Z0VURHalhpdEtPV0ZTdDRXb0NIdFIxQjY0bWV6TzctWUdtS05jRzRqVEVIOGFPckkwbFR1akcwb0xmRHpmejdINkJGdmJ3OGVtd1hFcUlUcXp6MlgtNmZ3U2hkQmZicWJxeXV4Tlc0OURqNlZFemxRUmh4MA?oc=5",
+          "publisher": "ad-hoc-news.de",
+          "date": "2026-12-22"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "be7e39b59e6151bcef7e",
       "type": "clinical",

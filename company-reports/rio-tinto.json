@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:59:29.494675Z",
+  "generatedAt": "2026-12-23T03:30:02.405599Z",
   "company": {
     "companyName": "Rio Tinto",
     "ticker": "RIO.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-21",
-    "observationCount": 175,
-    "scoredDayCount": 159,
-    "latestScore": 59.7,
-    "latestScoreDate": "2026-12-21",
+    "periodEnd": "2026-12-22",
+    "observationCount": 176,
+    "scoredDayCount": 160,
+    "latestScore": 64.0,
+    "latestScoreDate": "2026-12-22",
     "series": [
       {
         "date": "2026-06-30",
@@ -1600,6 +1600,15 @@
         "sourceCount": 30,
         "confidence": 87.3,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-22",
+        "dailyScore": 64.0,
+        "rollingScore": 57.9,
+        "storyCount": 20,
+        "sourceCount": 18,
+        "confidence": 84.0,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2194,17 +2203,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 51.8,
+    "score": 51.9,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 59.0,
+        "score": 59.1,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2382,6 +2391,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "591bdf443d88d435598d",
+      "type": "acquisition",
+      "title": "Rio Tinto Increases Its Stake in McEwen Copper to 35.4% Following the Acquisition of Stellantis’ Shares",
+      "date": "2026-12-22",
+      "status": "pending_review",
+      "reviewDate": "2027-06-20",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNFpMV1h5NlB6bDdOcWRTbW5CbHRDejZxU3JkbG40YVhfM1QzNEM1WW4zSlV4NTdNZk1obDVDQm1QRXk2SElLSmhFRTdOXzd0YlRDNHY0dEhJOW5DUjFqSGJEZm9JdkF5ajVPc2wzSGZKMzI5LW1MSWZLRE9qOHFwMVd4R19BRXJ3dkVfZEtvcENmUkNvZldmRTNWc0pXQUo2SkQyVEdFSFptM0k2N0c2ck5uYnV3Mk8tQi1aRnlJRnJ5VmpuM3h4bGNoSkgzUWVCSkNmd3JrTnludw?oc=5",
+          "publisher": "panorama-minero.com",
+          "date": "2026-12-22"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "d25252a8a28a56b0fae4",
       "type": "regulatory_legal",

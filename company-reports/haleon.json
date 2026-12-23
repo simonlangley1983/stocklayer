@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:59:29.494675Z",
+  "generatedAt": "2026-12-23T03:30:02.405599Z",
   "company": {
     "companyName": "Haleon PLC",
     "ticker": "HLN.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-21",
-    "observationCount": 180,
-    "scoredDayCount": 129,
-    "latestScore": 55.0,
-    "latestScoreDate": "2026-12-21",
+    "periodEnd": "2026-12-22",
+    "observationCount": 181,
+    "scoredDayCount": 130,
+    "latestScore": 68.5,
+    "latestScoreDate": "2026-12-22",
     "series": [
       {
         "date": "2026-06-15",
@@ -1645,6 +1645,15 @@
         "sourceCount": 6,
         "confidence": 68.8,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-22",
+        "dailyScore": 68.5,
+        "rollingScore": 55.2,
+        "storyCount": 8,
+        "sourceCount": 7,
+        "confidence": 81.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2093,17 +2102,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 44.2,
+    "score": 44.4,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 51.6,
+        "score": 52.1,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 77 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 78 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2263,6 +2272,66 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "b4b4470437890980080a",
+      "type": "clinical",
+      "title": "Haleon (HLN) Wins FDA Approval for Two Advil Products, Launching in 2027",
+      "date": "2026-12-22",
+      "status": "pending_review",
+      "reviewDate": "2027-06-20",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGllLXV4b1g4c3kyZDBUcm80QVpDNTRpaGhFMjBfVGZVWkRrV1F6a19TelNUTHEyQjZlbElod1Zkb1oyemlkZVc4UEhPck91QVV2bEdRa29kRU9VTmI3Z19UTXBkcng3b29qOVI3amFBUzdfRHprcEt4SzZvengwYXZJSFNWTTY0SEJaRnFaSThKcTRZUkNvT1AxWW5yTVk5Wl9meUwxMHFHcEdZUjMtRFljOERtWXJKN1hHb0YyNU5uNGdxOC14MjJuSQ?oc=5",
+          "publisher": "tradingview.com",
+          "date": "2026-12-22"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "39869eb095c257cfb61a",
+      "type": "clinical",
+      "title": "Haleon Gets FDA Approval for 12-Hour and Liquid Advil",
+      "date": "2026-12-22",
+      "status": "pending_review",
+      "reviewDate": "2027-06-20",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPampobjlXNUtfTU9xS0swaWtFVk5IQ3ZEQlRlTVNfeVdzb09IYkgxZjIyTkNNeWVseXJTWTZhbzEzdDl2WXBId0x1ZmFrVExBUU1yeXRGYXhxS2kyZXowTDczVHU3N1RCQkt3YU0xektjTUZJcEtlckZmRW9JUUJGc0NxejV3UFJ0bjNuTmY5czVlbUk5WTdhdmZhdzlrSzVfV0lXbXNsdVV6Z2R1YjZ3Rnd2OVIyQkFMUnRJ?oc=5",
+          "publisher": "stocktitan.net",
+          "date": "2026-12-22"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "1d566c54d7a23b76d4b5",
+      "type": "clinical",
+      "title": "Haleon Wins US Approval for 12-Hour Advil Pill",
+      "date": "2026-12-22",
+      "status": "pending_review",
+      "reviewDate": "2027-06-20",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN2J5Z3VDQllHSXNyckN0VGE1a0k2MFRWbXotZEN1SGxNaUVoeFc4RzNUV0dHUkNiZERFSy1HM1B3ck5sRDZvUW1KZTZXSm1qTzhmZW1BLXZIUVRlMUoxdHREc2k4ZE9feGZhbzl4SzJzTXM0S3AzNmlicDlFb0Jhd01Cd3FIN212ZEhr?oc=5",
+          "publisher": "asktraders.com",
+          "date": "2026-12-22"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "043dea5f7297fa7d7443",
       "type": "leadership_restructuring",
