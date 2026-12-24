@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:56:46.129280Z",
+  "generatedAt": "2026-12-24T03:34:09.047946Z",
   "company": {
     "companyName": "Coca-Cola Europacific Partners PLC",
     "ticker": "CCEP.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-09-15",
-    "periodEnd": "2026-12-22",
-    "observationCount": 99,
-    "scoredDayCount": 73,
-    "latestScore": 59.9,
-    "latestScoreDate": "2026-12-22",
+    "periodEnd": "2026-12-23",
+    "observationCount": 100,
+    "scoredDayCount": 74,
+    "latestScore": 58.8,
+    "latestScoreDate": "2026-12-23",
     "series": [
       {
         "date": "2026-09-15",
@@ -916,6 +916,15 @@
         "sourceCount": 2,
         "confidence": 45.2,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-23",
+        "dailyScore": 58.8,
+        "rollingScore": 54.0,
+        "storyCount": 2,
+        "sourceCount": 2,
+        "confidence": 35.0,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1510,17 +1519,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 50.0,
+    "score": 50.1,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 53.4,
+        "score": 53.6,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 65 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 66 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -1698,6 +1707,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "bbefde20ccd69716556c",
+      "type": "acquisition",
+      "title": "Coca-Cola Europacific Partners PDMR-Linked Entity Acquires 852 Shares at $115.18 on Nasdaq",
+      "date": "2026-12-23",
+      "status": "pending_review",
+      "reviewDate": "2027-06-21",
+      "direction": "Neutral / mixed",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVmREWVVZNVk4SG02dFNfVGZxNEc4T0lsSVNKUzN5RGVBaW92RmVpRjNPLWdncThmRWx1dENsUnVsVEQ3QXNRMUlTdWQtbm04ZGhDZHo3TTBab0VmeFhFSUs2dVZBcGpvcHp3S3ZrcjNUTm8xUzc1M0VqN3ZZUlN2R2lsWks1c3I2cFZneDRtTi1OQWU2RjZqMjl6Ql9kWVEtNzZaZzgzYXpnaDFPbzhkdkVrMUlGcmtQek52Ri05TVZzUnJoVDZwbA?oc=5",
+          "publisher": "kalkine.co.uk",
+          "date": "2026-12-23"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "976bc235133ae243b1a6",
       "type": "regulatory_legal",
