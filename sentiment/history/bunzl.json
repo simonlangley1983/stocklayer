@@ -8207,35 +8207,49 @@
     },
     {
       "date": "2026-12-23",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 57.2,
-      "confidence": 0.0,
+      "dailyScore": 47.9,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 56.0,
+      "confidence": 16.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "72caaca8d0b28c22",
+          "storyClusterId": "story-001",
+          "title": "Bunzl PLC Buys Back 190,189 Shares for Cancellation via Goldman Sachs in Two-Day Programme",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHNmSmptUEtWLU5sNHBJaEhuTFFzNVhNcmhzbFJOMjRienVhQ2tZbEdDQ1FNaDh3S2lpMGVTdXYwWHl3cVBuWE9uZGZHTzFoQmVlYXJVd0JmekZHbXR6amhyLTZ6dmczaFRqQkVDWXZJRkVSY1hFLVhXeWhfQlF5QmRfLWVaUHB2amRTY0I5SFhGelFDWG5kMkE0QXVDWXhZM212dnY5anNYcUxiS0dVR2R1MnFKdnBaTV9zbDRMaGdiYjA0c05VZGN3?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-23T10:00:00Z",
+          "polarity": -0.1253,
+          "sentiment": "Slightly negative",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 16.2",
+          "evidenceArticleIds": [
+            "72caaca8d0b28c22"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -21.4
     }
   ]
 }
