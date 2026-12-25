@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:15:41.689242Z",
+  "generatedAt": "2026-12-25T03:17:20.101402Z",
   "company": {
     "companyName": "Haleon PLC",
     "ticker": "HLN.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-23",
-    "observationCount": 182,
-    "scoredDayCount": 131,
-    "latestScore": 66.1,
-    "latestScoreDate": "2026-12-23",
+    "periodEnd": "2026-12-24",
+    "observationCount": 183,
+    "scoredDayCount": 132,
+    "latestScore": 64.9,
+    "latestScoreDate": "2026-12-24",
     "series": [
       {
         "date": "2026-06-15",
@@ -1663,6 +1663,15 @@
         "sourceCount": 3,
         "confidence": 56.7,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-24",
+        "dailyScore": 64.9,
+        "rollingScore": 57.0,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 19.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2111,17 +2120,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 44.6,
+    "score": 44.7,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.5,
+        "score": 52.9,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 77 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 78 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2281,6 +2290,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "b5da64245430d5f600e1",
+      "type": "clinical",
+      "title": "Haleon stock wins FDA approval for two new Advil products",
+      "date": "2026-12-24",
+      "status": "pending_review",
+      "reviewDate": "2027-06-22",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUVubTZNYUhEaU5HWjkxaXVPcEFLTUVya3JKeVVPRGdHaFZjLUNWMTRlWkZad2dMWm9OblphNXkwZVZ2ckFXcjlpdk5Ka2VyVEg4VHQxZ3B6cEhJRmZlcVM4WEdEOWVHcllMQ3Z1U0o5UTN3UVRTd09DNDhsX1U4RWozUlJ6dF9wQTQtQUZ6MFVrNktaM3FwUHVzaGZnRkR1ekJhMWoycmVick1iODNicVdSRXdiclNWT0pWZA?oc=5",
+          "publisher": "ad-hoc-news.de",
+          "date": "2026-12-24"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "2c77fab5c4205f2e24fb",
       "type": "clinical",
