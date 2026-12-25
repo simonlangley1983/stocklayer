@@ -12585,6 +12585,100 @@
       ],
       "flags": [],
       "changeFromPreviousScoredDay": 3.5
+    },
+    {
+      "date": "2026-12-24",
+      "dailyScore": 48.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 54.4,
+      "confidence": 57.1,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 5,
+      "eligibleArticleCount": 3,
+      "storyCount": 3,
+      "effectiveStoryCount": 3.0,
+      "sourceCount": 3,
+      "positiveStoryCount": 1,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 1,
+      "dispersion": 0.6094,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 2
+      },
+      "topStories": [
+        {
+          "id": "9683da801f9dc7fc",
+          "storyClusterId": "story-003",
+          "title": "Experian slips Thursday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTQ0M1ZSNGQ5Z21Ib0hhdkIyRXpERVU0WklLMzU3QWZlcVJEWks3c3lLNm9aaHczM3dJcktDN1gzdzVyRzBaOU5HdnZ5UU9TckN2ZHItNGFHQ1V0MVkxVUthS3BDU3NMODMxQ2EzQnRXckYxNE9PUU5uTHBoSUVkbk05NDNzT0lIcXNMMHJPUVc3bmx5eURKandDRmdpTk1tdkp4cmVPNA?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-24T17:06:00Z",
+          "polarity": -0.851,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "d29e88f1f85a8ce4",
+          "storyClusterId": "story-001",
+          "title": "Experian stock price prediction: Range-bound trading likely with buyer support in focus",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdG56OGcxUW9KRkRyQ3ZmNUI1M04yZFptVUwtSUVxV09pNlhaam90M0NUNEpQMjhfOHh6Z2ZYSGxnNDlDN1BVMDhDWTlYbnlmYnVMakJ2YzRCQVlIUkdEUVhKSFNoclM1UmxVQmdhWHpKeTNhUzhDNzFmTWFYSWtSNFdKWGIxOU1WRmJ0VzlrenlPdw?oc=5",
+          "source": "tradersunion.com",
+          "publishedAt": "2026-12-24T09:21:31Z",
+          "polarity": 0.6299,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "a7e0a1ed25128cbd",
+          "storyClusterId": "story-002",
+          "title": "Experian Buys Back 610,657 Shares Between 21–23 December 2026 Under Ongoing Repurchase Programme",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONTVOTkRTWFVzTXM0YmJBRHNzeHFhLUgycE9GM2Q3NWpWdzdfeXlfNTl4WVVseE9zY0ltLXU2aGhBak5sZV9NQWVtQXUwdFdSUmJVQ0JqT3RGV1hCWlUyTHQwczVFVm5aSjFfSVlSZGpyUE92NFlpdEg4VUo4bVNuRjA1Q1NmbWJBSzNEMjJlZVVWVkszRXlMSzF3TElhOG1JSFg5MW5kdUtTUzBYSlJyWnljSk9CNG1FMEhVZ1hxdFRFQTJPcmQzNE5SQWRBbll1?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-24T12:00:00Z",
+          "polarity": 0.0506,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "share_buyback",
+          "direction": "positive",
+          "severity": "medium",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "a7e0a1ed25128cbd"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "sentiment_drop",
+          "direction": "negative",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score decreased by 13.7 points",
+          "evidenceArticleIds": [
+            "9683da801f9dc7fc",
+            "d29e88f1f85a8ce4",
+            "a7e0a1ed25128cbd"
+          ]
+        },
+        {
+          "type": "high_disagreement",
+          "direction": "mixed",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Positive and negative coverage is unusually dispersed",
+          "evidenceArticleIds": [
+            "9683da801f9dc7fc",
+            "d29e88f1f85a8ce4",
+            "a7e0a1ed25128cbd"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": -13.7
     }
   ]
 }
