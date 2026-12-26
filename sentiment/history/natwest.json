@@ -14638,37 +14638,61 @@
     },
     {
       "date": "2026-12-25",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.5,
-      "confidence": 0.0,
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.6,
+      "confidence": 26.0,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
       "candidateCount": 2,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 2,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
-      "rejectedCandidateCounts": {
-        "missing_company_alias": 2
-      },
-      "topStories": [],
+      "dispersion": 0.0003,
+      "rejectedCandidateCounts": {},
+      "topStories": [
+        {
+          "id": "078bd7622e5828ac",
+          "storyClusterId": "story-001",
+          "title": "Natwest Markets Nv Frn 26/28 Live Share Prices and Trades. XS3327692607.AM Live Streaming Share Prices.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnZmWFJKc2lrVC1FTEh3LUE4d3lvb1d3R2hwNGRBYVgwWVZfYjhRdFVrejQ1aWl5YXpXWnlNMzBuNFp5ZUlSSE8zTHJVWVdTcG4ySTd6S1V5SlQtTkFPQlJ4dlhuUGgyZEtZUzgwQ3VJUC15RDdWWWdSZjA1U2RGVms2TUVVM1JDT01uR2xUeWJ4RFlURVRRUTRJZnl2Q3VkZWtZWA?oc=5",
+          "source": "lse.co.uk",
+          "publishedAt": "2026-12-25T15:25:10Z",
+          "polarity": -0.0078,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        },
+        {
+          "id": "673f252dd6aeca40",
+          "storyClusterId": "story-002",
+          "title": "Natwest Markets Nv Frn 25/27 Live Share Prices and Trades. XS3106532412.AM Live Streaming Share Prices.",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkRRMVNjQ0VyMHhmLVVvSk83ZFJBcEZ3X05Rd3RYdndXbXJYMHN1M0Vya1hnd2tydFo2YlRzS2dFVTJHVnlMaFhkSGJYdzNpTFZjM0c2N3pEMnlFTmM1M21wOGFDUGtzZU9FRVp6elpoSDBEUUV0WG1aLWFlTmhDTEhFWGI2c2tCaHF6OHc0eWJHd0szSENneXJlZzYxZ1VhR19kTQ?oc=5",
+          "source": "lse.co.uk",
+          "publishedAt": "2026-12-25T18:55:56Z",
+          "polarity": -0.0071,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 26.0",
+          "evidenceArticleIds": [
+            "078bd7622e5828ac",
+            "673f252dd6aeca40"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -5.7
     }
   ]
 }

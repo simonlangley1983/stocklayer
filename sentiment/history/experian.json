@@ -12682,37 +12682,51 @@
     },
     {
       "date": "2026-12-25",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 54.0,
-      "confidence": 0.0,
+      "dailyScore": 51.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 53.7,
+      "confidence": 15.5,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 2,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 3,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 2
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "72bda1470b33fde7",
+          "storyClusterId": "story-001",
+          "title": "Experian & HomeFree-USA on Modern Credit Scoring & Homeownership",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tcllvQng0T3ozVENPaHc1eUkwYUlJQkxSakc2UGV4dFdJNjlMenc4NFowV2h5YWEtcWFuU0F0dVhQX25mWGlJNEtORG51WllELW1EOENsUHEtM2dONzhfaGVsWHRyM1lxdVNpaEFTNzBJUXgwaWtvVE83NA?oc=5",
+          "source": "housingwire.com",
+          "publishedAt": "2026-12-25T18:54:30Z",
+          "polarity": 0.0944,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.5",
+          "evidenceArticleIds": [
+            "72bda1470b33fde7"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 3.3
     }
   ]
 }
