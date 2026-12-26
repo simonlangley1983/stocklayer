@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T00:38:14.818864Z",
+  "generatedAt": "2026-12-26T03:14:19.341470Z",
   "company": {
     "companyName": "GSK",
     "ticker": "GSK.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-24",
-    "observationCount": 159,
-    "scoredDayCount": 156,
-    "latestScore": 57.5,
-    "latestScoreDate": "2026-12-24",
+    "periodEnd": "2026-12-25",
+    "observationCount": 160,
+    "scoredDayCount": 157,
+    "latestScore": 52.9,
+    "latestScoreDate": "2026-12-25",
     "series": [
       {
         "date": "2026-06-15",
@@ -1456,6 +1456,15 @@
         "sourceCount": 2,
         "confidence": 45.8,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-25",
+        "dailyScore": 52.9,
+        "rollingScore": 53.0,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 15.8,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2057,10 +2066,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 55.8,
+        "score": 55.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2238,6 +2247,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "e19d9ac29f6f7ff92263",
+      "type": "acquisition",
+      "title": "GSK Acquires Clement Therapeutics for $1.4 Billion to Obtain COPD Antibody Treatment",
+      "date": "2026-12-25",
+      "status": "pending_review",
+      "reviewDate": "2027-06-23",
+      "direction": "Slightly positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmFZVnlfY3lrWC1lZ2VnVi1lbzlZbFEtRDNyd1ZCOUhvRmJaMDM4RkFOTHdjcmpqV1JCMHBMZ1h1NGk3ZU5jdHJoMF9pNmZ3MHRNcGZkcUswSlItWHFJUEhjWi1KdTYzZjl3ZmUyWjlvbzVnTXVnb1hHZlhnZVNIX1lsX2NkemhNV1luRERRVHBhNVg4UG5CdU1fTTVJVTFRVXFCLUVSSzA3Z1l5TFBFdg?oc=5",
+          "publisher": "geneonline.com",
+          "date": "2026-12-25"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "f2c9cf141b1fc506ee7a",
       "type": "clinical",
