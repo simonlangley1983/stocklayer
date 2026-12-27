@@ -11565,38 +11565,52 @@
     },
     {
       "date": "2026-12-26",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.3,
-      "confidence": 0.0,
+      "dailyScore": 48.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.8,
+      "confidence": 15.5,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 19,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 23,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "ambiguous_company_without_alias": 4,
-        "missing_company_alias": 15
+        "missing_company_alias": 18
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "f971b2e0483d5ced",
+          "storyClusterId": "story-001",
+          "title": "SOMS/HSBC BANK 16 (130373.L) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13a0NJZkFXSk5BTFFLQnZLVnM4dzV6T0tJWHRaRWRVNE02S2dMQ3BXTVRCWHgzMGxSSHpDMTU1RmFYOGQ0eURzS2lCbk5xa3BWZUtQTndVQ0tNMHFJN3dLTDYxYXRUYVE?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2026-12-26T15:25:50Z",
+          "polarity": -0.0754,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.5",
+          "evidenceArticleIds": [
+            "f971b2e0483d5ced"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -4.8
     }
   ]
 }
