@@ -8254,35 +8254,61 @@
     },
     {
       "date": "2026-12-26",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.8,
-      "confidence": 0.0,
+      "dailyScore": 59.4,
+      "dailyLabel": "Slightly positive",
+      "rollingScore": 52.0,
+      "confidence": 35.5,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
-      "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 2,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 1,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
+      "dispersion": 0.4061,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "9f6753d9437ca02c",
+          "storyClusterId": "story-001",
+          "title": "RBC Capital Maintains STANDARD LIFE PLC(PNXGF.US) With Buy Rating, Raises Target Price to $12.78",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmlBLVhNZmtnR3hMbEhNcWw4Z1VQbmdXVjZTY3R4X3BTUTlDcC05TDFTbUpxbXVLellsSHVMTXcwem5jUVBFNFVSeXB4Z1RfaVl4MEZEc281bllOOGlwLU81dU5DYnhjemtrMmdRZ2lLWllJaF9oTnFjRnFsXzVJdHU3TXN0bWw1a1oxYnpkWnBSMlBXR29YYkVENU5BZmtTX0FlRXNPUVlXZw?oc=5",
+          "source": "news.futunn.com",
+          "publishedAt": "2026-12-26T21:08:04Z",
+          "polarity": 0.7827,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "3b61ec69cfe0c091",
+          "storyClusterId": "story-002",
+          "title": "Standard Life plc (SDLF.L) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmMFZUUVdGNFFGYkMxOThLRWxjTzRGY1plZXFvWVVzNHJDaTRuM1dqbXAySFRMZlpWd3VQazh6WnRHYTVSUVhxV2ptclp3VllTN18wbQ?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-26T22:31:03Z",
+          "polarity": -0.0294,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 35.5",
+          "evidenceArticleIds": [
+            "9f6753d9437ca02c",
+            "3b61ec69cfe0c091"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 8.5
     }
   ]
 }
