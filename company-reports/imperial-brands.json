@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T02:41:44.340515Z",
+  "generatedAt": "2026-12-27T02:43:55.770827Z",
   "company": {
     "companyName": "Imperial Brands PLC",
     "ticker": "IMB.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-25",
-    "observationCount": 175,
-    "scoredDayCount": 116,
-    "latestScore": 60.7,
-    "latestScoreDate": "2026-12-25",
+    "periodEnd": "2026-12-26",
+    "observationCount": 176,
+    "scoredDayCount": 117,
+    "latestScore": 35.9,
+    "latestScoreDate": "2026-12-26",
     "series": [
       {
         "date": "2026-06-15",
@@ -1600,6 +1600,15 @@
         "sourceCount": 8,
         "confidence": 81.3,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-26",
+        "dailyScore": 35.9,
+        "rollingScore": 51.7,
+        "storyCount": 2,
+        "sourceCount": 2,
+        "confidence": 37.6,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2194,17 +2203,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 48.9,
+    "score": 48.7,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.1,
+        "score": 51.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 80 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 81 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2382,6 +2391,46 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "eceaaeb584947a28b840",
+      "type": "acquisition",
+      "title": "Imperial Brands faces £30bn takeover",
+      "date": "2026-12-26",
+      "status": "pending_review",
+      "reviewDate": "2027-06-24",
+      "direction": "Negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HWlRaaFJhU195SkhQZVZnTER4WHJicEYySUNxMFR2UF92QzJrMHdyQmdlX0dGUklGaHI3bkJCQlBqSHhQbzJkdHh6LU9vbDBNeWMxNmlOelBpa0ZrRnNOcGVzZURBUW5ER3IwLWdwd0RVcjA?oc=5",
+          "publisher": "asiantrader.biz",
+          "date": "2026-12-26"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "bd316bb3d318b1a9cb0b",
+      "type": "acquisition",
+      "title": "London risks losing another FTSE heavyweight as Imperial Brands moves towards takeover",
+      "date": "2026-12-26",
+      "status": "pending_review",
+      "reviewDate": "2027-06-24",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDNHcTBValRvcTU0aEp6eXZOMGVqcUFEQXR2SGNrdllxZmlxTzVYekJTLU1rRFRvRFEyQ2ZtaEg2ZEhwZlRJd25HYnBWVGRMcnBJS1VDY1l4UjZkWTJnUUNBQVhKQ19iMFFLSE9Mb3pSdkE2bm54dmxjd1RFZGVRV1BwRHVrVUlkbC1zbzh3aEhEMkFtNWx3bW9lZE1oc1FrN1A1M2tMSTRnNlAwUTVzS3lETGo?oc=5",
+          "publisher": "easterneye.biz",
+          "date": "2026-12-26"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "c71311e0eba6c9b876a6",
       "type": "acquisition",
