@@ -6678,6 +6678,65 @@
         }
       ],
       "changeFromPreviousScoredDay": null
+    },
+    {
+      "date": "2026-12-28",
+      "dailyScore": 48.3,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.4,
+      "confidence": 11.9,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 0.75,
+      "candidateCount": 87,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0,
+      "rejectedCandidateCounts": {
+        "ambiguous_company_without_alias": 79,
+        "missing_company_alias": 7
+      },
+      "topStories": [
+        {
+          "id": "39180b6c9223b721",
+          "storyClusterId": "story-001",
+          "title": "Shoppers queue at 6am to grab Bank Holiday bargain at Next in North East retail park",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNV9feUg5VWw3Z3dvUTI0RUN0MFlQMFRrbk5hT2Fza2NKSEZuQVpaa0I2SHFzbEVHMERWTzF4Ull2TmR2YUFrRlBRUnZocDdScy1RU0FvaHpyVGlhSTVqSHNDY0VZU2NCNlBONDl2MldXenMwVW02a21Cd3lwQ21ZdlNvSU1kTEhSZWRWSkVfQW8wVkw0dU5xRWtCWE5ZUQ?oc=5",
+          "source": "thenorthernecho.co.uk",
+          "publishedAt": "2026-12-28T14:32:00Z",
+          "polarity": -0.0992,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 11.9",
+          "evidenceArticleIds": [
+            "39180b6c9223b721"
+          ]
+        },
+        {
+          "type": "collection_degraded",
+          "direction": "neutral",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "The provider result ceiling was reached for this day",
+          "evidenceArticleIds": [
+            "39180b6c9223b721"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 10.7
     }
   ]
 }
