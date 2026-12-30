@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-30T20:08:16.911605Z",
+  "generatedAt": "2026-12-30T22:52:43.527720Z",
   "asOfDate": "2026-12-29",
   "companies": {
     "airtel-africa": {
@@ -4969,26 +4969,40 @@
       "ticker": "SMT.L",
       "slug": "scottish-mortgage-investment-trust",
       "date": "2026-12-29",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 51.8,
-      "confidence": 0.0,
+      "dailyScore": 50.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.7,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -0.1,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "b24f300583d3b8cc"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "b24f300583d3b8cc",
+          "storyClusterId": "story-001",
+          "title": "Scottish Mortgage Investment Trust Buys Back 500,000 Shares at 1,621.30p on 29 December 2026",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTNZVGhDTldLZlJiZjVRdWVyUXJodjdGVUVIQnVLMW1qUFNwLXBfbGdBSlZHR2FReWtCQWV2RUQ4WnBXZTRrd0Q5V3gtaGNPUTBRdlp4RHQ4cjRHY3BHeUNfSm1Md193YXppN3FTTHdIY09wZzdHeVBISFVjdEEtTmdESHgyUG1MOTR2UGFhU3Q1YWZTQTBlSlc1M2VXZ2pzOG8zVUpkSnFqcVhUTlMyZ0VGTEZWWnFqcUJsYmJST1U2SDkydzd1amxR?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-29T16:50:00Z",
+          "polarity": 0.0387,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "smith-and-nephew": {
       "companyName": "Smith & Nephew PLC",
