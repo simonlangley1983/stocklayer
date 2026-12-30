@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:14:42.461732Z",
+  "generatedAt": "2026-12-30T03:38:07.888080Z",
   "company": {
     "companyName": "Shell",
     "ticker": "SHEL.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-28",
-    "observationCount": 173,
-    "scoredDayCount": 122,
-    "latestScore": 68.3,
-    "latestScoreDate": "2026-12-28",
+    "periodEnd": "2026-12-29",
+    "observationCount": 174,
+    "scoredDayCount": 123,
+    "latestScore": 35.1,
+    "latestScoreDate": "2026-12-29",
     "series": [
       {
         "date": "2026-06-30",
@@ -1582,6 +1582,15 @@
         "sourceCount": 7,
         "confidence": 77.9,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-29",
+        "dailyScore": 35.1,
+        "rollingScore": 51.0,
+        "storyCount": 6,
+        "sourceCount": 6,
+        "confidence": 81.9,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2176,17 +2185,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 46.7,
+    "score": 46.5,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 54.3,
+        "score": 53.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 81 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 82 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2364,6 +2373,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "99890ad1e97527e2510e",
+      "type": "leadership_restructuring",
+      "title": "Raízen Ends Updates to Restructuring Forecasts as Shell-Backed Energy Group Prepares to Split Its Businesses",
+      "date": "2026-12-29",
+      "status": "pending_review",
+      "reviewDate": "2027-03-29",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRGZnRGI0a1Z2NDRUXzZadmF1UjBsNF9yTGFqTl9tX0NhMTdsTDlJT3ZrOFh6dzczQWpYQmRhU2kybUVKcldBWG1QUjZlTkl1cXBIUDB0eEdLeHlaeW5GaElKOUlaR1hQdGhnekNSaUdlenZVSFd4OFFxSUthNnBUWVR4eGtxaHM1XzdtNi1ycnpsLWFXc25WcThkN3ZRU04tMVFJQUJObEN2bU1ybXhLdXdOTTMwWlNEeUxyaEVJS0dqTjVXZVpMeFFPS2dseV91ZFlmZGZPOXdNWG96YlpFWW1VcWMxZw?oc=5",
+          "publisher": "royaldutchshellplc.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "f75793ad38d02be8abb2",
       "type": "acquisition",

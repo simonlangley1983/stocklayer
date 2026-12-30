@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:14:42.461732Z",
+  "generatedAt": "2026-12-30T03:38:07.888080Z",
   "company": {
     "companyName": "Prudential PLC",
     "ticker": "PRU.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-28",
-    "observationCount": 171,
-    "scoredDayCount": 167,
-    "latestScore": 53.7,
-    "latestScoreDate": "2026-12-28",
+    "periodEnd": "2026-12-29",
+    "observationCount": 172,
+    "scoredDayCount": 168,
+    "latestScore": 48.6,
+    "latestScoreDate": "2026-12-29",
     "series": [
       {
         "date": "2026-06-30",
@@ -1564,6 +1564,15 @@
         "sourceCount": 7,
         "confidence": 73.2,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-29",
+        "dailyScore": 48.6,
+        "rollingScore": 52.6,
+        "storyCount": 15,
+        "sourceCount": 8,
+        "confidence": 82.7,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2158,17 +2167,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 44.6,
+    "score": 44.5,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.8,
+        "score": 52.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2346,6 +2355,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "b3dcea0907b0e2b8cb4c",
+      "type": "regulatory_legal",
+      "title": "Shockya Investigates: ICICI Prudential, a Regulator-Ordered Stake Cut, a CEO Exit and a SEBI Settlement",
+      "date": "2026-12-29",
+      "status": "pending_review",
+      "reviewDate": "2027-06-27",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOajZFY1B0Y2UxZldqcnl5VnE3UFJsckJsUzRYX0dMN3ZtSmRhZGZYemVzdl9Ddy1QQkFrT1lBSFVPWVBZdVlHY1FFNDV2OUl5QWNCMUsyc2ZuUGJib2RudjVhS0hfN1Y3RXEwQXFlald4WUladXhDeF9hLUQzdUVoZEN6akN1N2o4dUd0ZzA4ZXBTMUw0a3d0d2RvUXFmenBkYXl3Tl9IZDBVTmdVMmRMS0JxUllvcUZjblhyNHdzUklveWtRRmJfT3Q3cjAtY3Vma25zRVJ3bnQ?oc=5",
+          "publisher": "shockya.com",
+          "date": "2026-12-29"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "d06dcbba6ef2b87cb793",
       "type": "clinical",

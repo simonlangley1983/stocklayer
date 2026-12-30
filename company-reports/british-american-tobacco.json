@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T03:14:42.461732Z",
+  "generatedAt": "2026-12-30T03:38:07.888080Z",
   "company": {
     "companyName": "British American Tobacco",
     "ticker": "BATS.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-28",
-    "observationCount": 169,
-    "scoredDayCount": 143,
-    "latestScore": 33.4,
-    "latestScoreDate": "2026-12-28",
+    "periodEnd": "2026-12-29",
+    "observationCount": 170,
+    "scoredDayCount": 144,
+    "latestScore": 27.9,
+    "latestScoreDate": "2026-12-29",
     "series": [
       {
         "date": "2026-06-30",
@@ -1546,6 +1546,15 @@
         "sourceCount": 55,
         "confidence": 89.0,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-29",
+        "dailyScore": 27.9,
+        "rollingScore": 41.8,
+        "storyCount": 70,
+        "sourceCount": 66,
+        "confidence": 91.1,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -1558,16 +1567,6 @@
         "direction": "negative",
         "detail": "Daily score decreased by 13.8 points",
         "significance": 1.665
-      },
-      {
-        "date": "2026-10-08",
-        "type": "sentiment_jump",
-        "title": "BAT stock loses 0.25 percent pre-market to EUR 48.04",
-        "source": "ad-hoc-news.de",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamlXaDBnM0tyUlBCNEg3WHRKWFFGNHlkUDNMV2xIUlFNOU5oQ2tvc0ItUjRBUC1wLWJPSE15SFhsZHBweVJXS2V2bEdlTUNucUltaXdQeXdJUEp5WE1mZjNIQ1RWLUJ1Q1Vqc25pMDlidzBVWTR5c0ZKUDA2LU5CbGJyMG92SnppRnZFLVlTZE5qQk5BT0FZdnl2RERSQUdaNzhFRjNkbjVhRTZPZGdF?oc=5",
-        "direction": "positive",
-        "detail": "Daily score increased by 16.5 points",
-        "significance": 1.61
       },
       {
         "date": "2026-10-28",
@@ -1648,6 +1647,16 @@
         "direction": "positive",
         "detail": null,
         "significance": 1.613
+      },
+      {
+        "date": "2026-12-29",
+        "type": "fine_or_lawsuit",
+        "title": "Markram fined for Code of Conduct breach after his bat hits fan in Centurion",
+        "source": "iol.co.za",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0U2TXd5RTZ3S1FZSjM0b0VzWWhpbmZFRUU2amtOd0o3RFRrMEJTRlo5TkwzVXowZXN2MVZhODlCeXROdjNUVWkzbUxRVVM3REZWdVhJeElCc2xkLU1leUZJWjJKZkJaRUd6X2dMNk40NEtIdnQwcDFSZU16LXNYcmJVMy1hVDJ0cWtGMXd5NTBnZ2JXVXRGRkR0VkItZEJyT3kwWWliejdNY3FRSm1qUXY0WmhoSjVfcU4tZFhUaXJWREtXNzlR?oc=5",
+        "direction": "negative",
+        "detail": null,
+        "significance": 1.873
       }
     ]
   },
@@ -2140,17 +2149,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 46.2,
+    "score": 46.0,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 47.2,
+        "score": 46.7,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 87 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2237,16 +2246,6 @@
       "significance": 1.665
     },
     {
-      "date": "2026-10-08",
-      "type": "sentiment_jump",
-      "title": "BAT stock loses 0.25 percent pre-market to EUR 48.04",
-      "source": "ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamlXaDBnM0tyUlBCNEg3WHRKWFFGNHlkUDNMV2xIUlFNOU5oQ2tvc0ItUjRBUC1wLWJPSE15SFhsZHBweVJXS2V2bEdlTUNucUltaXdQeXdJUEp5WE1mZjNIQ1RWLUJ1Q1Vqc25pMDlidzBVWTR5c0ZKUDA2LU5CbGJyMG92SnppRnZFLVlTZE5qQk5BT0FZdnl2RERSQUdaNzhFRjNkbjVhRTZPZGdF?oc=5",
-      "direction": "positive",
-      "detail": "Daily score increased by 16.5 points",
-      "significance": 1.61
-    },
-    {
       "date": "2026-10-28",
       "type": "earnings_miss",
       "title": "BAT Bangladesh's Q3 profit plunges 67% to Tk99.84 crore",
@@ -2325,6 +2324,16 @@
       "direction": "positive",
       "detail": null,
       "significance": 1.613
+    },
+    {
+      "date": "2026-12-29",
+      "type": "fine_or_lawsuit",
+      "title": "Markram fined for Code of Conduct breach after his bat hits fan in Centurion",
+      "source": "iol.co.za",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX0U2TXd5RTZ3S1FZSjM0b0VzWWhpbmZFRUU2amtOd0o3RFRrMEJTRlo5TkwzVXowZXN2MVZhODlCeXROdjNUVWkzbUxRVVM3REZWdVhJeElCc2xkLU1leUZJWjJKZkJaRUd6X2dMNk40NEtIdnQwcDFSZU16LXNYcmJVMy1hVDJ0cWtGMXd5NTBnZ2JXVXRGRkR0VkItZEJyT3kwWWliejdNY3FRSm1qUXY0WmhoSjVfcU4tZFhUaXJWREtXNzlR?oc=5",
+      "direction": "negative",
+      "detail": null,
+      "significance": 1.873
     }
   ],
   "persistentEvents": [
