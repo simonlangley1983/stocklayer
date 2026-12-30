@@ -6721,49 +6721,35 @@
     },
     {
       "date": "2026-12-29",
-      "dailyScore": 52.0,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.8,
-      "confidence": 11.7,
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 49.5,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
+      "coverageStatus": "no_coverage",
       "collectionCompleteness": 0.75,
-      "candidateCount": 78,
-      "eligibleArticleCount": 1,
-      "storyCount": 1,
-      "effectiveStoryCount": 1.0,
-      "sourceCount": 1,
+      "candidateCount": 11,
+      "eligibleArticleCount": 0,
+      "storyCount": 0,
+      "effectiveStoryCount": 0,
+      "sourceCount": 0,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 1,
+      "neutralStoryCount": 0,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
-        "ambiguous_company_without_alias": 66,
-        "missing_company_alias": 11
+        "ambiguous_company_without_alias": 10,
+        "missing_company_alias": 1
       },
-      "topStories": [
-        {
-          "id": "500178a56eef5452",
-          "storyClusterId": "story-001",
-          "title": "After Fashion School, What Comes Next? The BFC is Making Space For Emerging Designers",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNam1zWkRmTndvNUFDOHZYY2lVM3ExNk1MWGxXVjhIdmd6dEZYV09ucXVNcGhKNDVUVTNTZ3hXQ0l1bWhmYnNXaVNTTkFwSThWU0JScHU4OUJ2RmdyVnlVWHNCRVRuR3plUnVXMjVPaV9rckRTSFdvcThWMW9WdTI3djJhQ3VrbUFYWXBkcFFYcTZfN01wMDdReTM2bk40RGp5UnBTSTNpTmNlREQ1SnZOYWpoamJKUWpGVmc5VDAzTmp3bWlxWnc?oc=5",
-          "source": "newwavemagazine.com",
-          "publishedAt": "2026-12-29T18:31:56Z",
-          "polarity": 0.1202,
-          "sentiment": "Slightly positive",
-          "publisherCount": 1
-        }
-      ],
+      "topStories": [],
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 11.7",
-          "evidenceArticleIds": [
-            "500178a56eef5452"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         },
         {
           "type": "collection_degraded",
@@ -6771,12 +6757,10 @@
           "severity": "medium",
           "status": "calculated",
           "detail": "The provider result ceiling was reached for this day",
-          "evidenceArticleIds": [
-            "500178a56eef5452"
-          ]
+          "evidenceArticleIds": []
         }
       ],
-      "changeFromPreviousScoredDay": 14.4
+      "changeFromPreviousScoredDay": null
     }
   ]
 }
