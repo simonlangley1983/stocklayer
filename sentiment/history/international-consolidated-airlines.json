@@ -7296,37 +7296,73 @@
     },
     {
       "date": "2026-12-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.0,
-      "confidence": 0.0,
-      "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "dailyScore": 64.8,
+      "dailyLabel": "Positive",
+      "rollingScore": 51.4,
+      "confidence": 48.3,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 2,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
-      "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "candidateCount": 3,
+      "eligibleArticleCount": 3,
+      "storyCount": 3,
+      "effectiveStoryCount": 3.0,
+      "sourceCount": 2,
+      "positiveStoryCount": 2,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
-      "dispersion": 0.0,
-      "rejectedCandidateCounts": {
-        "missing_company_alias": 2
-      },
-      "topStories": [],
-      "flags": [
+      "dispersion": 0.3495,
+      "rejectedCandidateCounts": {},
+      "topStories": [
         {
-          "type": "no_coverage",
-          "direction": "neutral",
-          "severity": "low",
-          "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "id": "0e9d53f0c27c0600",
+          "storyClusterId": "story-003",
+          "title": "International Consolidated Airlines Group rallies Wednesday, outperforms market",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMEJ1aEZBUVF0UzZyamJMRnhIMDRCTUN2S20wdmh3Zkgtc3NLWVg4LWxMclRUSHl3cGFCQmZXVXRVd0ZBOGdoaGlhSkJFc2hwZEV1Z2NuUENGdzJtanZWbmR2cUlneWlyRTNQUEtZeVhHZGZ5QjNzb0FIQVhvY0hvM29STDE1RS0zRXQ2NmZ1RjFCdzRoczhXQktRb0Z1WUp0T3ZWYm9TMnk0UUZ5cHBGT1BES2pSUnBYSk1VUllOT1gxX1dyWmZoVDAtRHZhWTNQSnl0VlU5Ui00MHN1RWx3ZEU2TW9PUGxUeHF3eA?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-30T17:05:00Z",
+          "polarity": 0.8506,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "fe8f4737ab98487c",
+          "storyClusterId": "story-002",
+          "title": "Why Did International Consolidated Airlines Group S.A. LSE:IAG Rise 0.53% as London Shares Extend Gains?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPckQ1SXZhQjJDa0ZoODlxbzNEMlc2NG8xV1NrUXpoY0FjOE9rQ290cTE1MmFkVzRrVzd1VkQ2VzhTYWZINDNxRXdhb2F1WmpGbUN5NU8tQ1VuNXdPRHBrOU1ONGlMcWV3OUJvUlpIUkRnTEQtdTcxekJVNG9VY1RWY0d4NURUNWVqUUFBYW5WTGNkNmxpRWtpZUhtTFRSdlA1QUl4SDduTTZMb0RRTjF5QlZfdWdxelBSeEpWN0JjNHZ2QlBiem1XZWdHOTU?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-30T12:13:00Z",
+          "polarity": 0.6067,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "b17cc2762768ab54",
+          "storyClusterId": "story-001",
+          "title": "International Consolidated Airlines Group SA: The 2027 Turning Point Investors Cannot Ignore (LSE:IAG)",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXdIVGpiREJNamNfT2FWSDI2WWRMV19Ob2lwOUhfOXlGMU5mLWd2Uk14N083VlUxeVBpV2c1dVRLZFduWElKdGMySlQ5V3QyTURHNXdNZ1k3dFdFQjZQbFFwUzlTR1VQXzdkTXBxaTB3OXMtcTZBUlpSZHI5cmt3Y0d1MGYzeU1rRzRGNXFPQ2VGVnVLbUtmeFBydWFqSEFISG9IcHQzci1vWXZ6T3U2cnJQVTRhUmd1enBzcVRxNXpseGZwTTl0Qk1kaGc?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-30T09:14:00Z",
+          "polarity": 0.0181,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "flags": [
+        {
+          "type": "sentiment_jump",
+          "direction": "positive",
+          "severity": "high",
+          "status": "calculated",
+          "detail": "Daily score increased by 29.8 points",
+          "evidenceArticleIds": [
+            "0e9d53f0c27c0600",
+            "fe8f4737ab98487c",
+            "b17cc2762768ab54"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 29.8
     }
   ]
 }

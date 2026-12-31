@@ -7518,35 +7518,49 @@
     },
     {
       "date": "2026-12-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.9,
-      "confidence": 0.0,
+      "dailyScore": 36.7,
+      "dailyLabel": "Negative",
+      "rollingScore": 48.3,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 0,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 1,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
       "neutralStoryCount": 0,
-      "negativeStoryCount": 0,
+      "negativeStoryCount": 1,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {},
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "2a2bc2a6f35bf05f",
+          "storyClusterId": "story-001",
+          "title": "JD Sports Fashion slips Wednesday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmt3YV9saURLZE1zTFFmVnhfcW40b216T0YzWDRqWHJqVUdLVUpXdDdUeHFPdEVSaXB5M29CQlEyUjlXSWUyRDdaQ1pwTUxldE1KUG1wa1EyVENZMEw3aWpocmxWR1hRdzNhckhXTkVEeWo1dFh3NDFrTjU4LS16VG1ETU9NZm5nZ3FMbUN5d2dHdVI5aDk0VkQtVWxSZjlBaWJ1ZC1Gbm5FcDFaZU9UaTNKS3o?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-30T17:05:00Z",
+          "polarity": -0.7977,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "2a2bc2a6f35bf05f"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": -24.6
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-31T10:01:23.655741Z",
+  "generatedAt": "2026-12-31T13:20:47.859639Z",
   "asOfDate": "2026-12-30",
   "companies": {
     "airtel-africa": {
@@ -946,41 +946,27 @@
       "companyName": "Tritax Big Box REIT PLC",
       "ticker": "BBOX.L",
       "slug": "tritax-big-box",
-      "date": "2026-12-29",
-      "dailyScore": 65.3,
-      "dailyLabel": "Positive",
-      "rollingScore": 53.6,
-      "confidence": 19.5,
+      "date": "2026-12-30",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 53.3,
+      "confidence": 0.0,
       "confidenceBand": "low",
-      "coverageStatus": "ok",
-      "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": 19.1,
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
       "flags": [
         {
-          "type": "low_confidence",
+          "type": "no_coverage",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 19.5",
-          "evidenceArticleIds": [
-            "cd2f7fda20105693"
-          ]
+          "detail": "Collection succeeded but found no eligible coverage",
+          "evidenceArticleIds": []
         }
       ],
-      "topStories": [
-        {
-          "id": "cd2f7fda20105693",
-          "storyClusterId": "story-001",
-          "title": "Tritax Big Box's 107MW Data-Centre Deal Opens a New Chapter for Property Income — Tritax Big Box REIT plc (LSE:BBOX)",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXdMcHJvYjdsR29jOVVfMWdZQ1ZfZjdzdWNsTmdPamNVeDJTQ2xYOVgtc3dvcUg4dkNHcXdvODBPemthV0R3djlES0N1YV9TWVFTOEJ4UlhFTXUtNkkyX0dRcHF2OGJuU1RzMFlYa0RucEl3MVFIbk1lODhqTVFQZ2NrNG1jUTNUdk05eGhjMEJYY0RJU2VFVU15dmFKNGNRTnhTUElhaGtoaGtZcFRva2dvaEUzNUs4SGdGTXNQYkJtOGtyWnJ2TWMtSTA0N0ZHXzdVSEVvOWtnc2p2cENpMGNyNA?oc=5",
-          "source": "kalkine.co.uk",
-          "publishedAt": "2026-12-29T10:03:00Z",
-          "polarity": 0.9158,
-          "sentiment": "Very positive",
-          "publisherCount": 1
-        }
-      ]
+      "topStories": []
     },
     "balfour-beatty": {
       "companyName": "Balfour Beatty PLC",
@@ -2048,110 +2034,100 @@
       "companyName": "easyJet PLC",
       "ticker": "EZJ.L",
       "slug": "easyjet",
-      "date": "2026-12-29",
-      "dailyScore": 44.9,
-      "dailyLabel": "Slightly negative",
-      "rollingScore": 41.9,
-      "confidence": 88.2,
+      "date": "2026-12-30",
+      "dailyScore": 24.4,
+      "dailyLabel": "Very negative",
+      "rollingScore": 39.1,
+      "confidence": 91.5,
       "confidenceBand": "high",
       "coverageStatus": "ok",
-      "storyCount": 14,
-      "sourceCount": 11,
-      "changeFromPreviousScoredDay": 18.7,
+      "storyCount": 25,
+      "sourceCount": 22,
+      "changeFromPreviousScoredDay": -20.5,
       "flags": [
         {
-          "type": "industrial_action",
+          "type": "sentiment_drop",
           "direction": "negative",
-          "severity": "medium",
-          "status": "possible",
-          "evidenceArticleIds": [
-            "b351eb89658a7f62"
-          ],
-          "sourceCount": 1
-        },
-        {
-          "type": "sentiment_jump",
-          "direction": "positive",
           "severity": "high",
           "status": "calculated",
-          "detail": "Daily score increased by 18.7 points",
+          "detail": "Daily score decreased by 20.5 points",
           "evidenceArticleIds": [
-            "bc1d87d2cf85b58e",
-            "0ec3b7859613bbd6",
-            "51fef1be1b6ee99a",
-            "b351eb89658a7f62",
-            "e0050550f14e5754"
+            "3fbe860de9d55c48",
+            "c0ba73609ae07fca",
+            "270773dd8998b8a4",
+            "607d165fa726d9b7",
+            "6a2c5504a7de9fbb"
           ]
         },
         {
-          "type": "high_disagreement",
-          "direction": "mixed",
+          "type": "bad_press",
+          "direction": "negative",
           "severity": "medium",
           "status": "calculated",
-          "detail": "Positive and negative coverage is unusually dispersed",
+          "detail": "Daily press score is 24.4",
           "evidenceArticleIds": [
-            "bc1d87d2cf85b58e",
-            "0ec3b7859613bbd6",
-            "51fef1be1b6ee99a",
-            "b351eb89658a7f62",
-            "e0050550f14e5754"
+            "3fbe860de9d55c48",
+            "c0ba73609ae07fca",
+            "270773dd8998b8a4",
+            "607d165fa726d9b7",
+            "6a2c5504a7de9fbb"
           ]
         }
       ],
       "topStories": [
         {
-          "id": "bc1d87d2cf85b58e",
+          "id": "3fbe860de9d55c48",
+          "storyClusterId": "story-006",
+          "title": "easyJet cancels 280 flights to and from Portugal over five-day New Year period",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWJmNTZVVGQ2OThKYnhEZks0c1VyWW5haWJ2Tjl2MFVMTl92bnhUNmRzMlp2cG9hTmVRVUtTSFdzVjZvY19KU0tCNXVqMHJrdGxfQXZfbExMZ19xckpvcUNXSEREd3dQYUVHWUV4c293TkJpVVgwREdnTWJWd0Q5Q1BIaHhKNDdfbW80YkFJYVhyVjRyRURKdmFLbDNvb3JQS2130gGoAUFVX3lxTE9JcXlNZ1pEUXBaV2h1UDNONG10c0NmMHluTkNwTzhyR2xCeUdxUVNnZzByU3RScU1KQWNjTWxDYU11OUpmUnZmR2VTMlYwdUJsbk0tWEZkSlJkcTZrNXZmdWd3VFlOcTlGWmdfUWRWYkw3bWxYdEZ3WGdYR0dDNHlFajloZVhlT1lsQTI1eGNWSW9KajFKR1A4UHcwREF3Z3U2UElwalEtUQ?oc=5",
+          "source": "manchestereveningnews.co.uk",
+          "publishedAt": "2026-12-30T09:27:00Z",
+          "polarity": -0.9614,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "c0ba73609ae07fca",
+          "storyClusterId": "story-025",
+          "title": "easyJet cancels 280 flights in Portugal during New Year strike",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONlJxMUhLWnp6UUxhUEt6TXVFS3RlcHJIM2RpQS0tZ0NpUnFvNGlWSmVTWEU1VGt0aHkwWmdUV3BFQTU3VUZvNUFESjh1U0NCN3A0WmE1Q2NjYkQ5REpZT21VbGUtQUxzdzRBN1dDMXh0TkVCZmd5VFlOcktvTHJrcnhZNVQyWTh6X0tmaUFqcTZ6aGxpSy1zaUFIM0tDdWE5WVJPUnM3bFlDZG1vWmQwMXpucEk3dTlXY0E?oc=5",
+          "source": "theportugalnews.com",
+          "publishedAt": "2026-12-30T22:37:35Z",
+          "polarity": -0.9605,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "270773dd8998b8a4",
           "storyClusterId": "story-010",
-          "title": "easyJet Reportedly Cancels 175 Flights Ahead of Portugal New Year Strike",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3Rxdk5hT3Jfb3NoOG9VOEtrc0JKdEQwMnhSOVN2UHdlN2JLUGl3T1pGdlF5N1IxN05USTNHRElMMmZTeE9USWhQYTlVbzZOak1qVXUycjd6U2xuQjhKM3hpQ2pyZm1FbTZnNUVveVRrSDVQYVdGeUg5UkZqOUFuYzRhLUlCTkdnVXRMNVI0SUR5OVZmZVJ1UHM0VzdRYU9qa0lGamZUTHVfUTVDdDF1UTlFYWdqQQ?oc=5",
-          "source": "rustourismnews.com",
-          "publishedAt": "2026-12-29T12:12:06Z",
-          "polarity": -0.9597,
+          "title": "EasyJet cancels 280 flights in three destinations over New Year",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3M0S3ZsNGNUR25IemdPd1VhN09XeHM2OEkxYmZwbnZVVnlCMk1QN3AzMGpESjJRMjlFLWdpcS05NXQ0dFlxdC05c2ZxTlR0cXlOR1JyR2RkYWFWMzdZd0R4YjNaMVdWUWh5clRmWFBHTV9kaHlWeW13OVlsWE9lUTVmMHZxcnVJY1VNWlQwa0NjZ9IBlwFBVV95cUxPeHl1b0RCU3hXS3A4MEcyZnFSOUdRaVhoa1RpSjZkZGxsYnhva3JBbDlJekRESmpuR3FZNGJQMzVIVnFDYUVzRy1JU1I2aUktejBhN2w1cmw2UmctZzhZMGFDZnBwS0xmbGM2M0ZBWExtcjJ2dEF3NkhZZzR5WS03MmUxQ25BSFczOUZaejNRS184by1kUDE4?oc=5",
+          "source": "mirror.co.uk",
+          "publishedAt": "2026-12-30T10:32:00Z",
+          "polarity": -0.9583,
           "sentiment": "Very negative",
           "publisherCount": 1
         },
         {
-          "id": "0ec3b7859613bbd6",
-          "storyClusterId": "story-014",
-          "title": "easyJet cancels over 100 flights across three destinations",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXo4QnhMdHRDRnpPUDMxbVFKMDExOTBVNGtxbGFVTDVnaURMekdwZDZoQVI0YW5Lb0hVM29GTHYyQkJ4QWJUMFRWVGI5akRuTm5GaG5SdWdfZDFFNzBwdFktUmdGQ2lZT0RZcUZjY2NJeU1OSC15Uy1Mc3k3ODY5QkhXYnBtX3F4V1hV0gGQAUFVX3lxTE1uMEFEWnVianFKWllaYTk4MTF4SDZ1WHU5ZkZIMFRjZHJ3QjM3WEtKcUhxNU9fUFB0eDhDQW04VThfMm1sanB2Sk1KQXk2T1RZZk9XcENWT1dXM1FiVTcxc2dsMzRTazF3WVpYdkhvMGxRcGQ2UV9XeTA5TTBlYm45d2tRMlJHSmQ1OFRkWWVjbQ?oc=5",
-          "source": "express.co.uk",
-          "publishedAt": "2026-12-29T20:08:00Z",
-          "polarity": -0.9585,
-          "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "51fef1be1b6ee99a",
-          "storyClusterId": "story-012",
-          "title": "EasyJet cancels 280 Portugal flights ahead of five-day New Year strike",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTThLMTZRZmN4aUQxdjgtSVB5dmliMm9VVE9UWGR6TEhuSTg0MkZqbUNuZF9hNk10NHV0U05ZODNFS3c1V1lLajlnZjNwSFVNcDZuNmp5R3pQLTktWG9SOEFEb1hoRVYtT25LMEQ5Y2ZsbEFmOUZDeERyS3VJOGpVRTNjMTY2QkNQaGpXTFJFTQ?oc=5",
-          "source": "portugalresident.com",
-          "publishedAt": "2026-12-29T18:40:57Z",
+          "id": "607d165fa726d9b7",
+          "storyClusterId": "story-023",
+          "title": "EasyJet says Middle East war fallout eroded most of its annual profit",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvS3ZiWFpYOTdPTGJ6SXNIUVY0UEE1eVJsN0FPU3NpazRJTWo4V0hHVlFJaE83R2VET3JXeG1GREVEaFlRaXZKY0ZpNzJoYmIwUXc?oc=5",
+          "source": "digg.com",
+          "publishedAt": "2026-12-30T17:03:27Z",
           "polarity": -0.9565,
           "sentiment": "Very negative",
           "publisherCount": 1
         },
         {
-          "id": "b351eb89658a7f62",
-          "storyClusterId": "story-004",
-          "title": "EasyJet cancels 175 flights across three European airports ahead of major strike action",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOV9vRkRPbVdpcGh2dC15LTJfM1QwRWNjclJkd3FFUVlxQlhCazFZOWlCc3dKN2FCeVRNWVJjSE5xWS1oOS1YZzlXb1hZM1dyZkp3blFLYi1ySnV0NWlMdUdONVlVX3NsdkZTSFhmRE9ZdllPMFNkdHZCZkVSTm82dFRfbEJwMDQ1X1N0Vnh1emFkQQ?oc=5",
-          "source": "thesun.co.uk",
-          "publishedAt": "2026-12-29T09:46:00Z",
-          "polarity": -0.9548,
+          "id": "6a2c5504a7de9fbb",
+          "storyClusterId": "story-011",
+          "title": "EasyJet cancels 280 flights as Portuguese cabin crew strike runs to January 3",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEVmanZiaEhlcXg2aFV5NURXLXl3OTFNczV1R2hoM1JNTlJyelBxNW4waWZNb3lmWXpmZVhYZkxvTnZjOGJhMHhsTlV1ejQ5aUhTUkdDRHpZbFI2MGFpdWdHNmJ1U24tUjNBel83YzZSSkh1VENKYkIyRUNvM1E0SFUxYWNYQzIwcGVvazJBY2JUMmVVM1JPYlp6VTkzcnJzXzRDT2lEdW1rUmJHVHc?oc=5",
+          "source": "dukagjini.com",
+          "publishedAt": "2026-12-30T11:18:12Z",
+          "polarity": -0.9558,
           "sentiment": "Very negative",
-          "publisherCount": 1
-        },
-        {
-          "id": "e0050550f14e5754",
-          "storyClusterId": "story-005",
-          "title": "EasyJet's new flight from Edinburgh to magical alternative to Lapland from £40",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUZJRVVmS2sxOGh0eFhBYTlPWnh5UnU1UlkzNzhhRDNEcmlWLXZrUTBwSWpTTmt1RXBlYUZTOVVsT0phTkZEWlVJamhrME8zbEh5Tk5tQlJPb1pEaXFEMEI2QzBqTDd2VXlFTVBkNmZTMjhCdDlXUFl3d2hMa0NmTG9zWERObjlrZ1Bv0gGQAUFVX3lxTE9acjlxaFFLRkdteDg3MWtGMEx0SmhIUF9uSEdzNHBZQ3k5MWZJNjBhdHJCU0tTLWJaOUVaLUFuelRPUEk1eGgwQkFEQmtQOTkxVXJXaWNvTzRqc1NBZjFpTjdDMDRYQjZNNGpkY1M5RTdYUUJ4cVh0N0VKUktqZ0xTYUx0d2xJQlo0V3FhdE9HZg?oc=5",
-          "source": "edinburghlive.co.uk",
-          "publishedAt": "2026-12-29T09:49:00Z",
-          "polarity": 0.9047,
-          "sentiment": "Very positive",
           "publisherCount": 1
         }
       ]
@@ -2715,26 +2691,64 @@
       "ticker": "IAG.L",
       "slug": "international-consolidated-airlines",
       "date": "2026-12-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.0,
-      "confidence": 0.0,
-      "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "dailyScore": 64.8,
+      "dailyLabel": "Positive",
+      "rollingScore": 51.4,
+      "confidence": 48.3,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "storyCount": 3,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 29.8,
       "flags": [
         {
-          "type": "no_coverage",
-          "direction": "neutral",
-          "severity": "low",
+          "type": "sentiment_jump",
+          "direction": "positive",
+          "severity": "high",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Daily score increased by 29.8 points",
+          "evidenceArticleIds": [
+            "0e9d53f0c27c0600",
+            "fe8f4737ab98487c",
+            "b17cc2762768ab54"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "0e9d53f0c27c0600",
+          "storyClusterId": "story-003",
+          "title": "International Consolidated Airlines Group rallies Wednesday, outperforms market",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMEJ1aEZBUVF0UzZyamJMRnhIMDRCTUN2S20wdmh3Zkgtc3NLWVg4LWxMclRUSHl3cGFCQmZXVXRVd0ZBOGdoaGlhSkJFc2hwZEV1Z2NuUENGdzJtanZWbmR2cUlneWlyRTNQUEtZeVhHZGZ5QjNzb0FIQVhvY0hvM29STDE1RS0zRXQ2NmZ1RjFCdzRoczhXQktRb0Z1WUp0T3ZWYm9TMnk0UUZ5cHBGT1BES2pSUnBYSk1VUllOT1gxX1dyWmZoVDAtRHZhWTNQSnl0VlU5Ui00MHN1RWx3ZEU2TW9PUGxUeHF3eA?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-30T17:05:00Z",
+          "polarity": 0.8506,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "fe8f4737ab98487c",
+          "storyClusterId": "story-002",
+          "title": "Why Did International Consolidated Airlines Group S.A. LSE:IAG Rise 0.53% as London Shares Extend Gains?",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPckQ1SXZhQjJDa0ZoODlxbzNEMlc2NG8xV1NrUXpoY0FjOE9rQ290cTE1MmFkVzRrVzd1VkQ2VzhTYWZINDNxRXdhb2F1WmpGbUN5NU8tQ1VuNXdPRHBrOU1ONGlMcWV3OUJvUlpIUkRnTEQtdTcxekJVNG9VY1RWY0d4NURUNWVqUUFBYW5WTGNkNmxpRWtpZUhtTFRSdlA1QUl4SDduTTZMb0RRTjF5QlZfdWdxelBSeEpWN0JjNHZ2QlBiem1XZWdHOTU?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-30T12:13:00Z",
+          "polarity": 0.6067,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "b17cc2762768ab54",
+          "storyClusterId": "story-001",
+          "title": "International Consolidated Airlines Group SA: The 2027 Turning Point Investors Cannot Ignore (LSE:IAG)",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXdIVGpiREJNamNfT2FWSDI2WWRMV19Ob2lwOUhfOXlGMU5mLWd2Uk14N083VlUxeVBpV2c1dVRLZFduWElKdGMySlQ5V3QyTURHNXdNZ1k3dFdFQjZQbFFwUzlTR1VQXzdkTXBxaTB3OXMtcTZBUlpSZHI5cmt3Y0d1MGYzeU1rRzRGNXFPQ2VGVnVLbUtmeFBydWFqSEFISG9IcHQzci1vWXZ6T3U2cnJQVTRhUmd1enBzcVRxNXpseGZwTTl0Qk1kaGc?oc=5",
+          "source": "kalkine.co.uk",
+          "publishedAt": "2026-12-30T09:14:00Z",
+          "polarity": 0.0181,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "intermediate-capital": {
       "companyName": "Intermediate Capital Group PLC",
@@ -3097,26 +3111,40 @@
       "ticker": "INVP.L",
       "slug": "investec",
       "date": "2026-12-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 50.7,
-      "confidence": 0.0,
+      "dailyScore": 49.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.6,
+      "confidence": 15.3,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -0.5,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.3",
+          "evidenceArticleIds": [
+            "7c013df03ed0d278"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "7c013df03ed0d278",
+          "storyClusterId": "story-001",
+          "title": "Who is playing | Investec South African Open Championship",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLTBVNER1RVlTYkxuQ1R4dzl5RGxCVk0wOE9mVWZrcWU1MTlVVU5UQ3FBVm5ZRGItaExUMWpNaFVMMkNDMnJRanBjaUxfOVFCZVV1N0hOUW8zVHgxbkFXYWFBdFB0TUhlNzBjZngybHJsSzZ0Nm8wVUJsVFRSSVcxUXU3VGlhX2pyQTFtR3dOX3dVdlVwYUJWemNyUGJnSXVfM0lJY0FENHF2T1Vha20tRFU0M1pnQQ?oc=5",
+          "source": "europeantour.com",
+          "publishedAt": "2026-12-30T22:13:44Z",
+          "polarity": -0.0169,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "ithaca-energy": {
       "companyName": "Ithaca Energy PLC",
@@ -3272,26 +3300,40 @@
       "ticker": "JD.L",
       "slug": "jd-sports-fashion",
       "date": "2026-12-30",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 49.9,
-      "confidence": 0.0,
+      "dailyScore": 36.7,
+      "dailyLabel": "Negative",
+      "rollingScore": 48.3,
+      "confidence": 19.7,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -24.6,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 19.7",
+          "evidenceArticleIds": [
+            "2a2bc2a6f35bf05f"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "2a2bc2a6f35bf05f",
+          "storyClusterId": "story-001",
+          "title": "JD Sports Fashion slips Wednesday, underperforms market",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmt3YV9saURLZE1zTFFmVnhfcW40b216T0YzWDRqWHJqVUdLVUpXdDdUeHFPdEVSaXB5M29CQlEyUjlXSWUyRDdaQ1pwTUxldE1KUG1wa1EyVENZMEw3aWpocmxWR1hRdzNhckhXTkVEeWo1dFh3NDFrTjU4LS16VG1ETU9NZm5nZ3FMbUN5d2dHdVI5aDk0VkQtVWxSZjlBaWJ1ZC1Gbm5FcDFaZU9UaTNKS3o?oc=5",
+          "source": "marketwatch.com",
+          "publishedAt": "2026-12-30T17:05:00Z",
+          "polarity": -0.7977,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        }
+      ]
     },
     "kingfisher": {
       "companyName": "Kingfisher PLC",
