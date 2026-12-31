@@ -3,8 +3,8 @@
   "methodologyVersion": "1.0.0",
   "universe": "uk-100",
   "joinKey": "slug",
-  "generatedAt": "2026-12-30T22:52:43.527720Z",
-  "asOfDate": "2026-12-29",
+  "generatedAt": "2026-12-31T01:35:57.359167Z",
+  "asOfDate": "2026-12-30",
   "companyCount": 100,
   "companies": {
     "airtel-africa": {
@@ -1490,17 +1490,25 @@
       "companyName": "Melrose Industries PLC",
       "ticker": "MRO.L",
       "slug": "melrose-industries",
-      "date": "2026-12-29",
-      "dailyScore": 50.8,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 51.1,
-      "confidence": 56.7,
-      "confidenceBand": "medium",
-      "coverageStatus": "ok",
-      "storyCount": 4,
-      "sourceCount": 4,
-      "changeFromPreviousScoredDay": 0.6,
-      "flags": []
+      "date": "2026-12-30",
+      "dailyScore": null,
+      "dailyLabel": "No coverage",
+      "rollingScore": 51.0,
+      "confidence": 0.0,
+      "confidenceBand": "low",
+      "coverageStatus": "no_coverage",
+      "storyCount": 0,
+      "sourceCount": 0,
+      "changeFromPreviousScoredDay": null,
+      "flags": [
+        {
+          "type": "no_coverage",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Collection succeeded but found no eligible coverage"
+        }
+      ]
     },
     "metlen-energy-metals": {
       "companyName": "Metlen Energy & Metals PLC",
@@ -1729,23 +1737,23 @@
       "companyName": "Reckitt Benckiser Group PLC",
       "ticker": "RKT.L",
       "slug": "reckitt-benckiser",
-      "date": "2026-12-29",
-      "dailyScore": 35.9,
-      "dailyLabel": "Negative",
-      "rollingScore": 47.0,
-      "confidence": 19.6,
+      "date": "2026-12-30",
+      "dailyScore": 54.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 48.2,
+      "confidence": 20.1,
       "confidenceBand": "low",
       "coverageStatus": "ok",
       "storyCount": 1,
-      "sourceCount": 1,
-      "changeFromPreviousScoredDay": -13.9,
+      "sourceCount": 2,
+      "changeFromPreviousScoredDay": 18.7,
       "flags": [
         {
           "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Confidence is 19.6"
+          "detail": "Confidence is 20.1"
         }
       ]
     },
@@ -1912,17 +1920,25 @@
       "companyName": "Smiths Group PLC",
       "ticker": "SMIN.L",
       "slug": "smiths",
-      "date": "2026-12-29",
-      "dailyScore": 47.6,
-      "dailyLabel": "Neutral / mixed",
-      "rollingScore": 49.6,
-      "confidence": 78.3,
-      "confidenceBand": "high",
+      "date": "2026-12-30",
+      "dailyScore": 38.4,
+      "dailyLabel": "Negative",
+      "rollingScore": 48.3,
+      "confidence": 18.6,
+      "confidenceBand": "low",
       "coverageStatus": "ok",
-      "storyCount": 11,
-      "sourceCount": 9,
-      "changeFromPreviousScoredDay": -1.4,
-      "flags": []
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -9.2,
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 18.6"
+        }
+      ]
     },
     "scottish-mortgage-investment-trust": {
       "companyName": "Scottish Mortgage Investment Trust PLC",
