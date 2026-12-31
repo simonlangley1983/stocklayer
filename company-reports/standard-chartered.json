@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:47:20.986422Z",
+  "generatedAt": "2026-12-31T03:48:47.394803Z",
   "company": {
     "companyName": "Standard Chartered PLC",
     "ticker": "STAN.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-05",
-    "periodEnd": "2026-12-29",
-    "observationCount": 165,
-    "scoredDayCount": 159,
-    "latestScore": 47.7,
-    "latestScoreDate": "2026-12-29",
+    "periodEnd": "2026-12-30",
+    "observationCount": 166,
+    "scoredDayCount": 160,
+    "latestScore": 39.5,
+    "latestScoreDate": "2026-12-30",
     "series": [
       {
         "date": "2026-07-05",
@@ -1510,6 +1510,15 @@
         "sourceCount": 21,
         "confidence": 88.1,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-30",
+        "dailyScore": 39.5,
+        "rollingScore": 44.3,
+        "storyCount": 10,
+        "sourceCount": 9,
+        "confidence": 84.8,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2104,17 +2113,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 44.3,
+    "score": 44.1,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 50.1,
+        "score": 49.8,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 83 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 84 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2292,6 +2301,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "622dfa378a7bccd50745",
+      "type": "regulatory_legal",
+      "title": "Standard Chartered Acknowledges Outage Behind Settlement Delays as HKMA Injects Record HK$35.3B",
+      "date": "2026-12-30",
+      "status": "pending_review",
+      "reviewDate": "2027-06-28",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQkFBN2c5S0NLd3pELTN2Uk1tLWtVSUVlQ05rNzYwUjlLNHI2aGxSUGVKWl9vMVE1cDBZQlhNZ1pId1JnUU9zcC1LV2VSQ1laUW9Vd2lBZl9ZdERDZjhHcktpQ0pENUdIMlhfTUdpSHFOcW9qTnctMnR5ZUZ6ZTNjRS1qeTlTX2NBclFhOXZBekR5VXduTnRhcjdoWGxRSUFWc192NVVEOXdzNWQ5MTU4anZBbDFTR2VDNThmeDJxUEFacm9qUTQ4aTg5WjM5dXdYTlhuTjdqSzV2M1pIWmRvVGJfZEk0ZE93UlYzNDZyYw?oc=5",
+          "publisher": "tradingview.com",
+          "date": "2026-12-30"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "fa6d2b70c2dcf7825fed",
       "type": "clinical",
