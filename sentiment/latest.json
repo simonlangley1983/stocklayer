@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2027-01-01T17:16:29.234665Z",
+  "generatedAt": "2027-01-01T22:51:16.704730Z",
   "asOfDate": "2026-12-31",
   "companies": {
     "airtel-africa": {
@@ -4925,26 +4925,40 @@
       "ticker": "SN.L",
       "slug": "smith-and-nephew",
       "date": "2026-12-31",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 52.0,
-      "confidence": 0.0,
+      "dailyScore": 49.6,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 51.7,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
-      "storyCount": 0,
-      "sourceCount": 0,
-      "changeFromPreviousScoredDay": null,
+      "coverageStatus": "ok",
+      "storyCount": 1,
+      "sourceCount": 1,
+      "changeFromPreviousScoredDay": -0.8,
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "2b46cbc792e9420f"
+          ]
         }
       ],
-      "topStories": []
+      "topStories": [
+        {
+          "id": "2b46cbc792e9420f",
+          "storyClusterId": "story-001",
+          "title": "Smith & Nephew plc (SNN) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81eTFNLXliZm5mdkR2ZFNBWk05blRMd2EwWl9iWmtXRnc0TGZEUUo1ZkJZUEtJRmhhQWRsa3cxeC1OWUU5NzVJY1l2bkxJNFdE?oc=5",
+          "source": "sg.finance.yahoo.com",
+          "publishedAt": "2026-12-31T19:06:50Z",
+          "polarity": -0.0265,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ]
     },
     "spirax": {
       "companyName": "Spirax Group PLC",
