@@ -5427,37 +5427,51 @@
     },
     {
       "date": "2026-12-31",
-      "dailyScore": null,
-      "dailyLabel": "No coverage",
-      "rollingScore": 47.9,
-      "confidence": 0.0,
+      "dailyScore": 49.8,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 48.1,
+      "confidence": 15.2,
       "confidenceBand": "low",
-      "coverageStatus": "no_coverage",
+      "coverageStatus": "ok",
       "collectionCompleteness": 1.0,
-      "candidateCount": 1,
-      "eligibleArticleCount": 0,
-      "storyCount": 0,
-      "effectiveStoryCount": 0,
-      "sourceCount": 0,
+      "candidateCount": 2,
+      "eligibleArticleCount": 1,
+      "storyCount": 1,
+      "effectiveStoryCount": 1.0,
+      "sourceCount": 1,
       "positiveStoryCount": 0,
-      "neutralStoryCount": 0,
+      "neutralStoryCount": 1,
       "negativeStoryCount": 0,
       "dispersion": 0.0,
       "rejectedCandidateCounts": {
         "missing_company_alias": 1
       },
-      "topStories": [],
+      "topStories": [
+        {
+          "id": "0ccd2e78773b2494",
+          "storyClusterId": "story-001",
+          "title": "BABCOCK INTERNATIONAL GRP PLC R (BW3.DE) recent insider transactions",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wTnhaSWJheDRkNEJkX3hYNDV3dFdCSnJ1WUtEODNNSU1SQ2lFV0xXWUtnWFhEVUNaNHkxdWZRdzJTNGVkMF9iaHlQd1VWT29GM0xuMFdDTWhYRFpoQ0tvMDBxNFowbWQ4Z0xGYXdRcDk?oc=5",
+          "source": "uk.finance.yahoo.com",
+          "publishedAt": "2026-12-31T22:12:56Z",
+          "polarity": -0.0137,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
       "flags": [
         {
-          "type": "no_coverage",
+          "type": "low_confidence",
           "direction": "neutral",
           "severity": "low",
           "status": "calculated",
-          "detail": "Collection succeeded but found no eligible coverage",
-          "evidenceArticleIds": []
+          "detail": "Confidence is 15.2",
+          "evidenceArticleIds": [
+            "0ccd2e78773b2494"
+          ]
         }
       ],
-      "changeFromPreviousScoredDay": null
+      "changeFromPreviousScoredDay": 14.9
     }
   ]
 }
