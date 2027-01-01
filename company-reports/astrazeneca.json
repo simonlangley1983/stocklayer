@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:12:58.085022Z",
+  "generatedAt": "2027-01-01T03:55:05.773853Z",
   "company": {
     "companyName": "AstraZeneca",
     "ticker": "AZN.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-05",
-    "periodEnd": "2026-12-30",
-    "observationCount": 175,
-    "scoredDayCount": 174,
-    "latestScore": 70.4,
-    "latestScoreDate": "2026-12-30",
+    "periodEnd": "2026-12-31",
+    "observationCount": 176,
+    "scoredDayCount": 175,
+    "latestScore": 61.8,
+    "latestScoreDate": "2026-12-31",
     "series": [
       {
         "date": "2026-07-05",
@@ -1600,6 +1600,15 @@
         "sourceCount": 7,
         "confidence": 82.4,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-31",
+        "dailyScore": 61.8,
+        "rollingScore": 56.3,
+        "storyCount": 7,
+        "sourceCount": 7,
+        "confidence": 75.4,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2277,7 +2286,7 @@
         "score": 61.0,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2464,6 +2473,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "0f71895b6c99b4aa5a83",
+      "type": "clinical",
+      "title": "AstraZeneca stock: Saphnelo wins China approval for lupus",
+      "date": "2026-12-31",
+      "status": "pending_review",
+      "reviewDate": "2027-06-29",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcG15cUtONERLZ1g3bXdQWVVSS3hVbnVrWmlLamVqaGJuUC02cG5GdlJRUDUwWGw4QW4wRFlXVGhxT25GN1hjSXFSdVlLMnFBSnpPeU9vamxQUXBKZFhkZ1dQcFUzMkVmWkc5VGQ1UDFqOU5IZEZEdFBGbnZWR2E3eVRud2dmcEkwM2o1aWdpb2h2YW1pbVFEcDZFQTB6Y21RZGh0bFI2ZmVTZHhncWhKclJvQ28tQmJmcDhN?oc=5",
+          "publisher": "ad-hoc-news.de",
+          "date": "2026-12-31"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "7ab8213a2afc3a9e2b12",
       "type": "acquisition",

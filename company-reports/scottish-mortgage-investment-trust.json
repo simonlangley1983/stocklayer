@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:12:58.085022Z",
+  "generatedAt": "2027-01-01T03:55:05.773853Z",
   "company": {
     "companyName": "Scottish Mortgage Investment Trust PLC",
     "ticker": "SMT.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-30",
-    "periodEnd": "2026-12-30",
-    "observationCount": 177,
-    "scoredDayCount": 74,
-    "latestScore": 50.6,
-    "latestScoreDate": "2026-12-29",
+    "periodEnd": "2026-12-31",
+    "observationCount": 178,
+    "scoredDayCount": 75,
+    "latestScore": 60.0,
+    "latestScoreDate": "2026-12-31",
     "series": [
       {
         "date": "2026-06-30",
@@ -1618,6 +1618,15 @@
         "sourceCount": 0,
         "confidence": 0.0,
         "coverageStatus": "no_coverage"
+      },
+      {
+        "date": "2026-12-31",
+        "dailyScore": 60.0,
+        "rollingScore": 52.4,
+        "storyCount": 1,
+        "sourceCount": 1,
+        "confidence": 18.2,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2285,17 +2294,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 52.4,
+    "score": 52.6,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 52.4,
+        "score": 52.9,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 42 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 43 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",

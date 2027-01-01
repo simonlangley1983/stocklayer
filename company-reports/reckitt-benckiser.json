@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T00:12:58.085022Z",
+  "generatedAt": "2027-01-01T03:55:05.773853Z",
   "company": {
     "companyName": "Reckitt Benckiser Group PLC",
     "ticker": "RKT.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-07-10",
-    "periodEnd": "2026-12-30",
-    "observationCount": 174,
-    "scoredDayCount": 110,
-    "latestScore": 54.6,
-    "latestScoreDate": "2026-12-30",
+    "periodEnd": "2026-12-31",
+    "observationCount": 175,
+    "scoredDayCount": 111,
+    "latestScore": 42.5,
+    "latestScoreDate": "2026-12-31",
     "series": [
       {
         "date": "2026-07-10",
@@ -1591,6 +1591,15 @@
         "sourceCount": 2,
         "confidence": 20.1,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2026-12-31",
+        "dailyScore": 42.5,
+        "rollingScore": 47.3,
+        "storyCount": 5,
+        "sourceCount": 4,
+        "confidence": 71.5,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2185,17 +2194,17 @@
     "methodology": "Keyword rates are mentions per 10,000 extracted words. Until lexical tone is available, positivity is a labelled proxy comparing year-on-year growth-theme density with pressure/risk-theme density; it is not management guidance or a recommendation."
   },
   "overallConfidence": {
-    "score": 50.9,
+    "score": 50.8,
     "label": "Mixed",
     "evidenceCoverage": 100,
     "components": [
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 49.1,
+        "score": 48.9,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 71 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 72 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2374,6 +2383,46 @@
   ],
   "persistentEvents": [
     {
+      "id": "863121c5bc3b58214d34",
+      "type": "regulatory_legal",
+      "title": "Reckitt Benckiser Group (LSE:RKT) Agrees $425 Million Baby Formula Lawsuit Settlement",
+      "date": "2026-12-31",
+      "status": "pending_review",
+      "reviewDate": "2027-06-29",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnJwWFhXbERlb21Ma25vSXdxWHB4bVVxYm9haDBPZlFNVHJSVmFxRllmQzBhYUhGXzhyLThBUHFzV3YxSGpVSGZjaHZjQThSYmxSWmhjYWRIVm4tc2k3eEszQl9GcmEzQTJjS01ObFNuMVQzTU82NG82MVM4ajhIcl9lQm5VX2gtMm5lMWRHUlhiUW5UektteWdrNDY?oc=5",
+          "publisher": "finance.yahoo.com",
+          "date": "2026-12-31"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
+      "id": "6d7568f5e49fb9dbaeb9",
+      "type": "regulatory_legal",
+      "title": "Reckitt Benckiser (LSE:RKT) On The FTSE 100: Litigation Settlement Reshapes the Capital Allocation Discussion",
+      "date": "2026-12-31",
+      "status": "pending_review",
+      "reviewDate": "2027-06-29",
+      "direction": "Very positive",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUjY0R1gtc2RjVFVFRV9QVEZkVHU2RENWNEFzdmZ3VDRqNmMtQ2FiTHlCcnZHVXZjMHhDZ05KYmZiZUNEaG82VEh3V1lCdWxULVMtbzZPQWJsRGIwNUV2WHluRm84aFJuV0JpckRkZXJzdDROLWo3Vm5zR1c0a3ZuQUg3T2dyWG9WeTM0OG1zNkZfaDFpT29YcHBGYk52LTBuTnNKYnA4NGZtb3U4QW9HSE91Z2tkbFViNXNJY1ZXSGxmNFRkUGNIeFMwVy16dEpMYTIwQ002SXFrcmRmektYMldhTQ?oc=5",
+          "publisher": "kalkinemedia.com",
+          "date": "2026-12-31"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
+    {
       "id": "8e070ca17382233226b7",
       "type": "regulatory_legal",
       "title": "Reckitt Benckiser reaches £334 million baby formula legal settlement",
@@ -2388,6 +2437,11 @@
           "url": "https://www.lbc.co.uk/article/c254f78365d043b4b7884a7d01901d26-5Hjdq7d_2",
           "publisher": "lbc.co.uk",
           "date": "2026-12-30"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0tMZVFiZFVSYlF0cVQ3cTk1QkRhOUkycWw2V2YyNURGc0JZUmNONTFGLU9HZW90T3lJS3NGR0pxQ2NhYkVwbjFzdk9hZmwtRmhNUENURUxMUVBhZmlNTFQ0eE9xWkxhckhGY2dvY1FyQzNIcm1EX0xXaUVwUG9MTHF6Ni1EUTNobXZCUlNrMzBmTG8yMjJ1T3dDeG9MaHplZ1d1RlBaUUs0VkpSaXdGWFJSQnliWTd2Sl85d3J2dy1Yenh5VkxQRFFR?oc=5",
+          "publisher": "newsbreak.com",
+          "date": "2026-12-31"
         }
       ],
       "classification": "headline rule; requires verification",
