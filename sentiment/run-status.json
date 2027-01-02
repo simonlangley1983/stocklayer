@@ -1,1321 +1,1908 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2027-01-02T03:48:26.045079Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T07:04:22.277170Z",
+  "date": null,
   "dateRange": {
-    "start": "2027-01-01",
+    "start": "2026-10-04",
     "end": "2027-01-01"
   },
-  "provider": "google-news-rss",
+  "provider": "gdelt-doc-v2",
   "model": "ProsusAI/finbert",
   "selectedCompanyCount": 100,
-  "requestedDayCount": 1,
-  "requestedObservationCount": 100,
-  "completedObservationCount": 0,
-  "completeness": 0.0,
+  "requestedDayCount": 90,
+  "requestedObservationCount": 9000,
+  "completedObservationCount": 8587,
+  "completeness": 0.9541,
   "minimumCompleteness": 0.9,
-  "status": "degraded",
+  "status": "ok",
   "companies": [
     {
       "slug": "airtel-africa",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 77,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Airtel+Africa+PLC%22+OR+%22Airtel+Africa%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "anglo-american",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 83,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Anglo+American+PLC%22+OR+%22Anglo+American%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "aberdeen-group",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 63,
+      "coverageDayCount": 85,
       "failedDates": [
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-31",
+        "2026-11-16",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-18",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Aberdeen+Group+PLC%22+OR+%22Aberdeen%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-31",
+        "2026-11-16",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-18"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "associated-british-foods",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Associated+British+Foods+PLC%22+OR+%22Associated+British+Foods%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "admiral",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 33,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Admiral+Group+PLC%22+OR+%22Admiral%22+OR+%22Admiral+Group+insurance%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "alliance-witan",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 38,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Alliance+Witan+PLC%22+OR+%22Alliance+Witan%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "antofagasta",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Antofagasta+PLC%22+OR+%22Antofagasta%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "auto-trader",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 84,
+      "coverageDayCount": 48,
       "failedDates": [
+        "2026-10-16",
+        "2026-10-23",
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-09",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Auto+Trader+Group+PLC%22+OR+%22Auto+Trader%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-16",
+        "2026-10-23",
+        "2026-12-01",
+        "2026-12-09"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "aviva",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Aviva+PLC%22+OR+%22Aviva%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "astrazeneca",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 86,
+      "coverageDayCount": 89,
       "failedDates": [
+        "2026-10-06",
+        "2026-10-30",
+        "2026-12-15",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22AstraZeneca%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-06",
+        "2026-10-30",
+        "2026-12-15"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "bae-systems",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 86,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22BAE+Systems%22+OR+%22BAE+Systems+plc%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "babcock-international",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Babcock+International+Group+PLC%22+OR+%22Babcock+International%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "barclays",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 59,
+      "coverageDayCount": 66,
       "failedDates": [
+        "2026-10-05",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-09",
+        "2026-11-11",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-21",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Barclays%22+OR+%22Barclays+PLC%22+OR+%22Barclays+Bank%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-05",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-09",
+        "2026-11-11",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-21"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "british-american-tobacco",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 65,
+      "coverageDayCount": 88,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-25",
+        "2026-10-29",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-13",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22British+American+Tobacco%22+OR+%22BAT%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-25",
+        "2026-10-29",
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-13"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "tritax-big-box",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 41,
       "failedDates": [
+        "2026-12-02",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Tritax+Big+Box+REIT+PLC%22+OR+%22Tritax+Big+Box+REIT%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "balfour-beatty",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 77,
+      "coverageDayCount": 48,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Balfour+Beatty+PLC%22+OR+%22Balfour+Beatty%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "lion-finance-group",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 45,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Lion+Finance+Group+PLC%22+OR+%22Lion+Finance%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "british-land",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 28,
       "failedDates": [
+        "2026-11-26",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22British+Land+Co+PLC%22+OR+%22British+Land+Co%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "bunzl",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 62,
       "failedDates": [
+        "2026-11-26",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Bunzl+PLC%22+OR+%22Bunzl%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "bp",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 73,
+      "coverageDayCount": 80,
       "failedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-24",
+        "2026-10-27",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22BP%22+OR+%22BP+plc%22+OR+%22British+Petroleum%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-24",
+        "2026-10-27",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "burberry",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 83,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Burberry+Group+PLC%22+OR+%22Burberry%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "bt",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 85,
+      "coverageDayCount": 65,
       "failedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-12-16",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22BT+Group+PLC%22+OR+%22BT%22+OR+%22British+Telecom%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-12-16"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "barratt-redrow",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 62,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Barratt+Redrow+PLC%22+OR+%22Barratt+Redrow%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "computacenter",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 67,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Computacenter+PLC%22+OR+%22Computacenter%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "coca-cola-europacific-partners",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 64,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Coca-Cola+Europacific+Partners+PLC%22+OR+%22Coca-Cola+Europacific+Partners%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "coca-cola-hbc",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 73,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Coca-Cola+HBC+AG%22+OR+%22Coca-Cola+HBC%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "centrica",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Centrica+PLC%22+OR+%22Centrica%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "compass",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 77,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Compass+Group%22+OR+%22Compass+Group+plc%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "croda-international",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 44,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Croda+International+PLC%22+OR+%22Croda+International%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "convatec",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 54,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Convatec+Group+PLC%22+OR+%22Convatec%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "dcc",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22DCC+PLC%22+OR+%22DCC%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "diageo",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 83,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Diageo%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "diploma",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 26,
       "failedDates": [
+        "2026-11-26",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Diploma+PLC%22+OR+%22Diploma%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "endeavour-mining",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 77,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Endeavour+Mining+PLC%22+OR+%22Endeavour+Mining%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "experian",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 78,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Experian%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "easyjet",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 81,
+      "coverageDayCount": 77,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22easyJet+PLC%22+OR+%22easyJet%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "fandc-investment-trust",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 22,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22F%26C+Investment+Trust+PLC%22+OR+%22F%26C+Investment+Trust%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "fresnillo",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Fresnillo+PLC%22+OR+%22Fresnillo%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "games-workshop",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 76,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Games+Workshop+Group+PLC%22+OR+%22Games+Workshop%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "glencore",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 86,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Glencore%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "gsk",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
+        "2026-10-28",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22GSK%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-28"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "halma",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 55,
       "failedDates": [
+        "2026-12-01",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Halma+PLC%22+OR+%22Halma%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "haleon",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Haleon+PLC%22+OR+%22Haleon%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "hsbc",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 68,
+      "coverageDayCount": 77,
       "failedDates": [
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-27",
+        "2026-11-01",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-21",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22HSBC%22+OR+%22HSBC+Holdings%22+OR+%22HSBC+Bank%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-27",
+        "2026-11-01",
+        "2026-11-17",
+        "2026-11-19",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-21"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "hiscox",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 62,
       "failedDates": [
+        "2026-12-01",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Hiscox+Ltd%22+OR+%22Hiscox%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "howden-joinery",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 46,
       "failedDates": [
+        "2026-12-10",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Howden+Joinery+Group+PLC%22+OR+%22Howden+Joinery%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "international-consolidated-airlines",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 52,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22International+Consolidated+Airlines+Group+SA%22+OR+%22International+Consolidated+Airlines+Group%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "intermediate-capital",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 13,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Intermediate+Capital+Group+PLC%22+OR+%22Intermediate+Capital%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "ig-group",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 86,
+      "coverageDayCount": 88,
       "failedDates": [
+        "2026-10-06",
+        "2026-10-23",
+        "2026-12-01",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22IG+Group+Holdings+PLC%22+OR+%22IG%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-06",
+        "2026-10-23"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "intercontinental-hotels",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22InterContinental+Hotels+Group+PLC%22+OR+%22InterContinental+Hotels%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "3i",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 61,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%223i+Group%22+OR+%223i+Group+plc%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "imperial-brands",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 87,
+      "coverageDayCount": 81,
       "failedDates": [
+        "2026-11-26",
+        "2026-12-24",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Imperial+Brands+PLC%22+OR+%22Imperial+Brands%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-11-26",
+        "2026-12-24"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "imi",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 22,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22IMI+PLC%22+OR+%22IMI%22+OR+%22IMI+plc+engineering%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "informa",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 68,
       "failedDates": [
+        "2026-12-01",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Informa+PLC%22+OR+%22Informa%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "investec",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 81,
       "failedDates": [
+        "2026-12-10",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Investec+PLC%22+OR+%22Investec%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "ithaca-energy",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 82,
+      "coverageDayCount": 54,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Ithaca+Energy+PLC%22+OR+%22Ithaca+Energy%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "intertek",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 78,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Intertek+Group+PLC%22+OR+%22Intertek%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "jd-sports-fashion",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 49,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22JD+Sports+Fashion+PLC%22+OR+%22JD+Sports+Fashion%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "kingfisher",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 85,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Kingfisher+PLC%22+OR+%22Kingfisher%22+OR+%22Kingfisher+plc+retailer%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "land-securities",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 65,
       "failedDates": [
+        "2026-12-10",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Land+Securities+Group+PLC%22+OR+%22Land+Securities%22+OR+%22Landsec%22+OR+%22Land+Securities+Group%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "legal-and-general",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 79,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Legal+%26+General+Group+PLC%22+OR+%22Legal+%26+General%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "lloyds",
-      "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
-      "failedDates": [
-        "2027-01-01"
-      ],
+      "status": "ok",
+      "requestedDayCount": 90,
+      "completedDayCount": 90,
+      "coverageDayCount": 89,
+      "failedDates": [],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Lloyds+Banking+Group%22+OR+%22Lloyds+Bank%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "londonmetric-property",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 35,
       "failedDates": [
+        "2026-12-01",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22LondonMetric+Property+PLC%22+OR+%22LondonMetric+Property%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "lseg",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 77,
       "failedDates": [
+        "2026-10-14",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22London+Stock+Exchange+Group%22+OR+%22LSEG%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-14"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "marks-and-spencer",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 80,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Marks+%26+Spencer+Group+PLC%22+OR+%22Marks+%26+Spencer%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "mandg",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 87,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22M%26G+PLC%22+OR+%22M%26G%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "melrose-industries",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 57,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Melrose+Industries+PLC%22+OR+%22Melrose+Industries%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "metlen-energy-metals",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 43,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Metlen+Energy+%26+Metals+PLC%22+OR+%22Metlen+Energy+%26+Metals%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "national-grid",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22National+Grid%22+OR+%22National+Grid+plc%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "natwest",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
+        "2026-10-30",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22NatWest+Group+PLC%22+OR+%22NatWest%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-30"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "next",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 2,
+      "coverageDayCount": 10,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Next+PLC%22+OR+%22Next%22+OR+%22Next+plc+retailer%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25",
+        "2026-10-26",
+        "2026-10-27",
+        "2026-10-28",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "polar-capital-technology-trust",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 47,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Polar+Capital+Technology+Trust+PLC%22+OR+%22Polar+Capital+Technology+Trust%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "prudential",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 89,
       "failedDates": [
+        "2026-10-13",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Prudential+PLC%22+OR+%22Prudential%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-13"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "pershing-square",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 45,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Pershing+Square+Holdings+Ltd%22+OR+%22Pershing+Square+Holdings%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "pearson",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 87,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Pearson+PLC%22+OR+%22Pearson%22+OR+%22Pearson+plc+education%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "relx",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 80,
       "failedDates": [
+        "2026-11-30",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22RELX%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "rio-tinto",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 87,
+      "coverageDayCount": 89,
       "failedDates": [
+        "2026-10-14",
+        "2026-12-14",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Rio+Tinto%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-14",
+        "2026-12-14"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "reckitt-benckiser",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Reckitt+Benckiser+Group+PLC%22+OR+%22Reckitt+Benckiser%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "rolls-royce",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Rolls-Royce%22+OR+%22Rolls-Royce+Holdings%22+OR+%22Rolls+Royce%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "rentokil-initial",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 53,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Rentokil+Initial+PLC%22+OR+%22Rentokil+Initial%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "j-sainsbury",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 46,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22J+Sainsbury+PLC%22+OR+%22J+Sainsbury%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "phoenix",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 73,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Standard+Life+PLC%22+OR+%22Standard+Life%22+OR+%22Phoenix+Group+Holdings%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "sage",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 82,
+      "coverageDayCount": 45,
       "failedDates": [
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-23",
+        "2026-10-27",
+        "2026-11-09",
+        "2026-11-12",
+        "2026-11-30",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Sage+Group+PLC%22+OR+%22Sage%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-16",
+        "2026-10-19",
+        "2026-10-23",
+        "2026-10-27",
+        "2026-11-09",
+        "2026-11-12"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "segro",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 72,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Segro+PLC%22+OR+%22Segro%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "shell",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 68,
+      "coverageDayCount": 81,
       "failedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-10",
+        "2026-12-16",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Shell%22+OR+%22Shell+plc%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-17",
+        "2026-10-19",
+        "2026-10-20",
+        "2026-10-21",
+        "2026-10-22",
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-29",
+        "2026-10-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-10",
+        "2026-12-16"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "smiths",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Smiths+Group+PLC%22+OR+%22Smiths%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "scottish-mortgage-investment-trust",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 43,
       "failedDates": [
+        "2026-12-14",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Scottish+Mortgage+Investment+Trust+PLC%22+OR+%22Scottish+Mortgage+Investment+Trust%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "smith-and-nephew",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 75,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Smith+%26+Nephew+PLC%22+OR+%22Smith+%26+Nephew%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "spirax",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 51,
       "failedDates": [
+        "2026-12-14",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Spirax+Group+PLC%22+OR+%22Spirax%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "sse",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 57,
       "failedDates": [
+        "2026-12-22",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22SSE+PLC%22+OR+%22SSE%22+OR+%22SSE+plc+energy%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-12-22"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "standard-chartered",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 87,
+      "coverageDayCount": 84,
       "failedDates": [
+        "2026-10-08",
+        "2026-12-14",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Standard+Chartered+PLC%22+OR+%22Standard+Chartered%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-10-08"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "st-jamess-place",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 52,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22St+James%27s+Place+PLC%22+OR+%22St+James%27s+Place%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "severn-trent",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 73,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Severn+Trent+PLC%22+OR+%22Severn+Trent%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "tesco",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 83,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Tesco+PLC%22+OR+%22Tesco%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "unilever",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 89,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Unilever%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "united-utilities",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 88,
+      "coverageDayCount": 61,
       "failedDates": [
+        "2026-11-30",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22United+Utilities+Group+PLC%22+OR+%22United+Utilities%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "vodafone",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 87,
+      "coverageDayCount": 88,
       "failedDates": [
+        "2026-12-14",
+        "2026-12-27",
         "2027-01-01"
       ],
-      "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Vodafone+Group+PLC%22+OR+%22Vodafone%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "truncatedDates": [
+        "2026-12-27"
+      ],
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "weir",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 88,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Weir+Group+PLC%22+OR+%22Weir%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "wpp",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 77,
+      "coverageDayCount": 73,
       "failedDates": [
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22WPP+PLC%22+OR+%22WPP%22+OR+%22WPP+plc+advertising%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     },
     {
       "slug": "whitbread",
       "status": "degraded",
-      "requestedDayCount": 1,
-      "completedDayCount": 0,
-      "coverageDayCount": 0,
+      "requestedDayCount": 90,
+      "completedDayCount": 89,
+      "coverageDayCount": 69,
       "failedDates": [
         "2027-01-01"
       ],
       "truncatedDates": [],
-      "requestCount": 1,
-      "error": "HTTPSConnectionPool(host='news.google.com', port=443): Max retries exceeded with url: /rss/search?q=%22Whitbread+PLC%22+OR+%22Whitbread%22+after%3A2027-01-01+before%3A2027-01-03&hl=en-GB&gl=GB&ceid=GB%3Aen (Caused by ResponseError('too many 503 error responses'))"
+      "requestCount": 0,
+      "error": null
     }
   ],
   "pausedReason": null

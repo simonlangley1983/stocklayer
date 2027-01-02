@@ -13242,6 +13242,66 @@
         }
       ],
       "changeFromPreviousScoredDay": 3.4
+    },
+    {
+      "date": "2027-01-01",
+      "dailyScore": 51.9,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 50.4,
+      "confidence": 37.6,
+      "confidenceBand": "low",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 8,
+      "eligibleArticleCount": 3,
+      "storyCount": 2,
+      "effectiveStoryCount": 2.0,
+      "sourceCount": 3,
+      "positiveStoryCount": 0,
+      "neutralStoryCount": 2,
+      "negativeStoryCount": 0,
+      "dispersion": 0.0624,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 5
+      },
+      "topStories": [
+        {
+          "id": "58b1be39b12ca0cb",
+          "storyClusterId": "story-002",
+          "title": "Lloyds Bank issues hopeful update for  nearly three quarters of united kingdom businesses",
+          "url": "https://www.birminghammail.co.uk/news/cost-of-living/lloyds-bank-issues-hopeful-update-35121274",
+          "source": "birminghammail.co.uk",
+          "publishedAt": "2027-01-01T16:15:00Z",
+          "polarity": 0.1387,
+          "sentiment": "Slightly positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "8fd9154ef6443d5b",
+          "storyClusterId": "story-001",
+          "title": "Lloyds Bank £200 switching bonus - check if youre eligible before January 8 deadline",
+          "url": "https://www.nottinghampost.com/news/uk-world-news/lloyds-bank-200-switching-bonus-11296391",
+          "source": "nottinghampost.com",
+          "publishedAt": "2027-01-01T08:00:00Z",
+          "polarity": 0.0138,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 2
+        }
+      ],
+      "flags": [
+        {
+          "type": "low_confidence",
+          "direction": "neutral",
+          "severity": "low",
+          "status": "calculated",
+          "detail": "Confidence is 37.6",
+          "evidenceArticleIds": [
+            "58b1be39b12ca0cb",
+            "8fd9154ef6443d5b"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 5.9
     }
   ]
 }
