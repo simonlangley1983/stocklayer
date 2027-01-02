@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T09:31:44.509892Z",
+  "generatedAt": "2027-01-02T12:30:48.947472Z",
   "company": {
     "companyName": "GSK",
     "ticker": "GSK.L",
@@ -20,11 +20,11 @@
   },
   "pressCoverage": {
     "periodStart": "2026-06-15",
-    "periodEnd": "2026-12-31",
-    "observationCount": 166,
-    "scoredDayCount": 163,
-    "latestScore": 49.4,
-    "latestScoreDate": "2026-12-31",
+    "periodEnd": "2027-01-01",
+    "observationCount": 167,
+    "scoredDayCount": 164,
+    "latestScore": 50.7,
+    "latestScoreDate": "2027-01-01",
     "series": [
       {
         "date": "2026-06-15",
@@ -1519,6 +1519,15 @@
         "sourceCount": 5,
         "confidence": 69.3,
         "coverageStatus": "ok"
+      },
+      {
+        "date": "2027-01-01",
+        "dailyScore": 50.7,
+        "rollingScore": 49.5,
+        "storyCount": 4,
+        "sourceCount": 4,
+        "confidence": 66.6,
+        "coverageStatus": "ok"
       }
     ],
     "stories": [
@@ -2120,10 +2129,10 @@
       {
         "key": "press",
         "label": "Press sentiment",
-        "score": 54.4,
+        "score": 54.3,
         "weight": 0.4,
         "reliability": 1.0,
-        "detail": "Recency-weighted average of 88 scored days in the latest 90 calendar days; 30-day half-life."
+        "detail": "Recency-weighted average of 89 scored days in the latest 90 calendar days; 30-day half-life."
       },
       {
         "key": "annual_tone",
@@ -2301,6 +2310,26 @@
     }
   ],
   "persistentEvents": [
+    {
+      "id": "f183096db8aae68546c5",
+      "type": "regulatory_legal",
+      "title": "BioNTech stock faces GSK lawsuit over Comirnaty technology",
+      "date": "2027-01-01",
+      "status": "pending_review",
+      "reviewDate": "2027-06-30",
+      "direction": "Very negative",
+      "significance": "Unassessed",
+      "scoreAdjustment": 0,
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUoxWllRcjlqcTRtbE8xanZLWW1qdkpRamZTMkdneWxFcURKYUttWU9fdzAtVjk0MXQxMHQ5Y3ZhOEhRYnVBdy1qSGUzVHYwR1lpVGN5c1FUX2w5SGFMZXl0UE9CY0NRaFlmRjg1LTIzMWNiVnpnMkp2YnFLdGJ1SDA4dWJUZHFTdnBYOGtmSkpxemJFcm1IZmZyY0Z6aVpxUG1OZHJuRTY1T3Bfei16cDFPQ3hkd3VUOE55aWJB?oc=5",
+          "publisher": "ad-hoc-news.de",
+          "date": "2027-01-01"
+        }
+      ],
+      "classification": "headline rule; requires verification",
+      "reviewOverdue": false
+    },
     {
       "id": "e19d9ac29f6f7ff92263",
       "type": "acquisition",
