@@ -14236,6 +14236,100 @@
         }
       ],
       "changeFromPreviousScoredDay": 3.1
+    },
+    {
+      "date": "2027-01-01",
+      "dailyScore": 50.7,
+      "dailyLabel": "Neutral / mixed",
+      "rollingScore": 49.5,
+      "confidence": 66.6,
+      "confidenceBand": "medium",
+      "coverageStatus": "ok",
+      "collectionCompleteness": 1.0,
+      "candidateCount": 6,
+      "eligibleArticleCount": 4,
+      "storyCount": 4,
+      "effectiveStoryCount": 4.0,
+      "sourceCount": 4,
+      "positiveStoryCount": 2,
+      "neutralStoryCount": 1,
+      "negativeStoryCount": 1,
+      "dispersion": 0.5908,
+      "rejectedCandidateCounts": {
+        "missing_company_alias": 2
+      },
+      "topStories": [
+        {
+          "id": "0633cbe8acd32dda",
+          "storyClusterId": "story-004",
+          "title": "BioNTech stock faces GSK lawsuit over Comirnaty technology",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUoxWllRcjlqcTRtbE8xanZLWW1qdkpRamZTMkdneWxFcURKYUttWU9fdzAtVjk0MXQxMHQ5Y3ZhOEhRYnVBdy1qSGUzVHYwR1lpVGN5c1FUX2w5SGFMZXl0UE9CY0NRaFlmRjg1LTIzMWNiVnpnMkp2YnFLdGJ1SDA4dWJUZHFTdnBYOGtmSkpxemJFcm1IZmZyY0Z6aVpxUG1OZHJuRTY1T3Bfei16cDFPQ3hkd3VUOE55aWJB?oc=5",
+          "source": "ad-hoc-news.de",
+          "publishedAt": "2027-01-01T21:13:05Z",
+          "polarity": -0.8876,
+          "sentiment": "Very negative",
+          "publisherCount": 1
+        },
+        {
+          "id": "de0a306cfc2b72c4",
+          "storyClusterId": "story-003",
+          "title": "GSK Pharma receives ₹12.7 crore GST demand plus ₹20.82 lakh order",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamtPMmpBNmoydkxNSjNyZEpqV2pUWVlpU3JyVU10TlZiSm5HRGNCMG53bTFvb3EtWFNTaUpqWlpTeUxfY3NuTnhVOGVnTWhneVZIcThMUVhRLXNkdU5IbURSYmxLamJrZUNNaTNPckwtQUFtQjBJd2Y2QUZrUFY1VS1EREctajBuXzduTWR6WUFWU0pZbHRvc0xVV2QzZ2otVnJ0ZUpraE1xSDE4VnFneWgtbi01SFJl?oc=5",
+          "source": "scanx.trade",
+          "publishedAt": "2027-01-01T17:57:17Z",
+          "polarity": 0.7239,
+          "sentiment": "Very positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "f74274fe0e531b01",
+          "storyClusterId": "story-002",
+          "title": "GSK Breaks Above $48.91 Resistance",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUtWWm9UejJLMXZYSUQtQ2lTSTFJMmRfZ1BLQTU1dElFVWh4RWxaVVE5YUxuejg2ZVl3QmYxb3J0V0VOWVlSUTV2RkdselNra1JRMmxtbVAwbDBQeFlzMjhoY1owNE5DNy1TWjZ6YXJjV0FLWk5rX0VuREFMY1FhTzFmRW5iWHFIU194bkVzbTkxNzhrandPLURBUF84NE1zMW9lLTE2aGotbzBNZkxXblJrLWUzQkJHNm1fbGM2Z1c?oc=5",
+          "source": "news.stocktradersdaily.com",
+          "publishedAt": "2027-01-01T12:08:02Z",
+          "polarity": 0.2899,
+          "sentiment": "Positive",
+          "publisherCount": 1
+        },
+        {
+          "id": "7535cd28bb70005d",
+          "storyClusterId": "story-001",
+          "title": "GSK Dec 2026 58.000 call (GSK261231C00058000) Stock Historical Prices & Data - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EdUF4dERGZDNKZGhacHdkYjFUTm5fSDVkVENfcGVwSlQ1cjVZQjhCTC1QbWYtdl9URjd1Ty1LbUJocWl2Qm90OF80NnBCLVoxQmFPUVNIUFNqSXVPY21QU2NtS2pZTzAxamx4OHdPOA?oc=5",
+          "source": "ca.finance.yahoo.com",
+          "publishedAt": "2027-01-01T11:45:27Z",
+          "polarity": -0.0427,
+          "sentiment": "Neutral / mixed",
+          "publisherCount": 1
+        }
+      ],
+      "flags": [
+        {
+          "type": "fine_or_lawsuit",
+          "direction": "negative",
+          "severity": "high",
+          "status": "possible",
+          "evidenceArticleIds": [
+            "0633cbe8acd32dda"
+          ],
+          "sourceCount": 1
+        },
+        {
+          "type": "high_disagreement",
+          "direction": "mixed",
+          "severity": "medium",
+          "status": "calculated",
+          "detail": "Positive and negative coverage is unusually dispersed",
+          "evidenceArticleIds": [
+            "0633cbe8acd32dda",
+            "de0a306cfc2b72c4",
+            "f74274fe0e531b01",
+            "7535cd28bb70005d"
+          ]
+        }
+      ],
+      "changeFromPreviousScoredDay": 1.3
     }
   ]
 }
